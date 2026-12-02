@@ -170,6 +170,9 @@ class Checker:
                 if r.guard:
                     for p in _paths_in(r.guard):
                         if p.split(".")[0] not in env:
+                            self.err("W1", f"{where}.guard", f"{where} guard: path '{p}':{_IND}unbound variable "
+                                     f"'{p.split('.')[0]}' (this rule's source variables are {sorted(env)})",
+                                     "use only the rule's source variables in its guard")
                             continue
                         pt = type_path(t, p, env, object_reads_all=False)
                         if not pt.ok:

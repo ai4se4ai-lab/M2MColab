@@ -1,0 +1,15 @@
+host=ng20103 job=10685354 model=codellama:13b bench=humanevalplus tag=full gpu=NVIDIA A100-SXM4-40GB, 40960 MiB
+{"version":"0.32.14"}
+residency size=27655720140 vram=27655720140 ratio=1.000 digest=9f438cb9cd581fc0
+984 runs to do (0 already done) -> /scratch/mbabaei/autom2m/results/full/raw/humanevalplus__codellama_13b__sh1of4.jsonl
+[1/984 15m eta 249.0h] HumanEval/1 single s1 budget ok=False done=False rate=0.00 900.1s out_tok=1
+[2/984 15m eta 124.5h] HumanEval/1 schema s1 error ok=False done=False rate=0.00 900.7s out_tok=1
+[3/984 15m eta 82.9h] HumanEval/1 free s1 error ok=False done=False rate=0.00 900.7s out_tok=1
+[4/984 15m eta 62.1h] HumanEval/1 critic s1 error ok=False done=False rate=0.00 900.7s out_tok=1
+[5/984 30m eta 98.6h] HumanEval/5 single s1 budget ok=False done=False rate=0.00 900.1s out_tok=1
+[6/984 30m eta 82.1h] HumanEval/5 free s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[2026-11-26T15:55:13.549] error: *** JOB 10685354 ON ng20103 CANCELLED AT 2026-11-26T15:55:13 DUE to SIGNAL Terminated ***
+[7/984 30m eta 70.4h] HumanEval/1 autom2m s1 not_admitted ok=False done=False rate=0.00 1805.2s out_tok=3
+[8/984 30m eta 61.6h] HumanEval/1 autom2m_base s1 not_admitted ok=False done=False rate=0.00 904.5s out_tok=3
+[9/984 30m eta 54.7h] HumanEval/1 typed_nc s1 compile_error ok=False done=False rate=0.00 1805.2s out_tok=4
+[10/984 30m eta 49.2h] HumanEval/5 critic s1 error ok=False done=False rate=0.00 4.4s out_tok=1

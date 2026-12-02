@@ -38,10 +38,13 @@ SERVE = {
     "qwen2.5-coder:7b": (16, 16, 16384),
     "qwen2.5-coder:32b": (8, 10, 16384),
     "devstral:24b": (8, 10, 16384),
-    "deepseek-coder-v2:16b": (12, 12, 16384),
-    "granite-code:20b": (8, 10, 8192),
-    "codellama:13b": (12, 12, 16384),
+    "deepseek-coder-v2:16b": (3, 3, 16384),  # full K/V per token: 6 x 16k decodes at 0.3 tok/s on a 40 GB A100
+    "granite-code:20b": (8, 10, 16384),
+    "codellama:13b": (2, 2, 16384),  # no GQA: 3 x 16k spills 7 layers to CPU on a 40 GB A100
     "starcoder2:15b": (12, 12, 16384),
+    # fix 22 replacements (H100 80 GB, both GQA): KV per 16k context about 2.1 GB (Llama) and 1.6 GB (Qwen3-Coder)
+    "llama3.1:8b": (16, 16, 16384),
+    "qwen3-coder:30b": (12, 12, 16384),
 }
 
 
@@ -166,8 +169,10 @@ def submit(a) -> None:
     if a.gate_budget:
         env["GATE_BUDGET"] = str(a.gate_budget)
     exports = "ALL," + ",".join(f"{k}={v}" for k, v in env.items())
-    cmd = (f"cd {w}/logs && sbatch --parsable --account={c['gpu_account']} --gres={c['gres']} "
+    res = (f"{('--cpus-per-task=' + str(a.cpus)) if a.cpus else ''} {('--mem=' + a.mem) if a.mem else ''}")
+    cmd = (f"cd {w}/logs && sbatch --parsable --account={c['gpu_account']} --gres={a.gres or c['gres']} {res} "
            f"--time={a.time} {('--dependency=' + a.dependency) if a.dependency else ''} "
+           f"{('--exclude=' + a.exclude) if a.exclude else ''} "
            f"--job-name=am2m-{a.tag}-{safe_model[:14]}-{a.bench[:2]}{i} --export={shlex.quote(exports)} "
            f"{w}/hpc/slurm/am2m_matrix.sbatch")
     code, txt = rsh(s, cmd, timeout=180)
@@ -175,7 +180,7 @@ def submit(a) -> None:
                txt.strip()[-200:])
     rec = {"utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "site": s, "tag": a.tag, "model": a.model,
            "bench": a.bench, "conditions": a.conditions, "seeds": a.seeds, "shard": a.shard, "time": a.time,
-           "rc": code, "job": job}
+           "rc": code, "job": job, **({"gres": a.gres} if a.gres else {})}
     HPC.mkdir(parents=True, exist_ok=True)
     with JOBS.open("a") as fh:
         fh.write(json.dumps(rec) + "\n")
@@ -269,6 +274,10 @@ def main() -> int:
     p.add_argument("--parallel", type=int, default=0)
     p.add_argument("--gate-budget", type=int, default=0)
     p.add_argument("--dependency", default="")
+    p.add_argument("--exclude", default="", help="nodes to avoid, e.g. a node whose GPU Ollama cannot see")
+    p.add_argument("--gres", default="", help="override the cluster's GPU, e.g. a MIG slice gpu:nvidia_h100_80gb_hbm3_3g.40gb:1")
+    p.add_argument("--cpus", type=int, default=0, help="override the sbatch's 16 CPUs")
+    p.add_argument("--mem", default="", help="override the sbatch's 96G")
     p.add_argument("--ollama-bin")
     p.add_argument("--models-dir")
     a = ap.parse_args()

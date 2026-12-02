@@ -21,18 +21,21 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 TAG = "full"
 SEEDS = "1,2,3"
-SHARDS = 4
 PHASE1 = "single,free,critic,schema,typed_nc,autom2m,typed_ref,autom2m_base"
-# model -> (site, wall time per shard)
+# model -> (site, wall time per shard, shards). Fix 22 (2026-11-28): the schedulers start jobs of at most 6 h
+# and never placed the 20-24 h ones, so the remaining models run as 8 shards of 6 h. Code Llama 13B and
+# DeepSeek-Coder-V2 16B were replaced by Llama 3.1 8B and Qwen3-Coder 30B-A3B (see DROPPED).
 PLAN = {
-    "qwen2.5-coder:7b": ("fir", "8:00:00"),
-    "qwen2.5-coder:32b": ("fir", "24:00:00"),
-    "devstral:24b": ("fir", "20:00:00"),
-    "deepseek-coder-v2:16b": ("rorqual", "12:00:00"),
-    "granite-code:20b": ("narval", "16:00:00"),
-    "codellama:13b": ("narval", "12:00:00"),
-    "starcoder2:15b": ("rorqual", "12:00:00"),
+    "qwen2.5-coder:7b": ("rorqual", "6:00:00", 4),
+    "qwen2.5-coder:32b": ("nibi", "6:00:00", 4),  # fix 26: Single-Gate on nibi 3g.40gb slices, 3 slots
+    "devstral:24b": ("nibi", "6:00:00", 8),  # fix 26: nibi 3g.40gb slices, 6 slots
+    "granite-code:20b": ("narval", "16:00:00", 4),
+    "starcoder2:15b": ("narval", "6:00:00", 4),  # fix 25: narval A100 4g.20gb slices, 4 slots
+    "llama3.1:8b": ("narval", "6:00:00", 8),  # fix 25: narval A100 4g.20gb slices, 4 slots
+    "qwen3-coder:30b": ("nibi", "6:00:00", 8),  # fix 26: nibi 3g.40gb slices, 6 slots
 }
+# runs of these models stay in hpc/processed/full/raw for the record but are not part of the study
+DROPPED = {"codellama:13b", "deepseek-coder-v2:16b"}
 BENCH_TASKS = {"classeval": 100, "humanevalplus": 164}
 
 
@@ -52,16 +55,20 @@ def merged(bench: str, model: str) -> list[dict]:
     return [json.loads(l) for l in p.read_text().splitlines() if l.strip()] if p.exists() else []
 
 
+def selected(a) -> dict:
+    return {m: v for m, v in PLAN.items() if not a.models or m in a.models.split(",")}
+
+
 def phase1(a) -> None:
-    for model, (site, wall) in PLAN.items():
+    for model, (site, wall, n) in selected(a).items():
         for bench in BENCH_TASKS:
-            for i in range(SHARDS):
+            for i in range(n):
                 fleet("submit", "--site", site, "--model", model, "--bench", bench, "--conditions", PHASE1,
-                      "--seeds", SEEDS, "--shard", f"{i}/{SHARDS}", "--tag", TAG, "--time", wall, dry=a.dry)
+                      "--seeds", SEEDS, "--shard", f"{i}/{n}", "--tag", TAG, "--time", wall, dry=a.dry)
 
 
 def phase2(a) -> None:
-    for model, (site, _wall) in PLAN.items():
+    for model, (site, _wall, n) in selected(a).items():
         for bench in BENCH_TASKS:
             toks = [r["total"]["out_tokens"] for r in merged(bench, model)
                     if r.get("condition") == "autom2m" and r.get("status") != "error"]
@@ -69,9 +76,9 @@ def phase2(a) -> None:
                 print(f"skip {model} {bench}: only {len(toks)} AutoM2M runs merged")
                 continue
             budget = int(statistics.median(toks))
-            for i in range(SHARDS):
+            for i in range(n):
                 fleet("submit", "--site", site, "--model", model, "--bench", bench, "--conditions", "single_gate",
-                      "--seeds", SEEDS, "--shard", f"{i}/{SHARDS}", "--tag", TAG, "--time", "6:00:00",
+                      "--seeds", SEEDS, "--shard", f"{i}/{n}", "--tag", TAG, "--time", "6:00:00",
                       "--gate-budget", str(budget), dry=a.dry)
 
 
@@ -89,6 +96,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("phase", choices=["phase1", "phase2", "missing"])
     ap.add_argument("--dry", action="store_true")
+    ap.add_argument("--models", default="", help="comma-separated subset of PLAN")
     a = ap.parse_args()
     {"phase1": phase1, "phase2": phase2, "missing": missing}[a.phase](a)
     return 0

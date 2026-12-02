@@ -297,7 +297,18 @@ class AutoM2M:
         session.compact_footprints = "compact" in self.mechanisms
         self.session = session
         bench.bind(session.current_bodies)
-        res = self._run(session)
+        self._last_team = team_json
+        try:
+            res = self._run(session)
+        except Exception as exc:  # noqa: BLE001
+            if self.check_enabled:
+                raise  # an admitted team must never crash the engine: surface it
+            # Typed-NC: an unchecked team that the engine cannot execute counts as not executable
+            out.status = "compile_error"
+            out.error = f"the unchecked team crashed the engine: {type(exc).__name__}: {str(exc)[:300]}"
+            out.final_team = team_json
+            out.seconds = time.time() - t0
+            return out
         for j in range(self.k_rep if self.repair_enabled else 0):
             if res.phi:
                 break

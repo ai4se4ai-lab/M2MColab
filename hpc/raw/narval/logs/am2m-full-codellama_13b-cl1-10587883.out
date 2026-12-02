@@ -1,0 +1,18 @@
+host=ng10808 job=10587883 model=codellama:13b bench=classeval tag=full gpu=NVIDIA A100-SXM4-40GB, 40960 MiB
+{"version":"0.32.14"}
+Traceback (most recent call last):
+  File "<stdin>", line 4, in <module>
+AssertionError: model not loaded: {'models': []}
+attempt 1: model not GPU resident, restarting Ollama
+{"version":"0.32.14"}
+Traceback (most recent call last):
+  File "<stdin>", line 4, in <module>
+AssertionError: model not loaded: {'models': []}
+attempt 2: model not GPU resident, restarting Ollama
+{"version":"0.32.14"}
+Traceback (most recent call last):
+  File "<stdin>", line 4, in <module>
+AssertionError: model not loaded: {'models': []}
+attempt 3: model not GPU resident, restarting Ollama
+model not fully GPU resident after 3 attempts
+[2026-11-26T03:52:07.002] error: Detected 3 oom_kill events in StepId=10587883.batch. Some of the step tasks have been OOM Killed.

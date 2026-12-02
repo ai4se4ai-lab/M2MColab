@@ -1,0 +1,332 @@
+{
+ "summary": [
+  {
+   "bench": "classeval",
+   "model": "qwen2.5-coder:7b",
+   "condition": "autom2m",
+   "n": 300,
+   "success": 19.0,
+   "admitted": 100.0,
+   "done_precision": 52.5,
+   "median_total": 42173,
+   "mean_total": 49635,
+   "median_out": 8355,
+   "mean_out": 10771,
+   "calls": 44.3,
+   "by_role": {
+    "binding": 26305,
+    "attribution": 14874,
+    "builder": 8455
+   },
+   "seconds": 291.7
+  },
+  {
+   "bench": "classeval",
+   "model": "qwen2.5-coder:7b",
+   "condition": "autom2m_base",
+   "n": 300,
+   "success": 11.3,
+   "admitted": 75.3,
+   "done_precision": 60.0,
+   "median_total": 102769,
+   "mean_total": 110360,
+   "median_out": 17671,
+   "mean_out": 21298,
+   "calls": 76.7,
+   "by_role": {
+    "attribution": 44090,
+    "binding": 34463,
+    "builder": 31807
+   },
+   "seconds": 605.5
+  },
+  {
+   "bench": "classeval",
+   "model": "qwen2.5-coder:7b",
+   "condition": "critic",
+   "n": 300,
+   "success": 22.0,
+   "admitted": null,
+   "done_precision": 24.9,
+   "median_total": 10126,
+   "mean_total": 13758,
+   "median_out": 2552,
+   "mean_out": 3465,
+   "calls": 6.6,
+   "by_role": {
+    "agent": 8999,
+    "builder": 3362,
+    "critic": 1395
+   },
+   "seconds": 76.8
+  },
+  {
+   "bench": "classeval",
+   "model": "qwen2.5-coder:7b",
+   "condition": "free",
+   "n": 300,
+   "success": 19.3,
+   "admitted": null,
+   "done_precision": 23.2,
+   "median_total": 7703,
+   "mean_total": 11936,
+   "median_out": 1899,
+   "mean_out": 3062,
+   "calls": 4.8,
+   "by_role": {
+    "agent": 9938,
+    "builder": 1997
+   },
+   "seconds": 59.1
+  },
+  {
+   "bench": "classeval",
+   "model": "qwen2.5-coder:7b",
+   "condition": "schema",
+   "n": 300,
+   "success": 25.3,
+   "admitted": null,
+   "done_precision": 35.0,
+   "median_total": 16359,
+   "mean_total": 16743,
+   "median_out": 3526,
+   "mean_out": 4362,
+   "calls": 7.7,
+   "by_role": {
+    "agent": 14744,
+    "builder": 1998
+   },
+   "seconds": 113.5
+  },
+  {
+   "bench": "classeval",
+   "model": "qwen2.5-coder:7b",
+   "condition": "single",
+   "n": 299,
+   "success": 33.8,
+   "admitted": null,
+   "done_precision": 52.0,
+   "median_total": 4470,
+   "mean_total": 4206,
+   "median_out": 1260,
+   "mean_out": 1390,
+   "calls": 2.2,
+   "by_role": {
+    "agent": 4206
+   },
+   "seconds": 39.4
+  },
+  {
+   "bench": "classeval",
+   "model": "qwen2.5-coder:7b",
+   "condition": "typed_nc",
+   "n": 299,
+   "success": 15.4,
+   "admitted": 100.0,
+   "done_precision": 57.1,
+   "median_total": 18310,
+   "mean_total": 20498,
+   "median_out": 3948,
+   "mean_out": 4754,
+   "calls": 20.8,
+   "by_role": {
+    "binding": 16669,
+    "builder": 3829
+   },
+   "seconds": 132.3
+  },
+  {
+   "bench": "classeval",
+   "model": "qwen2.5-coder:7b",
+   "condition": "typed_ref",
+   "n": 299,
+   "success": 16.1,
+   "admitted": 100.0,
+   "done_precision": 43.8,
+   "median_total": 46005,
+   "mean_total": 44494,
+   "median_out": 7339,
+   "mean_out": 7450,
+   "calls": 47.1,
+   "by_role": {
+    "binding": 24672,
+    "attribution": 15317,
+    "builder": 4505
+   },
+   "seconds": 271.9
+  },
+  {
+   "bench": "humanevalplus",
+   "model": "qwen2.5-coder:7b",
+   "condition": "autom2m",
+   "n": 491,
+   "success": 82.5,
+   "admitted": 99.4,
+   "done_precision": 88.5,
+   "median_total": 5442,
+   "mean_total": 9779,
+   "median_out": 1389,
+   "mean_out": 2462,
+   "calls": 8.5,
+   "by_role": {
+    "builder": 4856,
+    "binding": 2658,
+    "attribution": 2264
+   },
+   "seconds": 43.9
+  },
+  {
+   "bench": "humanevalplus",
+   "model": "qwen2.5-coder:7b",
+   "condition": "autom2m_base",
+   "n": 492,
+   "success": 47.6,
+   "admitted": 56.9,
+   "done_precision": 90.7,
+   "median_total": 41059,
+   "mean_total": 37385,
+   "median_out": 8917,
+   "mean_out": 8489,
+   "calls": 16.3,
+   "by_role": {
+    "builder": 29972,
+    "attribution": 5352,
+    "binding": 2060
+   },
+   "seconds": 255.6
+  },
+  {
+   "bench": "humanevalplus",
+   "model": "qwen2.5-coder:7b",
+   "condition": "critic",
+   "n": 492,
+   "success": 69.7,
+   "admitted": null,
+   "done_precision": 76.0,
+   "median_total": 6988,
+   "mean_total": 10741,
+   "median_out": 1381,
+   "mean_out": 2773,
+   "calls": 8.3,
+   "by_role": {
+    "agent": 7858,
+    "builder": 2220,
+    "critic": 662
+   },
+   "seconds": 45.8
+  },
+  {
+   "bench": "humanevalplus",
+   "model": "qwen2.5-coder:7b",
+   "condition": "free",
+   "n": 492,
+   "success": 72.8,
+   "admitted": null,
+   "done_precision": 77.1,
+   "median_total": 5625,
+   "mean_total": 9140,
+   "median_out": 999,
+   "mean_out": 2410,
+   "calls": 6.4,
+   "by_role": {
+    "agent": 7633,
+    "builder": 1506
+   },
+   "seconds": 33.6
+  },
+  {
+   "bench": "humanevalplus",
+   "model": "qwen2.5-coder:7b",
+   "condition": "schema",
+   "n": 492,
+   "success": 75.2,
+   "admitted": null,
+   "done_precision": 88.5,
+   "median_total": 6339,
+   "mean_total": 7218,
+   "median_out": 1128,
+   "mean_out": 2034,
+   "calls": 7.6,
+   "by_role": {
+    "agent": 5711,
+    "builder": 1506
+   },
+   "seconds": 39.0
+  },
+  {
+   "bench": "humanevalplus",
+   "model": "qwen2.5-coder:7b",
+   "condition": "single",
+   "n": 492,
+   "success": 85.4,
+   "admitted": null,
+   "done_precision": 87.8,
+   "median_total": 309,
+   "mean_total": 417,
+   "median_out": 138,
+   "mean_out": 169,
+   "calls": 1.1,
+   "by_role": {
+    "agent": 417
+   },
+   "seconds": 4.8
+  },
+  {
+   "bench": "humanevalplus",
+   "model": "qwen2.5-coder:7b",
+   "condition": "typed_nc",
+   "n": 492,
+   "success": 79.1,
+   "admitted": 100.0,
+   "done_precision": 91.4,
+   "median_total": 5030,
+   "mean_total": 5370,
+   "median_out": 1254,
+   "mean_out": 1328,
+   "calls": 5.0,
+   "by_role": {
+    "builder": 3296,
+    "binding": 2074
+   },
+   "seconds": 38.9
+  },
+  {
+   "bench": "humanevalplus",
+   "model": "qwen2.5-coder:7b",
+   "condition": "typed_ref",
+   "n": 490,
+   "success": 67.3,
+   "admitted": 100.0,
+   "done_precision": 76.2,
+   "median_total": 1409,
+   "mean_total": 5328,
+   "median_out": 413,
+   "mean_out": 1157,
+   "calls": 7.7,
+   "by_role": {
+    "binding": 2310,
+    "attribution": 2087,
+    "builder": 929
+   },
+   "seconds": 15.1
+  }
+ ],
+ "paired": {
+  "classeval/qwen2.5-coder:7b": {
+   "pairs": 300,
+   "total_ratio": 2.22,
+   "out_ratio": 1.98,
+   "median_pair_ratio": 2.47,
+   "success_autom2m": 57,
+   "success_autom2m_base": 34
+  },
+  "humanevalplus/qwen2.5-coder:7b": {
+   "pairs": 491,
+   "total_ratio": 3.81,
+   "out_ratio": 3.45,
+   "median_pair_ratio": 4.07,
+   "success_autom2m": 405,
+   "success_autom2m_base": 233
+  }
+ }
+}

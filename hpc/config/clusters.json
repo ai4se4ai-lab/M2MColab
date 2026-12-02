@@ -21,6 +21,13 @@
       "cpu_account": "def-mbabaei_cpu",
       "gres": "gpu:a100:1",
       "work": "/scratch/mbabaei/autom2m"
+    },
+    "nibi": {
+      "host": "nibi.alliancecan.ca",
+      "gpu_account": "def-mbabaei_gpu",
+      "cpu_account": "def-mbabaei_cpu",
+      "gres": "gpu:h100:1",
+      "work": "/scratch/mbabaei/autom2m"
     }
   },
   "ollama_bin_candidates": [

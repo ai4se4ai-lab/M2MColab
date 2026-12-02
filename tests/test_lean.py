@@ -148,3 +148,15 @@ def test_fixpoint_stops_repeated_rejections():
     on.run()
     assert SAMPLER_FIXPOINT.get() is False  # reset after the run
     assert on.llm.calls == off.llm.calls - 1  # the third, identical retry prompt is never sent
+
+
+def test_guard_with_an_undeclared_variable_is_rejected_and_reinferred():
+    t = copy.deepcopy(EXAMPLES[1][1])
+    r = next(r for h in t["handoffs"] for r in h["rules"] if r["name"] == "Plan2Impl")
+    r["from"][1]["var"] = "s"  # the guard still says t.method = d.method
+    res = check(normalize(t))
+    assert any(d.cond == "W1" and "unbound variable 't'" in d.message for d in res.diagnostics)
+    w = infer(t)
+    assert check(normalize(w)).admitted
+    g = next(r for h in w["handoffs"] for r in h["rules"] if r["name"] == "Plan2Impl")["guard"]
+    assert "t." not in g and "s.method" in g

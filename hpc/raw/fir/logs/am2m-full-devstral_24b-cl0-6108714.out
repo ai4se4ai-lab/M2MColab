@@ -1,0 +1,11 @@
+host=fc10512 job=6108714 model=devstral:24b bench=classeval tag=full gpu=NVIDIA H100 80GB HBM3, 81559 MiB
+{"version":"0.32.14"}
+residency size=36836904795 vram=0 ratio=0.000 digest=9bd74193e93935e9
+attempt 1: model not GPU resident, restarting Ollama
+{"version":"0.32.14"}
+residency size=36836904795 vram=0 ratio=0.000 digest=9bd74193e93935e9
+attempt 2: model not GPU resident, restarting Ollama
+{"version":"0.32.14"}
+residency size=36836904795 vram=0 ratio=0.000 digest=9bd74193e93935e9
+attempt 3: model not GPU resident, restarting Ollama
+model not fully GPU resident after 3 attempts

@@ -8,7 +8,7 @@
 #SBATCH --output=%x-%j.out
 set -euo pipefail
 module load StdEnv/2023 python/3.12 2>/dev/null || true
-echo "host=$(hostname) job=$SLURM_JOB_ID model=$MODEL bench=$BENCH tag=$TAG gpu=$(nvidia-smi --query-gpu=name,memory.total --format=csv,noheader | head -1)"
+echo "host=$(hostname) job=$SLURM_JOB_ID model=$MODEL bench=$BENCH tag=$TAG gpu=$( (nvidia-smi --query-gpu=name,memory.total --format=csv,noheader 2>/dev/null || rocm-smi --showproductname 2>/dev/null | grep -m1 -i 'card series') | head -1)"
 W="$AM2M_WORK"
 LOG="$W/logs/ollama_${SLURM_JOB_ID}.log"
 mkdir -p "$W/logs" "$W/results/$TAG"
@@ -48,7 +48,7 @@ done
 # the experiment: AutoM2M code, exported benchmarks, sandbox interpreter, results per tag
 export AM2M_OLLAMA="http://$OLLAMA_HOST" AM2M_RESULTS="$W/results/$TAG" AM2M_DATA_DIR="$W/code/data/benchmarks"
 export AM2M_SANDBOX_PY="$W/venv-sbx/bin/python" NLTK_DATA="$W/nltk_data" HF_DATASETS_OFFLINE=1
-export PYTHONPATH="$W/code/src:$W/code" TMPDIR="${SLURM_TMPDIR:-/tmp}" AM2M_BUILDER="${BUILDER:-v3}"
+export PYTHONPATH="$W/code/src:$W/code" TMPDIR="${SLURM_TMPDIR:-/tmp}" AM2M_BUILDER="${BUILDER:-v3}" AM2M_NUM_CTX="${NUM_CTX:-16384}"
 [ -n "${GATE_BUDGET:-}" ] && export AM2M_GATE_BUDGET_FIXED="$GATE_BUDGET"
 cd "$W/code"
 if [ -n "${STUDY:-}" ]; then
@@ -58,5 +58,5 @@ else
   "$W/venv/bin/python" -m evaluation.run_matrix --bench "$BENCH" --model "$MODEL" --conditions "${CONDITIONS//+/,}" \
     --seeds "${SEEDS//:/,}" --tasks "file:$W/code/$TASKFILE" --workers "${WORKERS:-16}" --tag "${SHARD_TAG:-}"
 fi
-nvidia-smi --query-gpu=name,utilization.gpu,memory.used --format=csv,noheader
+nvidia-smi --query-gpu=name,utilization.gpu,memory.used --format=csv,noheader 2>/dev/null || rocm-smi --showuse --showmemuse 2>/dev/null | grep -i "card\|gpu use" || true
 echo "done $(date -u +%FT%TZ)"

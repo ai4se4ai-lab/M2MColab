@@ -59,3 +59,4 @@ docs/*.xdv
 hpc/.ssh/
 hpc/payload/
 !hpc/**/*.log
+hpc/.phase1_done

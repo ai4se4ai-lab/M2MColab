@@ -252,7 +252,10 @@ def splice_class(frame_src: str, order: list[tuple[str, list[str]]], bodies: dic
         if src is None:
             src = f"def {name}(*args, **kwargs):\n    raise NotImplementedError('{name} pending')"
         try:
-            fn = ast.parse(textwrap.dedent(src)).body[0]
+            parsed = ast.parse(textwrap.dedent(src)).body
+            if not parsed:  # only comments or whitespace: no code at all
+                raise SyntaxError("empty generated code")
+            fn = parsed[0]
             if not isinstance(fn, (ast.FunctionDef, ast.AsyncFunctionDef)):
                 raise SyntaxError("not a function")
         except SyntaxError:

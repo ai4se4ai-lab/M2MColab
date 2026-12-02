@@ -68,7 +68,7 @@ def make_llm(model: str, seed: int, *, keep_text: bool = False, budget: int | No
     from agenthot.llm.metered import MeteredBackend
     from agenthot.llm.ollama_backend import OllamaBackend
 
-    return MeteredBackend(OllamaBackend(OLLAMA, model, seed=seed, num_ctx=16384, timeout=900, max_tokens=4096),
+    return MeteredBackend(OllamaBackend(OLLAMA, model, seed=seed, num_ctx=int(os.environ.get("AM2M_NUM_CTX", "16384")), timeout=900, max_tokens=4096),
                           budget_out=budget, keep_text=keep_text)
 
 
@@ -120,6 +120,9 @@ def run_one(bench: str, task_id: str, condition: str, model: str, seed: int, gat
     except Exception as exc:  # noqa: BLE001
         status = "error"
         detail = {"error": f"{type(exc).__name__}: {exc}", "trace": traceback.format_exc()[-3000:]}
+        am_ = locals().get("am")
+        if am_ is not None:  # the team that was running, so that the error can be reproduced
+            detail["team"] = getattr(am_, "_last_team", None) or (getattr(am_, "_out", None) and am_._out.final_team)
     finally:
         shutil.rmtree(workdir, ignore_errors=True)
     secs = time.time() - t0

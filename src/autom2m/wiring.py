@@ -747,7 +747,8 @@ def _guards(t: dict, ix: _Index) -> None:
                 good = True
                 for p in re.findall(r"(?<!['\"\w])([A-Za-z_]\w*(?:\.[A-Za-z_]\w*)+)", re.sub(r"'[^']*'|\"[^\"]*\"", "''", g)):
                     if p.split(".")[0] not in {s["var"] for s in r["from"]}:
-                        continue
+                        good = False  # a variable the rule does not declare
+                        break
                     pt = ix.typed(r, p)
                     if pt is None or not pt.ok or (pt.views - allowed) or any(rd in stoch for rd in pt.reads):
                         good = False

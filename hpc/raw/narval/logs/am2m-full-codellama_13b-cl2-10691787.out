@@ -1,0 +1,27 @@
+host=ng10703 job=10691787 model=codellama:13b bench=classeval tag=full gpu=NVIDIA A100-SXM4-40GB, 40960 MiB
+{"version":"0.32.14"}
+residency size=27655720140 vram=27655720140 ratio=1.000 digest=9f438cb9cd581fc0
+596 runs to do (4 already done) -> /scratch/mbabaei/autom2m/results/full/raw/classeval__codellama_13b__sh2of4.jsonl
+[1/596 15m eta 148.9h] ClassEval_2 free s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[2/596 15m eta 74.3h] ClassEval_2 schema s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[3/596 15m eta 49.5h] ClassEval_2 critic s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[4/596 30m eta 74.0h] ClassEval_6 free s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[5/596 45m eta 88.7h] ClassEval_6 critic s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[6/596 60m eta 98.5h] ClassEval_2 autom2m s1 not_admitted ok=False done=False rate=0.00 2700.3s out_tok=3
+[7/596 60m eta 84.3h] ClassEval_6 schema s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[8/596 105m eta 128.7h] ClassEval_6 autom2m s1 not_admitted ok=False done=False rate=0.00 2700.4s out_tok=3
+[9/596 120m eta 130.5h] ClassEval_6 typed_nc s1 compile_error ok=False done=False rate=0.00 3600.4s out_tok=4
+[10/596 165m eta 161.2h] ClassEval_6 autom2m_base s1 not_admitted ok=False done=False rate=0.00 2700.4s out_tok=3
+[11/596 180m eta 159.6h] ClassEval_10 single s1 budget ok=False done=False rate=0.00 900.1s out_tok=1
+[12/596 195m eta 158.2h] ClassEval_10 free s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[13/596 225m eta 168.0h] ClassEval_10 critic s1 error ok=False done=False rate=0.00 1779.5s out_tok=186
+[14/596 240m eta 166.1h] ClassEval_10 schema s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[15/596 300m eta 193.5h] ClassEval_10 typed_nc s1 compile_error ok=False done=False rate=0.00 3600.4s out_tok=4
+[16/596 348m eta 210.1h] ClassEval_10 autom2m s1 not_admitted ok=False done=False rate=0.00 2878.6s out_tok=3
+[17/596 552m eta 313.3h] ClassEval_6 typed_ref s1 failed ok=False done=False rate=0.00 26812.7s out_tok=2970
+[18/596 597m eta 319.5h] ClassEval_10 autom2m_base s1 not_admitted ok=False done=False rate=0.00 2700.4s out_tok=3
+[19/596 612m eta 309.8h] ClassEval_14 single s1 budget ok=False done=False rate=0.00 900.1s out_tok=1
+[20/596 627m eta 301.0h] ClassEval_14 free s1 error ok=False done=False rate=0.00 902.5s out_tok=1
+[21/596 642m eta 293.0h] ClassEval_14 critic s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[22/596 657m eta 285.7h] ClassEval_14 schema s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[2026-11-27T03:45:06.849] error: *** JOB 10691787 ON ng10703 CANCELLED AT 2026-11-27T03:45:06 DUE to SIGNAL Terminated ***
