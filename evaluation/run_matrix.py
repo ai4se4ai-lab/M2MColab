@@ -18,6 +18,7 @@ import argparse
 import json
 import os
 import shutil
+import signal
 import statistics
 import time
 import traceback
@@ -209,6 +210,25 @@ def select_tasks(bench: str, spec: str) -> list[str]:
     return spec.split(",") if spec else all_ids
 
 
+_STOPPING = False
+
+
+def _on_term(_sig, _frame) -> None:
+    # fix 31: Slurm's time limit sends SIGTERM to the job and the batch trap stops Ollama; runs still in
+    # flight then fail on their LLM calls and would be recorded as budget / not_admitted / failed outcomes
+    global _STOPPING
+    _STOPPING = True
+
+
+def ollama_alive() -> bool:
+    import requests
+
+    try:
+        return requests.get(f"{OLLAMA}/api/tags", timeout=10).ok
+    except requests.RequestException:
+        return False
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--bench", required=True, choices=["classeval", "humanevalplus"])
@@ -224,6 +244,7 @@ def main(argv=None) -> int:
     seeds = [int(s) for s in a.seeds.split(",")]
     out = raw_path(a.bench, a.model, a.tag)
     out.parent.mkdir(parents=True, exist_ok=True)
+    signal.signal(signal.SIGTERM, _on_term)
     # Single-Gate needs AutoM2M's median: run it in a second phase
     phases = [[c for c in conds if c != "single_gate"], [c for c in conds if c == "single_gate"]]
     for phase in phases:
@@ -245,6 +266,15 @@ def main(argv=None) -> int:
                 except Exception as exc:  # noqa: BLE001
                     row = {"bench": j[0], "task": j[1], "condition": j[2], "model": j[3], "seed": j[4], "status": "error",
                            "success": False, "error": str(exc)[:300]}
+                # fix 31: after the stop signal, or with Ollama gone, a run's outcome is an artefact of the
+                # shutdown, not of the model: drop it so that the next job of the shard runs it again
+                if _STOPPING or (row.get("status") != "error" and not ollama_alive()):
+                    print(f"dropped {row['task']} {row['condition']} s{row['seed']} {row['status']} "
+                          f"({'stop signal' if _STOPPING else 'Ollama unreachable'})", flush=True)
+                    if _STOPPING:
+                        ex.shutdown(wait=False, cancel_futures=True)
+                        break
+                    continue
                 fh.write(json.dumps(row) + "\n")
                 fh.flush()
                 el = time.time() - t0
@@ -252,6 +282,8 @@ def main(argv=None) -> int:
                       f"s{row['seed']} {row['status']} ok={row['success']} done={row.get('declared_done')} "
                       f"rate={row.get('test_pass_rate', 0):.2f} {row.get('seconds', 0)}s "
                       f"out_tok={row.get('total', {}).get('out_tokens')}", flush=True)
+        if _STOPPING:
+            return 0
     return 0
 
 

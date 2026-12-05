@@ -18,7 +18,7 @@ runtime_source=$(cd "$(dirname "$OLLAMA_BIN")/.." && pwd)
 runtime_local="${SLURM_TMPDIR:-/tmp}/am2m-ollama"
 mkdir -p "$runtime_local"
 rsync -a --exclude=vulkan "$runtime_source/" "$runtime_local/"
-export OLLAMA_VULKAN=0 OLLAMA_LOAD_TIMEOUT=10m OLLAMA_NOPRUNE=1 OLLAMA_NO_CLOUD=1
+export OLLAMA_VULKAN=0 OLLAMA_LOAD_TIMEOUT=25m OLLAMA_NOPRUNE=1 OLLAMA_NO_CLOUD=1
 export OLLAMA_HOST="127.0.0.1:$((20000 + SLURM_JOB_ID % 30000))"
 export OLLAMA_NUM_PARALLEL="${PARALLEL:-16}" OLLAMA_MAX_LOADED_MODELS=1 OLLAMA_KEEP_ALIVE=24h
 export OLLAMA_MODELS OLLAMA_CONTEXT_LENGTH="${NUM_CTX:-16384}" OLLAMA_FLASH_ATTENTION=1
