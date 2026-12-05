@@ -1,0 +1,55 @@
+host=ng11001 job=10691818 model=deepseek-coder-v2:16b bench=classeval tag=full gpu=NVIDIA A100-SXM4-40GB, 40960 MiB
+{"version":"0.32.14"}
+residency size=22692652645 vram=22692652645 ratio=1.000 digest=63fb193b3a9b4322
+599 runs to do (1 already done) -> /scratch/mbabaei/autom2m/results/full/raw/classeval__deepseek-coder-v2_16b__sh3of4.jsonl
+[1/599 15m eta 150.0h] ClassEval_3 free s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[2/599 15m eta 74.9h] ClassEval_3 critic s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[3/599 15m eta 49.8h] ClassEval_3 schema s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[4/599 30m eta 74.5h] ClassEval_7 single s1 budget ok=False done=False rate=0.00 900.1s out_tok=1
+[5/599 30m eta 59.5h] ClassEval_7 free s1 error ok=False done=False rate=0.00 900.2s out_tok=1
+[6/599 45m eta 74.2h] ClassEval_3 autom2m s1 not_admitted ok=False done=False rate=0.00 2700.3s out_tok=3
+[7/599 45m eta 63.5h] ClassEval_7 critic s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[8/599 45m eta 55.5h] ClassEval_7 schema s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[9/599 60m eta 65.6h] ClassEval_3 autom2m_base s1 not_admitted ok=False done=False rate=0.00 2700.3s out_tok=3
+[10/599 60m eta 59.0h] ClassEval_3 typed_nc s1 compile_error ok=False done=False rate=0.00 3600.4s out_tok=4
+[11/599 75m eta 66.9h] ClassEval_11 single s1 budget ok=False done=False rate=0.00 900.1s out_tok=1
+[12/599 90m eta 73.4h] ClassEval_7 autom2m s1 not_admitted ok=False done=False rate=0.00 2700.3s out_tok=3
+[13/599 90m eta 67.7h] ClassEval_11 free s1 error ok=False done=False rate=0.00 900.2s out_tok=1
+[14/599 105m eta 73.2h] ClassEval_7 typed_nc s1 compile_error ok=False done=False rate=0.00 3600.4s out_tok=4
+[15/599 105m eta 68.2h] ClassEval_7 autom2m_base s1 not_admitted ok=False done=False rate=0.00 2700.3s out_tok=3
+[16/599 105m eta 63.8h] ClassEval_11 critic s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[17/599 105m eta 59.9h] ClassEval_11 schema s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[18/599 150m eta 80.7h] ClassEval_11 autom2m_base s1 not_admitted ok=False done=False rate=0.00 2700.3s out_tok=3
+[19/599 150m eta 76.4h] ClassEval_11 autom2m s1 not_admitted ok=False done=False rate=0.00 2700.3s out_tok=3
+[20/599 165m eta 79.7h] ClassEval_11 typed_nc s1 compile_error ok=False done=False rate=0.00 3600.4s out_tok=4
+[21/599 165m eta 75.7h] ClassEval_15 single s1 budget ok=False done=False rate=0.00 900.1s out_tok=1
+[22/599 165m eta 72.2h] ClassEval_15 free s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[23/599 180m eta 75.2h] ClassEval_15 schema s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[24/599 180m eta 71.9h] ClassEval_15 critic s1 error ok=False done=False rate=0.00 903.1s out_tok=1
+[25/599 225m eta 86.1h] ClassEval_15 autom2m s1 not_admitted ok=False done=False rate=0.00 2700.3s out_tok=3
+[26/599 225m eta 82.7h] ClassEval_15 typed_nc s1 compile_error ok=False done=False rate=0.00 3600.4s out_tok=4
+[27/599 240m eta 84.8h] ClassEval_19 single s1 budget ok=False done=False rate=0.00 900.1s out_tok=1
+[28/599 255m eta 86.7h] ClassEval_19 free s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[29/599 270m eta 88.5h] ClassEval_15 autom2m_base s1 not_admitted ok=False done=False rate=0.00 2700.3s out_tok=3
+[30/599 270m eta 85.4h] ClassEval_19 critic s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[31/599 285m eta 87.1h] ClassEval_19 schema s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[32/599 330m eta 97.5h] ClassEval_19 autom2m s1 not_admitted ok=False done=False rate=0.00 2700.3s out_tok=3
+[33/599 330m eta 94.4h] ClassEval_19 typed_nc s1 compile_error ok=False done=False rate=0.00 3600.4s out_tok=4
+[34/599 375m eta 103.9h] ClassEval_19 autom2m_base s1 not_admitted ok=False done=False rate=0.00 2700.3s out_tok=3
+[35/599 390m eta 104.8h] ClassEval_23 single s1 budget ok=False done=False rate=0.00 900.1s out_tok=1
+[36/599 390m eta 101.8h] ClassEval_23 free s1 error ok=False done=None rate=0.00 0s out_tok=None
+[37/599 390m eta 98.8h] ClassEval_23 critic s1 error ok=False done=None rate=0.00 0s out_tok=None
+[38/599 390m eta 96.1h] ClassEval_23 schema s1 error ok=False done=None rate=0.00 0s out_tok=None
+[39/599 390m eta 93.4h] ClassEval_23 typed_nc s1 error ok=False done=None rate=0.00 0s out_tok=None
+[40/599 436m eta 101.4h] ClassEval_23 autom2m s1 not_admitted ok=False done=False rate=0.00 2700.3s out_tok=3
+[41/599 500m eta 113.4h] ClassEval_7 typed_ref s1 failed ok=False done=False rate=0.33 27279.2s out_tok=1065
+[42/599 545m eta 120.4h] ClassEval_23 autom2m_base s1 not_admitted ok=False done=False rate=0.00 2700.3s out_tok=3
+[43/599 560m eta 120.6h] ClassEval_27 single s1 budget ok=False done=False rate=0.00 900.1s out_tok=1
+[44/599 575m eta 120.8h] ClassEval_27 free s1 error ok=False done=False rate=0.00 900.2s out_tok=1
+[45/599 590m eta 121.0h] ClassEval_27 critic s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[46/599 605m eta 121.2h] ClassEval_27 schema s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[47/599 660m eta 129.2h] ClassEval_3 typed_ref s1 failed ok=False done=False rate=0.00 39601.4s out_tok=1020
+[48/599 665m eta 127.2h] ClassEval_27 typed_nc s1 compile_error ok=False done=False rate=0.00 3600.5s out_tok=4
+[49/599 675m eta 126.3h] ClassEval_15 typed_ref s1 failed ok=False done=False rate=0.50 29693.9s out_tok=3514
+[2026-11-27T03:45:06.824] error: *** JOB 10691818 ON ng11001 CANCELLED AT 2026-11-27T03:45:06 DUE to SIGNAL Terminated ***
+[50/599 698m eta 127.7h] ClassEval_27 autom2m_base s1 not_admitted ok=False done=False rate=0.00 1375.3s out_tok=3

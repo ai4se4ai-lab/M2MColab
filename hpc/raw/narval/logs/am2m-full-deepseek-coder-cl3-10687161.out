@@ -1,0 +1,6 @@
+host=ng10504 job=10687161 model=deepseek-coder-v2:16b bench=classeval tag=full gpu=NVIDIA A100-SXM4-40GB, 40960 MiB
+{"version":"0.32.14"}
+residency size=22692652645 vram=22692652645 ratio=1.000 digest=63fb193b3a9b4322
+600 runs to do (0 already done) -> /scratch/mbabaei/autom2m/results/full/raw/classeval__deepseek-coder-v2_16b__sh3of4.jsonl
+[2026-11-26T15:55:08.094] error: *** JOB 10687161 ON ng10504 CANCELLED AT 2026-11-26T15:55:08 DUE to SIGNAL Terminated ***
+[1/600 7m eta 66.4h] ClassEval_3 single s1 budget ok=False done=False rate=0.00 398.8s out_tok=1

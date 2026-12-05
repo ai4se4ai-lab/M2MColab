@@ -1,0 +1,9 @@
+host=ng31202 job=10687164 model=deepseek-coder-v2:16b bench=humanevalplus tag=full gpu=NVIDIA A100-SXM4-40GB, 40960 MiB
+{"version":"0.32.14"}
+residency size=22692652645 vram=22692652645 ratio=1.000 digest=63fb193b3a9b4322
+984 runs to do (0 already done) -> /scratch/mbabaei/autom2m/results/full/raw/humanevalplus__deepseek-coder-v2_16b__sh3of4.jsonl
+[2026-11-26T15:55:08.101] error: *** JOB 10687164 ON ng31202 CANCELLED AT 2026-11-26T15:55:08 DUE to SIGNAL Terminated ***
+[1/984 7m eta 107.8h] HumanEval/3 single s1 budget ok=False done=False rate=0.00 393.4s out_tok=1
+[2/984 7m eta 53.8h] HumanEval/3 autom2m_base s1 not_admitted ok=False done=False rate=0.00 393.4s out_tok=3
+[3/984 7m eta 35.9h] HumanEval/3 autom2m s1 not_admitted ok=False done=False rate=0.00 393.4s out_tok=3
+[4/984 7m eta 26.9h] HumanEval/3 typed_nc s1 compile_error ok=False done=False rate=0.00 393.4s out_tok=4

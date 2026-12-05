@@ -1,0 +1,777 @@
+host=ng31202 job=10687171 model=starcoder2:15b bench=classeval tag=full gpu=NVIDIA A100-SXM4-40GB, 40960 MiB
+{"version":"0.32.14"}
+residency size=25420198051 vram=25420198051 ratio=1.000 digest=21ae152d49e026b7
+600 runs to do (0 already done) -> /scratch/mbabaei/autom2m/results/full/raw/classeval__starcoder2_15b__sh0of4.jsonl
+[1/600 0m eta 5.0h] ClassEval_0 critic s1 done ok=False done=True rate=0.00 23.6s out_tok=279
+[2/600 1m eta 2.9h] ClassEval_4 free s1 done ok=False done=True rate=0.00 28.7s out_tok=369
+[3/600 1m eta 3.4h] ClassEval_0 free s1 done ok=False done=True rate=0.00 54.9s out_tok=1159
+[4/600 1m eta 2.9h] ClassEval_4 schema s1 done ok=False done=True rate=0.77 62.4s out_tok=1381
+[5/600 2m eta 3.0h] ClassEval_4 critic s1 done ok=False done=True rate=0.84 84.3s out_tok=2084
+[6/600 5m eta 7.9h] ClassEval_4 single s1 done ok=False done=False rate=0.00 280.4s out_tok=8203
+[7/600 5m eta 7.4h] ClassEval_8 free s1 done ok=False done=True rate=0.00 27.3s out_tok=801
+[8/600 7m eta 8.7h] ClassEval_0 single s1 done ok=False done=False rate=0.00 415.5s out_tok=12288
+[9/600 7m eta 8.0h] ClassEval_8 schema s1 done ok=False done=True rate=0.18 16.6s out_tok=444
+[10/600 8m eta 8.1h] ClassEval_8 single s1 done ok=False done=False rate=0.00 405.6s out_tok=12288
+[11/600 15m eta 13.2h] ClassEval_0 schema s1 done ok=False done=False rate=0.47 879.0s out_tok=26023
+[12/600 24m eta 19.2h] ClassEval_8 critic s1 done ok=False done=False rate=0.00 1096.1s out_tok=32988
+[13/600 34m eta 25.8h] ClassEval_0 typed_ref s1 failed ok=False done=False rate=0.00 2046.7s out_tok=60332
+[14/600 35m eta 24.3h] ClassEval_4 typed_ref s1 failed ok=False done=False rate=0.00 2025.6s out_tok=60135
+[15/600 35m eta 22.7h] ClassEval_0 autom2m_base s1 failed ok=False done=False rate=0.26 2092.7s out_tok=61663
+[16/600 35m eta 21.5h] ClassEval_4 autom2m s1 failed ok=False done=False rate=0.00 2084.5s out_tok=61790
+[17/600 36m eta 20.5h] ClassEval_0 autom2m s1 failed ok=False done=False rate=0.00 2145.1s out_tok=63157
+[18/600 36m eta 19.4h] ClassEval_0 typed_nc s1 failed ok=False done=False rate=0.00 2152.5s out_tok=63296
+[19/600 36m eta 18.4h] ClassEval_4 typed_nc s1 failed ok=False done=False rate=0.00 2133.4s out_tok=63093
+[20/600 37m eta 17.7h] ClassEval_4 autom2m_base s1 failed ok=False done=False rate=0.00 2133.7s out_tok=62956
+[21/600 37m eta 17.2h] ClassEval_12 free s1 done ok=False done=True rate=0.00 160.0s out_tok=4415
+[22/600 38m eta 16.5h] ClassEval_12 critic s1 done ok=False done=True rate=0.00 154.9s out_tok=4316
+[23/600 38m eta 16.0h] ClassEval_16 free s1 done ok=False done=True rate=0.00 37.3s out_tok=1141
+[24/600 39m eta 15.7h] ClassEval_16 critic s1 done ok=False done=True rate=0.58 69.1s out_tok=2050
+[25/600 40m eta 15.4h] ClassEval_16 schema s1 done ok=False done=True rate=0.89 45.2s out_tok=1292
+[26/600 41m eta 14.9h] ClassEval_12 schema s1 done ok=False done=True rate=0.56 310.1s out_tok=8942
+[27/600 41m eta 14.6h] ClassEval_12 single s1 done ok=False done=False rate=0.00 429.7s out_tok=12288
+[28/600 43m eta 14.8h] ClassEval_8 autom2m s1 failed ok=False done=False rate=0.23 2106.9s out_tok=61853
+[29/600 43m eta 14.3h] ClassEval_8 typed_nc s1 failed ok=False done=False rate=0.23 2168.8s out_tok=63594
+[30/600 44m eta 14.1h] ClassEval_16 single s1 done ok=False done=False rate=0.00 415.2s out_tok=12288
+[31/600 45m eta 13.9h] ClassEval_20 free s1 done ok=False done=True rate=0.73 60.4s out_tok=1857
+[32/600 50m eta 14.9h] ClassEval_8 typed_ref s1 failed ok=False done=False rate=0.41 2143.6s out_tok=62555
+[33/600 51m eta 14.5h] ClassEval_20 single s1 done ok=False done=False rate=0.00 421.9s out_tok=12288
+[34/600 51m eta 14.1h] ClassEval_20 critic s1 done ok=False done=False rate=0.00 321.0s out_tok=8979
+[35/600 51m eta 13.8h] ClassEval_20 schema s1 done ok=False done=True rate=0.86 37.2s out_tok=863
+[36/600 59m eta 15.3h] ClassEval_8 autom2m_base s1 failed ok=False done=False rate=0.00 2105.3s out_tok=60409
+[37/600 67m eta 17.1h] ClassEval_12 typed_nc s1 failed ok=False done=False rate=0.00 1883.7s out_tok=54112
+[38/600 68m eta 16.8h] ClassEval_24 single s1 done ok=False done=False rate=0.00 60.7s out_tok=1629
+[39/600 69m eta 16.5h] ClassEval_24 free s1 done ok=False done=True rate=0.00 22.6s out_tok=623
+[40/600 69m eta 16.1h] ClassEval_24 critic s1 done ok=False done=True rate=0.00 11.7s out_tok=327
+[41/600 69m eta 15.7h] ClassEval_24 schema s1 done ok=True done=True rate=1.00 22.6s out_tok=694
+[42/600 72m eta 15.9h] ClassEval_12 autom2m s1 failed ok=False done=False rate=0.00 2143.8s out_tok=61593
+[43/600 72m eta 15.5h] ClassEval_12 autom2m_base s1 failed ok=False done=False rate=0.00 2110.2s out_tok=60759
+[44/600 73m eta 15.3h] ClassEval_12 typed_ref s1 failed ok=False done=False rate=0.22 2197.9s out_tok=62805
+[45/600 74m eta 15.2h] ClassEval_16 typed_nc s1 failed ok=False done=False rate=0.26 2016.1s out_tok=57429
+[46/600 76m eta 15.2h] ClassEval_28 single s1 done ok=False done=False rate=0.00 108.3s out_tok=3293
+[47/600 76m eta 14.9h] ClassEval_28 free s1 done ok=False done=True rate=0.00 18.0s out_tok=434
+[48/600 76m eta 14.6h] ClassEval_16 autom2m s1 failed ok=False done=False rate=0.26 2145.2s out_tok=61239
+[49/600 77m eta 14.3h] ClassEval_28 critic s1 done ok=False done=True rate=0.00 40.4s out_tok=1214
+[50/600 77m eta 14.1h] ClassEval_16 typed_ref s1 failed ok=False done=False rate=0.00 2139.7s out_tok=61372
+[51/600 80m eta 14.3h] ClassEval_16 autom2m_base s1 failed ok=False done=False rate=0.00 2183.1s out_tok=62659
+[52/600 81m eta 14.2h] ClassEval_28 schema s1 done ok=False done=True rate=0.00 289.1s out_tok=7977
+[53/600 85m eta 14.7h] ClassEval_20 typed_nc s1 failed ok=False done=False rate=0.00 2095.9s out_tok=60140
+[54/600 86m eta 14.4h] ClassEval_20 autom2m s1 failed ok=False done=False rate=0.23 2093.0s out_tok=60243
+[55/600 86m eta 14.2h] ClassEval_32 free s1 done ok=False done=True rate=0.00 25.1s out_tok=765
+[56/600 87m eta 14.1h] ClassEval_24 typed_nc s1 failed ok=False done=False rate=0.48 1060.1s out_tok=30952
+[57/600 87m eta 13.9h] ClassEval_32 schema s1 done ok=False done=True rate=0.16 26.6s out_tok=666
+[58/600 88m eta 13.7h] ClassEval_20 typed_ref s1 failed ok=False done=False rate=0.64 2207.3s out_tok=63301
+[59/600 89m eta 13.5h] ClassEval_32 critic s1 done ok=False done=True rate=0.00 152.7s out_tok=4316
+[60/600 92m eta 13.9h] ClassEval_32 single s1 done ok=False done=False rate=0.00 418.9s out_tok=12288
+[61/600 93m eta 13.8h] ClassEval_20 autom2m_base s1 failed ok=False done=False rate=0.41 2092.6s out_tok=60563
+[62/600 101m eta 14.5h] ClassEval_36 single s1 done ok=False done=False rate=0.00 423.5s out_tok=12288
+[63/600 107m eta 15.2h] ClassEval_24 typed_ref s1 failed ok=False done=False rate=0.00 2089.4s out_tok=60659
+[64/600 107m eta 15.0h] ClassEval_24 autom2m_base s1 failed ok=False done=False rate=0.00 2083.4s out_tok=60403
+[65/600 108m eta 14.8h] ClassEval_24 autom2m s1 failed ok=False done=False rate=0.24 2172.2s out_tok=62850
+[66/600 113m eta 15.2h] ClassEval_28 typed_nc s1 failed ok=False done=False rate=0.00 2159.7s out_tok=62228
+[67/600 113m eta 15.0h] ClassEval_36 free s1 done ok=False done=False rate=0.58 745.2s out_tok=20960
+[68/600 113m eta 14.8h] ClassEval_28 autom2m s1 failed ok=False done=False rate=0.00 2181.5s out_tok=62708
+[69/600 115m eta 14.7h] ClassEval_36 critic s1 done ok=False done=False rate=0.00 473.5s out_tok=12900
+[70/600 115m eta 14.6h] ClassEval_28 typed_ref s1 failed ok=False done=False rate=0.48 2129.9s out_tok=60450
+[71/600 117m eta 14.5h] ClassEval_40 free s1 done ok=True done=True rate=1.00 78.9s out_tok=2318
+[72/600 117m eta 14.3h] ClassEval_40 critic s1 done ok=False done=True rate=0.00 24.3s out_tok=315
+[73/600 118m eta 14.2h] ClassEval_40 schema s1 done ok=True done=True rate=1.00 35.4s out_tok=930
+[74/600 118m eta 14.0h] ClassEval_28 autom2m_base s1 failed ok=False done=False rate=0.00 2217.4s out_tok=62690
+[75/600 120m eta 14.0h] ClassEval_32 typed_nc s1 failed ok=False done=False rate=0.00 1974.1s out_tok=56165
+[76/600 122m eta 14.0h] ClassEval_40 single s1 done ok=False done=False rate=0.00 438.6s out_tok=12288
+[77/600 124m eta 14.0h] ClassEval_32 autom2m s1 failed ok=False done=False rate=0.37 2137.7s out_tok=60906
+[78/600 126m eta 14.0h] ClassEval_32 typed_ref s1 failed ok=False done=False rate=0.37 2223.3s out_tok=63210
+[79/600 127m eta 13.9h] ClassEval_44 single s1 done ok=False done=False rate=0.00 194.3s out_tok=5413
+[80/600 130m eta 14.1h] ClassEval_32 autom2m_base s1 failed ok=False done=False rate=0.37 2273.9s out_tok=63998
+[81/600 132m eta 14.1h] ClassEval_44 critic s1 done ok=False done=False rate=0.00 319.9s out_tok=8674
+[82/600 134m eta 14.2h] ClassEval_36 schema s1 done ok=False done=False rate=0.00 1619.6s out_tok=44858
+[83/600 139m eta 14.4h] ClassEval_44 free s1 done ok=False done=False rate=0.00 772.6s out_tok=21320
+[84/600 142m eta 14.6h] ClassEval_44 schema s1 done ok=False done=False rate=0.00 708.1s out_tok=19470
+[85/600 145m eta 14.6h] ClassEval_36 typed_nc s1 failed ok=False done=False rate=0.00 2210.1s out_tok=60709
+[86/600 149m eta 14.9h] ClassEval_36 typed_ref s1 failed ok=False done=False rate=0.00 2176.0s out_tok=60289
+[87/600 150m eta 14.8h] ClassEval_40 typed_nc s1 failed ok=False done=False rate=0.00 1949.1s out_tok=53993
+[88/600 151m eta 14.6h] ClassEval_36 autom2m s1 failed ok=False done=False rate=0.00 2289.6s out_tok=63493
+[89/600 151m eta 14.5h] ClassEval_36 autom2m_base s1 failed ok=False done=False rate=0.00 2265.4s out_tok=62773
+[90/600 151m eta 14.3h] ClassEval_48 critic s1 done ok=False done=True rate=0.00 68.0s out_tok=1792
+[91/600 152m eta 14.2h] ClassEval_48 single s1 done ok=False done=False rate=0.00 463.0s out_tok=12288
+[92/600 155m eta 14.3h] ClassEval_40 autom2m s1 failed ok=False done=False rate=0.00 2217.1s out_tok=61468
+[93/600 157m eta 14.2h] ClassEval_40 typed_ref s1 failed ok=False done=False rate=0.31 2179.8s out_tok=60311
+[94/600 159m eta 14.2h] ClassEval_40 autom2m_base s1 failed ok=False done=False rate=0.00 2205.7s out_tok=61006
+[95/600 159m eta 14.1h] ClassEval_52 free s1 done ok=False done=True rate=0.00 41.4s out_tok=1097
+[96/600 161m eta 14.1h] ClassEval_52 single s1 done ok=False done=False rate=0.00 287.3s out_tok=8270
+[97/600 162m eta 14.0h] ClassEval_52 critic s1 done ok=False done=True rate=0.00 145.3s out_tok=4244
+[98/600 163m eta 13.9h] ClassEval_52 schema s1 done ok=False done=True rate=0.00 49.6s out_tok=891
+[99/600 163m eta 13.8h] ClassEval_48 schema s1 done ok=False done=False rate=0.00 757.1s out_tok=20726
+[100/600 167m eta 13.9h] ClassEval_44 typed_nc s1 failed ok=False done=False rate=0.00 2029.9s out_tok=55009
+[101/600 169m eta 13.9h] ClassEval_48 free s1 done ok=False done=False rate=0.00 1198.8s out_tok=32980
+[102/600 172m eta 14.0h] ClassEval_44 autom2m s1 failed ok=False done=False rate=0.00 2250.3s out_tok=61859
+[103/600 175m eta 14.1h] ClassEval_56 free s1 done ok=False done=True rate=0.00 170.7s out_tok=4261
+[104/600 176m eta 14.0h] ClassEval_44 typed_ref s1 failed ok=False done=False rate=0.13 2224.9s out_tok=60177
+[105/600 177m eta 13.9h] ClassEval_56 single s1 done ok=False done=False rate=0.00 456.1s out_tok=12288
+[106/600 177m eta 13.8h] ClassEval_56 schema s1 done ok=False done=False rate=0.00 84.6s out_tok=2016
+[107/600 180m eta 13.8h] ClassEval_56 critic s1 done ok=False done=False rate=0.00 315.9s out_tok=8426
+[108/600 181m eta 13.8h] ClassEval_44 autom2m_base s1 failed ok=False done=False rate=0.22 2339.5s out_tok=63105
+[109/600 185m eta 13.9h] ClassEval_48 typed_nc s1 failed ok=False done=False rate=0.56 2039.0s out_tok=56431
+[110/600 187m eta 13.9h] ClassEval_52 typed_nc s1 failed ok=False done=False rate=0.31 1533.5s out_tok=41507
+[111/600 189m eta 13.9h] ClassEval_48 autom2m s1 failed ok=False done=False rate=0.31 2256.5s out_tok=62926
+[112/600 189m eta 13.7h] ClassEval_48 typed_ref s1 failed ok=False done=False rate=0.00 2197.9s out_tok=61062
+[113/600 191m eta 13.7h] ClassEval_60 critic s1 done ok=True done=True rate=1.00 123.4s out_tok=3314
+[114/600 192m eta 13.6h] ClassEval_48 autom2m_base s1 failed ok=False done=False rate=0.94 2208.5s out_tok=61451
+[115/600 192m eta 13.5h] ClassEval_60 single s1 done ok=False done=False rate=0.00 427.0s out_tok=12288
+[116/600 199m eta 13.8h] ClassEval_60 free s1 done ok=True done=False rate=1.00 665.5s out_tok=19276
+[117/600 199m eta 13.7h] ClassEval_52 autom2m s1 failed ok=False done=False rate=0.00 2162.5s out_tok=61147
+[118/600 200m eta 13.6h] ClassEval_52 typed_ref s1 failed ok=False done=False rate=0.00 2227.8s out_tok=62446
+[119/600 204m eta 13.7h] ClassEval_60 schema s1 done ok=False done=False rate=0.00 869.9s out_tok=25176
+[120/600 205m eta 13.6h] ClassEval_64 critic s1 done ok=True done=True rate=1.00 55.1s out_tok=1555
+[121/600 205m eta 13.5h] ClassEval_64 schema s1 done ok=True done=True rate=1.00 32.7s out_tok=779
+[122/600 207m eta 13.5h] ClassEval_52 autom2m_base s1 failed ok=False done=False rate=0.00 2399.5s out_tok=63890
+[123/600 207m eta 13.4h] ClassEval_64 single s1 done ok=False done=False rate=0.00 460.3s out_tok=12288
+[124/600 212m eta 13.6h] ClassEval_56 autom2m s1 failed ok=False done=False rate=0.00 2114.1s out_tok=60365
+[125/600 212m eta 13.5h] ClassEval_56 typed_nc s1 failed ok=False done=False rate=0.17 2138.2s out_tok=61047
+[126/600 215m eta 13.5h] ClassEval_56 typed_ref s1 failed ok=False done=False rate=0.33 2100.7s out_tok=60473
+[127/600 216m eta 13.4h] ClassEval_56 autom2m_base s1 failed ok=False done=False rate=0.00 2088.6s out_tok=60119
+[128/600 217m eta 13.3h] ClassEval_68 critic s1 done ok=False done=True rate=0.00 50.4s out_tok=1440
+[129/600 217m eta 13.2h] ClassEval_68 schema s1 done ok=False done=True rate=0.94 29.0s out_tok=866
+[130/600 217m eta 13.1h] ClassEval_68 single s1 done ok=False done=False rate=0.00 292.7s out_tok=8787
+[131/600 220m eta 13.1h] ClassEval_64 free s1 done ok=False done=False rate=0.00 1151.4s out_tok=32980
+[132/600 225m eta 13.3h] ClassEval_68 free s1 done ok=False done=False rate=0.00 594.8s out_tok=17873
+[133/600 225m eta 13.2h] ClassEval_60 typed_nc s1 failed ok=False done=False rate=0.00 2070.2s out_tok=60113
+[134/600 228m eta 13.2h] ClassEval_60 typed_ref s1 failed ok=False done=False rate=0.00 2133.4s out_tok=62003
+[135/600 228m eta 13.1h] ClassEval_60 autom2m s1 failed ok=False done=False rate=0.00 2190.3s out_tok=63832
+<unknown>:17: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:20: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:23: SyntaxWarning: invalid escape sequence '\s'
+[136/600 229m eta 13.0h] ClassEval_72 free s1 done ok=False done=True rate=0.47 70.5s out_tok=1946
+<unknown>:8: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:19: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:30: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:41: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:53: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:62: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:71: SyntaxWarning: invalid escape sequence '\s'
+[137/600 230m eta 13.0h] ClassEval_72 critic s1 done ok=False done=True rate=0.00 108.6s out_tok=3078
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:43: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:73: SyntaxWarning: invalid escape sequence '\s'
+[138/600 233m eta 13.0h] ClassEval_72 single s1 done ok=False done=False rate=0.00 431.2s out_tok=12288
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:43: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:73: SyntaxWarning: invalid escape sequence '\s'
+[139/600 234m eta 12.9h] ClassEval_72 schema s1 done ok=False done=True rate=0.00 303.0s out_tok=8419
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:43: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:73: SyntaxWarning: invalid escape sequence '\s'
+[140/600 235m eta 12.9h] ClassEval_60 autom2m_base s1 failed ok=False done=False rate=0.00 2193.0s out_tok=63250
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:43: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:73: SyntaxWarning: invalid escape sequence '\s'
+[141/600 242m eta 13.1h] ClassEval_64 typed_ref s1 failed ok=False done=False rate=0.16 2112.0s out_tok=62513
+[142/600 243m eta 13.0h] ClassEval_64 typed_nc s1 failed ok=False done=False rate=0.16 2243.5s out_tok=63205
+[143/600 243m eta 12.9h] ClassEval_76 free s1 done ok=False done=True rate=0.00 23.9s out_tok=712
+[144/600 243m eta 12.8h] ClassEval_76 critic s1 done ok=False done=True rate=0.00 10.4s out_tok=293
+[145/600 244m eta 12.8h] ClassEval_64 autom2m s1 failed ok=False done=False rate=0.16 2269.3s out_tok=63183
+[146/600 247m eta 12.8h] ClassEval_64 autom2m_base s1 failed ok=False done=False rate=0.00 2067.5s out_tok=60300
+[147/600 249m eta 12.8h] ClassEval_76 single s1 done ok=False done=False rate=0.00 415.1s out_tok=12288
+[148/600 252m eta 12.8h] ClassEval_68 typed_nc s1 failed ok=False done=False rate=0.25 2060.5s out_tok=61305
+[149/600 253m eta 12.8h] ClassEval_68 autom2m s1 failed ok=False done=False rate=0.31 2150.0s out_tok=63276
+[150/600 255m eta 12.7h] ClassEval_68 typed_ref s1 failed ok=False done=False rate=0.31 2108.8s out_tok=62422
+[151/600 258m eta 12.8h] ClassEval_80 single s1 done ok=False done=False rate=0.00 295.1s out_tok=9115
+[152/600 259m eta 12.7h] ClassEval_80 critic s1 done ok=False done=True rate=0.00 33.3s out_tok=957
+[153/600 259m eta 12.6h] ClassEval_68 autom2m_base s1 failed ok=False done=False rate=0.00 2043.4s out_tok=60272
+[154/600 259m eta 12.5h] ClassEval_80 schema s1 done ok=False done=True rate=0.08 43.8s out_tok=1289
+[155/600 264m eta 12.6h] ClassEval_76 schema s1 done ok=False done=False rate=0.00 1265.5s out_tok=37803
+[156/600 265m eta 12.6h] ClassEval_72 typed_nc s1 failed ok=False done=False rate=0.00 2111.0s out_tok=62240
+[157/600 267m eta 12.6h] ClassEval_80 free s1 done ok=False done=False rate=0.00 734.8s out_tok=21852
+[158/600 267m eta 12.5h] ClassEval_72 autom2m s1 failed ok=False done=False rate=0.00 2075.7s out_tok=61806
+[159/600 268m eta 12.4h] ClassEval_72 typed_ref s1 failed ok=False done=False rate=0.00 2022.6s out_tok=60328
+[160/600 268m eta 12.3h] ClassEval_84 critic s1 done ok=False done=True rate=0.00 37.5s out_tok=1072
+[161/600 269m eta 12.2h] ClassEval_84 schema s1 done ok=False done=True rate=0.71 35.4s out_tok=963
+[162/600 270m eta 12.1h] ClassEval_84 single s1 done ok=False done=False rate=0.00 145.1s out_tok=4157
+[163/600 271m eta 12.1h] ClassEval_72 autom2m_base s1 failed ok=False done=False rate=0.00 2137.5s out_tok=63441
+[164/600 282m eta 12.5h] ClassEval_76 typed_nc s1 failed ok=False done=False rate=0.00 2228.7s out_tok=64040
+[165/600 283m eta 12.4h] ClassEval_76 autom2m s1 failed ok=False done=False rate=0.00 2176.0s out_tok=63271
+[166/600 284m eta 12.4h] ClassEval_76 typed_ref s1 failed ok=False done=False rate=0.08 2114.8s out_tok=61285
+[167/600 286m eta 12.4h] ClassEval_88 single s1 done ok=False done=False rate=0.00 197.4s out_tok=5279
+[168/600 287m eta 12.3h] ClassEval_84 free s1 done ok=False done=False rate=0.00 1177.8s out_tok=32986
+[169/600 287m eta 12.2h] ClassEval_76 autom2m_base s1 failed ok=False done=False rate=0.00 2135.3s out_tok=61478
+[170/600 288m eta 12.1h] ClassEval_88 schema s1 done ok=False done=True rate=0.54 43.0s out_tok=1128
+[171/600 288m eta 12.0h] ClassEval_88 free s1 done ok=False done=True rate=0.00 196.6s out_tok=5284
+[172/600 289m eta 12.0h] ClassEval_88 critic s1 done ok=False done=True rate=0.00 162.4s out_tok=4591
+[173/600 295m eta 12.1h] ClassEval_80 typed_nc s1 failed ok=False done=False rate=0.00 2154.9s out_tok=62058
+[174/600 295m eta 12.0h] ClassEval_80 autom2m s1 failed ok=False done=False rate=0.28 2146.0s out_tok=61761
+[175/600 296m eta 12.0h] ClassEval_92 free s1 done ok=False done=True rate=0.00 73.8s out_tok=2326
+<value>:1: SyntaxWarning: 'list' object is not callable; perhaps you missed a comma?
+[176/600 299m eta 12.0h] ClassEval_80 typed_ref s1 failed ok=False done=False rate=0.00 2091.4s out_tok=60185
+[177/600 300m eta 11.9h] ClassEval_92 schema s1 done ok=False done=True rate=0.24 42.1s out_tok=1163
+[178/600 300m eta 11.9h] ClassEval_80 autom2m_base s1 failed ok=False done=False rate=0.00 2099.2s out_tok=60365
+[179/600 302m eta 11.8h] ClassEval_92 single s1 done ok=False done=False rate=0.00 428.3s out_tok=12288
+[180/600 303m eta 11.8h] ClassEval_84 typed_nc s1 failed ok=False done=False rate=0.24 2045.0s out_tok=58518
+[181/600 305m eta 11.8h] ClassEval_84 autom2m s1 failed ok=False done=False rate=0.00 2130.0s out_tok=60957
+[182/600 307m eta 11.7h] ClassEval_84 typed_ref s1 error ok=False done=False rate=0.00 2169.8s out_tok=62029
+[183/600 309m eta 11.7h] ClassEval_92 critic s1 done ok=False done=False rate=0.00 731.4s out_tok=20838
+[184/600 311m eta 11.7h] ClassEval_96 critic s1 done ok=False done=True rate=0.23 124.4s out_tok=3468
+[185/600 311m eta 11.6h] ClassEval_96 schema s1 done ok=False done=True rate=0.00 7.5s out_tok=192
+[186/600 312m eta 11.6h] ClassEval_96 single s1 done ok=False done=False rate=0.00 437.2s out_tok=12288
+[187/600 319m eta 11.7h] ClassEval_84 autom2m_base s1 failed ok=False done=False rate=0.24 2234.2s out_tok=63845
+[188/600 321m eta 11.7h] ClassEval_96 free s1 done ok=False done=False rate=0.36 870.5s out_tok=25098
+[189/600 323m eta 11.7h] ClassEval_88 typed_ref s1 failed ok=False done=False rate=0.23 2097.4s out_tok=61030
+[190/600 324m eta 11.6h] ClassEval_88 autom2m s1 failed ok=False done=False rate=0.00 2158.4s out_tok=60900
+[191/600 324m eta 11.6h] ClassEval_88 autom2m_base s1 failed ok=False done=False rate=0.00 2081.6s out_tok=60584
+[192/600 324m eta 11.5h] ClassEval_0 free s2 done ok=False done=True rate=0.00 33.3s out_tok=968
+[193/600 325m eta 11.4h] ClassEval_88 typed_nc s1 failed ok=False done=False rate=0.00 2262.5s out_tok=63385
+[194/600 333m eta 11.6h] ClassEval_92 typed_nc s1 failed ok=False done=False rate=0.00 2012.3s out_tok=51006
+[195/600 335m eta 11.6h] ClassEval_0 single s2 done ok=False done=False rate=0.00 747.7s out_tok=12288
+[196/600 343m eta 11.8h] ClassEval_92 autom2m s1 failed ok=False done=False rate=0.00 2553.8s out_tok=63314
+[197/600 343m eta 11.7h] ClassEval_92 autom2m_base s1 failed ok=False done=False rate=0.00 2387.6s out_tok=60815
+[198/600 343m eta 11.6h] ClassEval_0 schema s2 done ok=False done=False rate=0.00 796.2s out_tok=21232
+[199/600 343m eta 11.5h] ClassEval_4 free s2 done ok=False done=True rate=0.00 13.7s out_tok=360
+[200/600 345m eta 11.5h] ClassEval_4 critic s2 done ok=False done=True rate=0.77 64.3s out_tok=1834
+[201/600 345m eta 11.4h] ClassEval_0 critic s2 done ok=False done=False rate=0.00 1255.2s out_tok=28851
+[202/600 345m eta 11.3h] ClassEval_92 typed_ref s1 failed ok=False done=False rate=0.00 2571.1s out_tok=63373
+[203/600 347m eta 11.3h] ClassEval_4 schema s2 done ok=False done=True rate=0.23 132.6s out_tok=3859
+[204/600 350m eta 11.3h] ClassEval_4 single s2 done ok=False done=False rate=0.00 437.7s out_tok=12288
+[205/600 351m eta 11.3h] ClassEval_96 typed_nc s1 failed ok=False done=False rate=0.00 2422.0s out_tok=61714
+[206/600 353m eta 11.2h] ClassEval_96 autom2m s1 failed ok=False done=False rate=0.00 2414.4s out_tok=60230
+[207/600 355m eta 11.2h] ClassEval_8 free s2 done ok=False done=True rate=0.91 150.8s out_tok=4304
+[208/600 355m eta 11.2h] ClassEval_8 critic s2 done ok=False done=True rate=0.00 15.6s out_tok=410
+[209/600 357m eta 11.1h] ClassEval_8 schema s2 done ok=True done=True rate=1.00 86.6s out_tok=2364
+[210/600 358m eta 11.1h] ClassEval_8 single s2 done ok=False done=False rate=0.00 435.4s out_tok=12288
+[211/600 361m eta 11.1h] ClassEval_96 typed_ref s1 failed ok=False done=False rate=0.00 2500.7s out_tok=63952
+[212/600 361m eta 11.0h] ClassEval_0 typed_nc s2 failed ok=False done=False rate=0.47 1887.9s out_tok=52961
+[213/600 365m eta 11.0h] ClassEval_96 autom2m_base s1 failed ok=False done=False rate=0.00 2595.4s out_tok=62082
+[214/600 369m eta 11.1h] ClassEval_12 single s2 done ok=False done=False rate=0.00 286.4s out_tok=8270
+[215/600 370m eta 11.0h] ClassEval_0 autom2m s2 failed ok=False done=False rate=0.00 2211.7s out_tok=62689
+[216/600 372m eta 11.0h] ClassEval_0 typed_ref s2 failed ok=False done=False rate=0.00 2197.7s out_tok=62621
+[217/600 372m eta 10.9h] ClassEval_12 schema s2 done ok=False done=True rate=0.00 20.1s out_tok=484
+[218/600 380m eta 11.1h] ClassEval_0 autom2m_base s2 failed ok=False done=False rate=0.00 2253.0s out_tok=63687
+[219/600 381m eta 11.0h] ClassEval_4 typed_nc s2 failed ok=False done=False rate=0.00 2155.4s out_tok=61019
+[220/600 381m eta 11.0h] ClassEval_4 autom2m s2 failed ok=False done=False rate=0.00 2153.5s out_tok=60803
+[221/600 382m eta 10.9h] ClassEval_12 free s2 done ok=False done=False rate=0.00 736.2s out_tok=20887
+[222/600 382m eta 10.9h] ClassEval_12 critic s2 done ok=False done=False rate=0.00 732.0s out_tok=20847
+[223/600 383m eta 10.8h] ClassEval_16 free s2 done ok=False done=True rate=0.00 28.5s out_tok=890
+[224/600 384m eta 10.7h] ClassEval_4 typed_ref s2 failed ok=False done=False rate=0.00 2210.4s out_tok=62814
+[225/600 384m eta 10.7h] ClassEval_16 schema s2 done ok=False done=True rate=0.53 29.4s out_tok=755
+[226/600 385m eta 10.6h] ClassEval_16 critic s2 done ok=False done=True rate=0.00 138.6s out_tok=4159
+[227/600 386m eta 10.6h] ClassEval_16 single s2 done ok=False done=False rate=0.00 269.6s out_tok=8267
+[228/600 386m eta 10.5h] ClassEval_4 autom2m_base s2 failed ok=False done=False rate=0.00 2168.3s out_tok=62101
+[229/600 393m eta 10.6h] ClassEval_8 typed_nc s2 failed ok=False done=False rate=0.00 2195.3s out_tok=63800
+[230/600 395m eta 10.6h] ClassEval_8 autom2m s2 failed ok=False done=False rate=0.00 2189.5s out_tok=63675
+[231/600 395m eta 10.5h] ClassEval_8 typed_ref s2 failed ok=False done=False rate=0.55 2076.0s out_tok=60023
+[232/600 396m eta 10.5h] ClassEval_20 free s2 done ok=False done=True rate=0.73 43.1s out_tok=1115
+[233/600 396m eta 10.4h] ClassEval_20 single s2 done ok=False done=False rate=0.00 162.0s out_tok=4535
+[234/600 397m eta 10.3h] ClassEval_8 autom2m_base s2 failed ok=False done=False rate=0.45 2113.8s out_tok=61487
+[235/600 405m eta 10.5h] ClassEval_12 typed_nc s2 failed ok=False done=False rate=0.28 1956.6s out_tok=56863
+[236/600 408m eta 10.5h] ClassEval_20 critic s2 done ok=False done=False rate=0.86 751.7s out_tok=20732
+[237/600 416m eta 10.6h] ClassEval_12 autom2m s2 failed ok=False done=False rate=0.00 2114.7s out_tok=60966
+[238/600 417m eta 10.6h] ClassEval_12 autom2m_base s2 failed ok=False done=False rate=0.00 2142.5s out_tok=61636
+[239/600 417m eta 10.5h] ClassEval_24 free s2 done ok=True done=True rate=1.00 42.2s out_tok=1038
+[240/600 418m eta 10.4h] ClassEval_12 typed_ref s2 failed ok=False done=False rate=0.00 2217.1s out_tok=63672
+[241/600 418m eta 10.4h] ClassEval_20 schema s2 done ok=False done=False rate=0.00 1369.0s out_tok=37857
+[242/600 421m eta 10.4h] ClassEval_16 typed_nc s2 failed ok=False done=False rate=0.00 2190.4s out_tok=62402
+[243/600 421m eta 10.3h] ClassEval_24 single s2 done ok=False done=False rate=0.00 307.0s out_tok=8203
+[244/600 422m eta 10.3h] ClassEval_16 autom2m s2 failed ok=False done=False rate=0.00 2198.3s out_tok=62551
+[245/600 423m eta 10.2h] ClassEval_16 typed_ref s2 failed ok=False done=False rate=0.26 2212.7s out_tok=61004
+[246/600 424m eta 10.2h] ClassEval_16 autom2m_base s2 failed ok=False done=False rate=0.26 2227.9s out_tok=62331
+[247/600 426m eta 10.2h] ClassEval_28 free s2 done ok=False done=True rate=0.00 175.5s out_tok=5072
+[248/600 427m eta 10.1h] ClassEval_24 schema s2 done ok=False done=False rate=0.00 564.8s out_tok=15319
+[249/600 429m eta 10.1h] ClassEval_28 critic s2 done ok=False done=True rate=0.00 176.2s out_tok=5081
+[250/600 431m eta 10.0h] ClassEval_28 single s2 done ok=False done=False rate=0.00 453.9s out_tok=12288
+[251/600 431m eta 10.0h] ClassEval_28 schema s2 done ok=False done=True rate=0.00 205.4s out_tok=5049
+[252/600 433m eta 10.0h] ClassEval_20 typed_nc s2 failed ok=False done=False rate=0.00 2222.3s out_tok=60069
+[253/600 435m eta 10.0h] ClassEval_20 autom2m s2 error ok=False done=False rate=0.00 2318.5s out_tok=62748
+[254/600 438m eta 9.9h] ClassEval_24 critic s2 done ok=False done=False rate=0.00 1244.4s out_tok=32922
+[255/600 440m eta 9.9h] ClassEval_32 single s2 done ok=False done=False rate=0.00 308.5s out_tok=8270
+[256/600 443m eta 9.9h] ClassEval_28 autom2m_base s2 not_admitted ok=False done=False rate=0.00 575.8s out_tok=15063
+[257/600 443m eta 9.9h] ClassEval_32 schema s2 done ok=False done=True rate=0.16 20.9s out_tok=560
+[258/600 444m eta 9.8h] ClassEval_20 typed_ref s2 failed ok=False done=False rate=0.18 2379.3s out_tok=63757
+[259/600 447m eta 9.8h] ClassEval_20 autom2m_base s2 failed ok=False done=False rate=0.41 2358.1s out_tok=62462
+[260/600 451m eta 9.8h] ClassEval_32 critic s2 done ok=False done=False rate=0.68 638.6s out_tok=16813
+[261/600 451m eta 9.8h] ClassEval_32 free s2 done ok=False done=False rate=0.00 785.9s out_tok=20777
+[262/600 458m eta 9.9h] ClassEval_24 typed_nc s2 failed ok=False done=False rate=0.48 2389.1s out_tok=63360
+[263/600 459m eta 9.8h] ClassEval_36 single s2 done ok=False done=False rate=0.00 449.7s out_tok=12288
+[264/600 460m eta 9.8h] ClassEval_24 typed_ref s2 failed ok=False done=False rate=0.00 2356.5s out_tok=62502
+[265/600 460m eta 9.7h] ClassEval_24 autom2m s2 failed ok=False done=False rate=0.24 2380.1s out_tok=63291
+[266/600 462m eta 9.7h] ClassEval_24 autom2m_base s2 failed ok=False done=False rate=0.00 2384.2s out_tok=63390
+[267/600 467m eta 9.7h] ClassEval_28 autom2m s2 failed ok=False done=False rate=0.00 2134.6s out_tok=55125
+[268/600 469m eta 9.7h] ClassEval_28 typed_ref s2 failed ok=False done=False rate=0.00 2225.1s out_tok=60417
+[269/600 470m eta 9.6h] ClassEval_28 typed_nc s2 failed ok=False done=False rate=0.00 2445.6s out_tok=61714
+[270/600 471m eta 9.6h] ClassEval_36 critic s2 done ok=False done=False rate=0.65 747.7s out_tok=20708
+[271/600 471m eta 9.5h] ClassEval_40 free s2 done ok=False done=True rate=0.00 7.6s out_tok=188
+[272/600 478m eta 9.6h] ClassEval_40 single s2 done ok=False done=False rate=0.00 445.1s out_tok=12288
+[273/600 478m eta 9.5h] ClassEval_36 free s2 done ok=False done=False rate=0.00 1193.9s out_tok=32838
+[274/600 478m eta 9.5h] ClassEval_40 schema s2 done ok=True done=True rate=1.00 39.8s out_tok=956
+[275/600 480m eta 9.5h] ClassEval_32 typed_nc s2 failed ok=False done=False rate=0.37 2217.8s out_tok=60065
+[276/600 483m eta 9.5h] ClassEval_32 autom2m s2 failed ok=False done=False rate=0.05 2315.1s out_tok=63061
+[277/600 484m eta 9.4h] ClassEval_40 critic s2 done ok=False done=False rate=0.00 758.5s out_tok=20877
+[278/600 484m eta 9.3h] ClassEval_32 typed_ref s2 error ok=False done=False rate=0.00 2214.2s out_tok=60696
+[279/600 488m eta 9.4h] ClassEval_32 autom2m_base s2 failed ok=False done=False rate=0.37 2220.4s out_tok=60558
+[280/600 491m eta 9.4h] ClassEval_36 schema s2 done ok=False done=False rate=0.00 1868.7s out_tok=49993
+[281/600 492m eta 9.3h] ClassEval_44 schema s2 done ok=False done=True rate=0.00 14.1s out_tok=249
+[282/600 492m eta 9.3h] ClassEval_44 single s2 done ok=False done=False rate=0.00 500.6s out_tok=12288
+[283/600 499m eta 9.3h] ClassEval_36 typed_nc s2 failed ok=False done=False rate=0.00 2298.8s out_tok=61220
+[284/600 501m eta 9.3h] ClassEval_36 autom2m s2 failed ok=False done=False rate=0.00 2367.2s out_tok=62881
+[285/600 506m eta 9.3h] ClassEval_44 free s2 done ok=False done=False rate=0.00 1342.8s out_tok=32901
+[286/600 507m eta 9.3h] ClassEval_36 typed_ref s2 failed ok=False done=False rate=0.00 2451.7s out_tok=63334
+[287/600 508m eta 9.2h] ClassEval_44 critic s2 done ok=False done=False rate=0.00 1212.4s out_tok=29592
+[288/600 509m eta 9.2h] ClassEval_48 critic s2 done ok=False done=True rate=0.00 34.1s out_tok=753
+[289/600 509m eta 9.1h] ClassEval_36 autom2m_base s2 failed ok=False done=False rate=0.04 2420.1s out_tok=61709
+[290/600 509m eta 9.1h] ClassEval_48 typed_nc s2 failed ok=False done=False rate=0.00 10.2s out_tok=185
+[291/600 513m eta 9.1h] ClassEval_48 free s2 done ok=False done=True rate=0.25 334.4s out_tok=8326
+[292/600 514m eta 9.0h] ClassEval_48 single s2 done ok=False done=False rate=0.00 484.0s out_tok=12288
+[293/600 516m eta 9.0h] ClassEval_40 typed_nc s2 failed ok=False done=False rate=0.31 2272.5s out_tok=57285
+[294/600 518m eta 9.0h] ClassEval_40 autom2m s2 failed ok=False done=False rate=0.31 2387.5s out_tok=60758
+[295/600 519m eta 8.9h] ClassEval_52 free s2 done ok=False done=True rate=0.00 42.0s out_tok=902
+[296/600 519m eta 8.9h] ClassEval_44 typed_nc s2 failed ok=False done=False rate=0.00 1604.3s out_tok=38666
+[297/600 519m eta 8.8h] ClassEval_52 critic s2 done ok=False done=True rate=0.00 41.6s out_tok=911
+[298/600 520m eta 8.8h] ClassEval_52 schema s2 done ok=False done=True rate=0.00 46.1s out_tok=1373
+[299/600 520m eta 8.7h] ClassEval_48 schema s2 done ok=False done=False rate=0.00 683.5s out_tok=17578
+[300/600 522m eta 8.7h] ClassEval_40 typed_ref s2 failed ok=False done=False rate=0.00 2494.2s out_tok=63444
+[301/600 524m eta 8.7h] ClassEval_52 single s2 done ok=False done=False rate=0.00 455.4s out_tok=12288
+[302/600 525m eta 8.6h] ClassEval_40 autom2m_base s2 failed ok=False done=False rate=0.00 2511.7s out_tok=63803
+[303/600 525m eta 8.6h] ClassEval_56 free s2 done ok=False done=True rate=0.00 10.3s out_tok=269
+[304/600 528m eta 8.6h] ClassEval_56 critic s2 done ok=False done=True rate=0.20 153.9s out_tok=4237
+[305/600 529m eta 8.5h] ClassEval_56 schema s2 done ok=False done=True rate=0.20 61.9s out_tok=1377
+[306/600 531m eta 8.5h] ClassEval_56 single s2 done ok=False done=False rate=0.00 453.2s out_tok=12288
+[307/600 535m eta 8.5h] ClassEval_44 autom2m s2 failed ok=False done=False rate=0.00 2505.5s out_tok=62831
+[308/600 538m eta 8.5h] ClassEval_44 typed_ref s2 failed ok=False done=False rate=0.22 2364.7s out_tok=60801
+[309/600 541m eta 8.5h] ClassEval_44 autom2m_base s2 failed ok=False done=False rate=0.00 2419.0s out_tok=62903
+[310/600 546m eta 8.5h] ClassEval_48 autom2m s2 failed ok=False done=False rate=0.25 2213.3s out_tok=60496
+[311/600 547m eta 8.5h] ClassEval_60 free s2 done ok=False done=True rate=0.00 55.2s out_tok=1584
+[312/600 548m eta 8.4h] ClassEval_60 single s2 done ok=False done=False rate=0.00 424.1s out_tok=12288
+[313/600 550m eta 8.4h] ClassEval_60 critic s2 done ok=True done=True rate=1.00 158.7s out_tok=4299
+[314/600 551m eta 8.4h] ClassEval_60 schema s2 done ok=False done=False rate=0.00 136.9s out_tok=3744
+[315/600 551m eta 8.3h] ClassEval_48 typed_ref s2 failed ok=False done=False rate=0.25 2275.3s out_tok=63008
+[316/600 551m eta 8.3h] ClassEval_48 autom2m_base s2 failed ok=False done=False rate=0.25 2205.5s out_tok=61168
+[317/600 556m eta 8.3h] ClassEval_52 typed_nc s2 failed ok=False done=False rate=0.31 2201.1s out_tok=61245
+[318/600 557m eta 8.2h] ClassEval_52 autom2m s2 failed ok=False done=False rate=0.31 2219.7s out_tok=61433
+[319/600 558m eta 8.2h] ClassEval_52 typed_ref s2 failed ok=False done=False rate=0.62 2233.7s out_tok=60151
+[320/600 560m eta 8.2h] ClassEval_52 autom2m_base s2 failed ok=False done=False rate=0.00 2318.3s out_tok=63818
+[321/600 561m eta 8.1h] ClassEval_64 schema s2 done ok=True done=True rate=1.00 24.4s out_tok=687
+[322/600 561m eta 8.1h] ClassEval_64 single s2 done ok=False done=False rate=0.00 288.1s out_tok=8203
+[323/600 565m eta 8.1h] ClassEval_64 free s2 done ok=False done=False rate=0.00 455.3s out_tok=12709
+[324/600 567m eta 8.0h] ClassEval_56 typed_nc s2 failed ok=False done=False rate=0.00 2275.1s out_tok=63508
+[325/600 568m eta 8.0h] ClassEval_56 autom2m s2 failed ok=False done=False rate=0.00 2231.2s out_tok=63417
+[326/600 570m eta 8.0h] ClassEval_56 typed_ref s2 failed ok=False done=False rate=0.00 2115.2s out_tok=60536
+[327/600 572m eta 8.0h] ClassEval_68 single s2 done ok=False done=False rate=0.00 195.0s out_tok=5368
+[328/600 575m eta 7.9h] ClassEval_56 autom2m_base s2 failed ok=False done=False rate=0.00 2213.9s out_tok=63036
+[329/600 576m eta 7.9h] ClassEval_68 schema s2 done ok=False done=True rate=0.94 38.3s out_tok=1042
+[330/600 576m eta 7.9h] ClassEval_64 critic s2 done ok=True done=False rate=1.00 1085.9s out_tok=30410
+[331/600 584m eta 7.9h] ClassEval_68 critic s2 done ok=False done=False rate=0.00 740.7s out_tok=20803
+[332/600 585m eta 7.9h] ClassEval_68 free s2 done ok=False done=False rate=0.00 891.7s out_tok=24902
+[333/600 585m eta 7.8h] ClassEval_60 typed_nc s2 failed ok=False done=False rate=0.00 2145.4s out_tok=60644
+[334/600 587m eta 7.8h] ClassEval_60 typed_ref s2 failed ok=False done=False rate=0.00 2147.2s out_tok=60404
+[335/600 587m eta 7.7h] ClassEval_60 autom2m s2 failed ok=False done=False rate=0.00 2195.0s out_tok=61685
+[336/600 588m eta 7.7h] ClassEval_72 free s2 done ok=False done=True rate=0.00 63.6s out_tok=1618
+[337/600 589m eta 7.7h] ClassEval_72 critic s2 done ok=False done=True rate=0.00 83.1s out_tok=2158
+[338/600 589m eta 7.6h] ClassEval_60 autom2m_base s2 failed ok=False done=False rate=0.00 2268.9s out_tok=63387
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:43: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:73: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:43: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:73: SyntaxWarning: invalid escape sequence '\s'
+[339/600 591m eta 7.6h] ClassEval_68 autom2m_base s2 not_admitted ok=False done=False rate=0.00 361.5s out_tok=9355
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:43: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:73: SyntaxWarning: invalid escape sequence '\s'
+[340/600 592m eta 7.5h] ClassEval_72 schema s2 done ok=False done=True rate=0.00 262.2s out_tok=7083
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:43: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:73: SyntaxWarning: invalid escape sequence '\s'
+[341/600 593m eta 7.5h] ClassEval_72 single s2 done ok=False done=False rate=0.00 463.6s out_tok=12288
+[342/600 598m eta 7.5h] ClassEval_64 typed_nc s2 failed ok=False done=False rate=0.48 2237.1s out_tok=62123
+[343/600 599m eta 7.5h] ClassEval_64 autom2m s2 failed ok=False done=False rate=0.16 2275.0s out_tok=63349
+[344/600 600m eta 7.4h] ClassEval_76 critic s2 done ok=True done=True rate=1.00 53.9s out_tok=1552
+[345/600 600m eta 7.4h] ClassEval_76 single s2 done ok=False done=False rate=0.00 427.4s out_tok=12288
+[346/600 600m eta 7.3h] ClassEval_76 schema s2 done ok=True done=True rate=1.00 34.7s out_tok=923
+[347/600 601m eta 7.3h] ClassEval_76 free s2 done ok=True done=True rate=1.00 149.3s out_tok=4229
+[348/600 603m eta 7.3h] ClassEval_64 typed_ref s2 failed ok=False done=False rate=0.32 2324.9s out_tok=63403
+[349/600 604m eta 7.2h] ClassEval_64 autom2m_base s2 failed ok=False done=False rate=0.00 2217.2s out_tok=61559
+[350/600 606m eta 7.2h] ClassEval_80 single s2 done ok=False done=False rate=0.00 150.2s out_tok=4549
+[351/600 607m eta 7.2h] ClassEval_80 free s2 done ok=False done=True rate=0.00 70.3s out_tok=1965
+[352/600 608m eta 7.1h] ClassEval_68 typed_nc s2 failed ok=False done=False rate=0.62 1950.6s out_tok=54735
+[353/600 609m eta 7.1h] ClassEval_80 schema s2 done ok=False done=True rate=0.08 60.2s out_tok=1802
+[354/600 611m eta 7.1h] ClassEval_68 autom2m s2 failed ok=False done=False rate=0.00 2123.8s out_tok=60077
+[355/600 618m eta 7.1h] ClassEval_80 critic s2 done ok=False done=False rate=0.00 669.5s out_tok=20626
+[356/600 619m eta 7.1h] ClassEval_68 typed_ref s2 failed ok=False done=False rate=0.00 2110.9s out_tok=61061
+[357/600 624m eta 7.1h] ClassEval_72 typed_nc s2 failed ok=False done=False rate=0.00 2108.9s out_tok=62490
+[358/600 624m eta 7.0h] ClassEval_72 autom2m s2 failed ok=False done=False rate=0.00 2124.1s out_tok=63091
+<unknown>:38: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:48: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:89: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:90: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:97: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:98: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:38: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:48: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:89: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:90: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:97: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:98: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:38: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:48: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:89: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:90: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:97: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:98: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:38: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:48: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:89: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:90: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:97: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:98: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+[359/600 626m eta 7.0h] ClassEval_72 typed_ref s2 failed ok=False done=False rate=0.00 2135.3s out_tok=63485
+[360/600 627m eta 7.0h] ClassEval_84 critic s2 done ok=False done=True rate=0.00 44.0s out_tok=1135
+[361/600 627m eta 6.9h] ClassEval_72 autom2m_base s2 failed ok=False done=False rate=0.00 2114.8s out_tok=62676
+[362/600 628m eta 6.9h] ClassEval_84 schema s2 done ok=False done=True rate=0.00 27.3s out_tok=632
+[363/600 630m eta 6.9h] ClassEval_84 free s2 done ok=False done=False rate=0.00 323.6s out_tok=8736
+[364/600 631m eta 6.8h] ClassEval_84 single s2 done ok=False done=False rate=0.00 444.4s out_tok=12288
+[365/600 634m eta 6.8h] ClassEval_76 typed_nc s2 failed ok=False done=False rate=0.19 2047.1s out_tok=60845
+[366/600 635m eta 6.8h] ClassEval_80 typed_nc s2 failed ok=False done=False rate=0.00 1550.3s out_tok=46332
+[367/600 635m eta 6.7h] ClassEval_88 free s2 done ok=False done=True rate=0.19 25.9s out_tok=740
+[368/600 636m eta 6.7h] ClassEval_76 autom2m s2 failed ok=False done=False rate=0.00 2136.6s out_tok=63554
+[369/600 636m eta 6.6h] ClassEval_76 typed_ref s2 failed ok=False done=False rate=0.38 2134.8s out_tok=63572
+[370/600 639m eta 6.6h] ClassEval_76 autom2m_base s2 failed ok=False done=False rate=0.08 2118.7s out_tok=62947
+[371/600 639m eta 6.6h] ClassEval_88 single s2 done ok=False done=False rate=0.00 302.2s out_tok=8595
+[372/600 643m eta 6.6h] ClassEval_88 critic s2 done ok=False done=False rate=0.00 450.8s out_tok=12686
+[373/600 646m eta 6.6h] ClassEval_80 autom2m s2 failed ok=False done=False rate=0.00 2085.8s out_tok=61536
+[374/600 649m eta 6.5h] ClassEval_88 schema s2 done ok=False done=False rate=0.00 753.1s out_tok=21550
+[375/600 649m eta 6.5h] ClassEval_92 free s2 done ok=False done=True rate=0.00 12.9s out_tok=343
+[376/600 650m eta 6.5h] ClassEval_92 critic s2 done ok=False done=True rate=0.00 70.2s out_tok=2038
+[377/600 651m eta 6.4h] ClassEval_92 single s2 done ok=False done=False rate=0.00 282.8s out_tok=8270
+[378/600 651m eta 6.4h] ClassEval_92 schema s2 done ok=False done=True rate=0.24 49.3s out_tok=1424
+[379/600 654m eta 6.4h] ClassEval_80 typed_ref s2 failed ok=False done=False rate=0.00 2134.4s out_tok=62124
+[380/600 655m eta 6.3h] ClassEval_80 autom2m_base s2 failed ok=False done=False rate=0.04 2128.6s out_tok=61770
+[381/600 663m eta 6.3h] ClassEval_84 autom2m s2 failed ok=False done=False rate=0.24 2104.4s out_tok=60635
+[382/600 663m eta 6.3h] ClassEval_84 typed_nc s2 failed ok=False done=False rate=0.24 2148.1s out_tok=61816
+[383/600 664m eta 6.3h] ClassEval_96 free s2 done ok=False done=True rate=0.36 70.9s out_tok=1986
+[384/600 665m eta 6.2h] ClassEval_96 critic s2 done ok=False done=True rate=0.68 50.1s out_tok=1404
+[385/600 665m eta 6.2h] ClassEval_96 schema s2 done ok=False done=True rate=0.00 6.9s out_tok=183
+[386/600 666m eta 6.2h] ClassEval_84 typed_ref s2 failed ok=False done=False rate=0.00 2183.2s out_tok=62900
+[387/600 668m eta 6.1h] ClassEval_96 single s2 done ok=False done=False rate=0.00 293.1s out_tok=8269
+[388/600 668m eta 6.1h] ClassEval_84 autom2m_base s2 failed ok=False done=False rate=0.52 2217.5s out_tok=63636
+[389/600 673m eta 6.1h] ClassEval_88 typed_nc s2 failed ok=False done=False rate=0.00 2209.1s out_tok=63093
+[390/600 674m eta 6.0h] ClassEval_88 autom2m s2 failed ok=False done=False rate=0.00 2105.3s out_tok=60090
+[391/600 675m eta 6.0h] ClassEval_88 typed_ref s2 failed ok=False done=False rate=0.00 2114.6s out_tok=60473
+[392/600 675m eta 6.0h] ClassEval_0 critic s3 done ok=False done=True rate=0.00 23.7s out_tok=730
+[393/600 678m eta 5.9h] ClassEval_0 schema s3 done ok=False done=True rate=0.00 158.2s out_tok=4462
+[394/600 679m eta 5.9h] ClassEval_88 autom2m_base s2 failed ok=False done=False rate=0.00 2175.0s out_tok=60449
+[395/600 680m eta 5.9h] ClassEval_0 single s3 done ok=False done=False rate=0.00 433.4s out_tok=12288
+[396/600 684m eta 5.9h] ClassEval_0 free s3 done ok=False done=False rate=0.00 583.4s out_tok=16624
+[397/600 686m eta 5.8h] ClassEval_92 typed_nc s2 failed ok=False done=False rate=0.00 2140.2s out_tok=60759
+[398/600 687m eta 5.8h] ClassEval_92 autom2m s2 failed ok=False done=False rate=0.00 2167.0s out_tok=61421
+[399/600 687m eta 5.8h] ClassEval_4 single s3 done ok=False done=False rate=0.00 65.7s out_tok=1661
+[400/600 688m eta 5.7h] ClassEval_4 critic s3 done ok=False done=True rate=0.00 48.9s out_tok=1122
+[401/600 690m eta 5.7h] ClassEval_92 typed_ref s2 error ok=False done=False rate=0.00 2191.4s out_tok=61471
+[402/600 692m eta 5.7h] ClassEval_92 autom2m_base s2 failed ok=False done=False rate=0.00 2249.7s out_tok=63035
+[403/600 702m eta 5.7h] ClassEval_96 typed_nc s2 failed ok=False done=False rate=0.23 2178.3s out_tok=60424
+[404/600 703m eta 5.7h] ClassEval_96 autom2m s2 failed ok=False done=False rate=0.00 2192.1s out_tok=60579
+[405/600 705m eta 5.7h] ClassEval_96 autom2m_base s2 failed ok=False done=False rate=0.00 2198.5s out_tok=60866
+[406/600 705m eta 5.6h] ClassEval_96 typed_ref s2 failed ok=False done=False rate=0.41 2254.7s out_tok=62400
+[407/600 707m eta 5.6h] ClassEval_0 typed_nc s3 failed ok=False done=False rate=0.00 1756.8s out_tok=48301
+[408/600 707m eta 5.5h] ClassEval_4 free s3 done ok=False done=False rate=0.00 1200.2s out_tok=32819
+[409/600 708m eta 5.5h] ClassEval_8 schema s3 done ok=False done=True rate=0.59 36.6s out_tok=949
+[410/600 708m eta 5.5h] ClassEval_8 critic s3 done ok=True done=True rate=1.00 43.4s out_tok=1093
+[411/600 710m eta 5.4h] ClassEval_4 schema s3 done ok=False done=False rate=0.00 1313.5s out_tok=36310
+[412/600 712m eta 5.4h] ClassEval_8 single s3 done ok=False done=False rate=0.00 430.8s out_tok=12288
+[413/600 716m eta 5.4h] ClassEval_0 autom2m s3 failed ok=False done=False rate=0.05 2213.0s out_tok=60998
+[414/600 716m eta 5.4h] ClassEval_0 typed_ref s3 failed ok=False done=False rate=0.00 2175.6s out_tok=60221
+[415/600 720m eta 5.4h] ClassEval_0 autom2m_base s3 failed ok=False done=False rate=0.00 2199.6s out_tok=60717
+[416/600 723m eta 5.3h] ClassEval_12 single s3 done ok=False done=False rate=0.00 442.8s out_tok=12288
+[417/600 725m eta 5.3h] ClassEval_8 free s3 done ok=False done=False rate=0.00 1174.4s out_tok=32973
+[418/600 727m eta 5.3h] ClassEval_4 typed_nc s3 failed ok=False done=False rate=0.00 2218.0s out_tok=61512
+[419/600 729m eta 5.2h] ClassEval_12 schema s3 done ok=False done=True rate=0.00 313.6s out_tok=8871
+[420/600 729m eta 5.2h] ClassEval_4 autom2m s3 failed ok=False done=False rate=0.00 2198.6s out_tok=61194
+[421/600 731m eta 5.2h] ClassEval_12 free s3 done ok=False done=False rate=0.39 879.4s out_tok=24755
+[422/600 733m eta 5.2h] ClassEval_12 critic s3 done ok=False done=False rate=0.00 772.8s out_tok=21841
+[423/600 733m eta 5.1h] ClassEval_16 free s3 done ok=False done=True rate=0.00 10.5s out_tok=294
+[424/600 734m eta 5.1h] ClassEval_16 critic s3 done ok=False done=True rate=0.00 15.9s out_tok=302
+[425/600 738m eta 5.1h] ClassEval_4 typed_ref s3 failed ok=False done=False rate=0.03 2150.1s out_tok=60808
+[426/600 738m eta 5.0h] ClassEval_16 single s3 done ok=False done=False rate=0.00 421.5s out_tok=12288
+[427/600 738m eta 5.0h] ClassEval_4 autom2m_base s3 failed ok=False done=False rate=0.00 2133.9s out_tok=60446
+[428/600 743m eta 5.0h] ClassEval_8 typed_nc s3 error ok=False done=False rate=0.00 2123.9s out_tok=60487
+[429/600 744m eta 4.9h] ClassEval_8 autom2m s3 failed ok=False done=False rate=0.00 2199.4s out_tok=62870
+[430/600 747m eta 4.9h] ClassEval_8 autom2m_base s3 failed ok=False done=False rate=0.00 2118.2s out_tok=60654
+[431/600 747m eta 4.9h] ClassEval_16 schema s3 done ok=False done=False rate=0.53 832.3s out_tok=24258
+[432/600 748m eta 4.8h] ClassEval_20 critic s3 done ok=False done=True rate=0.00 10.0s out_tok=218
+[433/600 748m eta 4.8h] ClassEval_20 schema s3 done ok=False done=True rate=0.86 24.1s out_tok=630
+[434/600 748m eta 4.8h] ClassEval_8 typed_ref s3 failed ok=False done=False rate=0.45 2283.3s out_tok=63483
+[435/600 752m eta 4.8h] ClassEval_20 single s3 done ok=False done=False rate=0.00 440.8s out_tok=12288
+[436/600 754m eta 4.7h] ClassEval_12 typed_nc s3 failed ok=False done=False rate=0.00 1740.8s out_tok=49883
+[437/600 760m eta 4.7h] ClassEval_20 free s3 done ok=False done=False rate=0.73 766.3s out_tok=21464
+[438/600 761m eta 4.7h] ClassEval_24 single s3 done ok=False done=False rate=0.00 39.4s out_tok=1031
+[439/600 763m eta 4.7h] ClassEval_12 autom2m s3 failed ok=False done=False rate=0.00 2104.3s out_tok=60372
+[440/600 764m eta 4.6h] ClassEval_12 typed_ref s3 failed ok=False done=False rate=0.00 2113.5s out_tok=60136
+[441/600 765m eta 4.6h] ClassEval_12 autom2m_base s3 failed ok=False done=False rate=0.61 2140.5s out_tok=61350
+[442/600 773m eta 4.6h] ClassEval_24 free s3 done ok=True done=False rate=1.00 734.8s out_tok=20748
+[443/600 773m eta 4.6h] ClassEval_24 schema s3 done ok=False done=False rate=0.00 553.0s out_tok=15877
+[444/600 773m eta 4.5h] ClassEval_16 autom2m s3 failed ok=False done=False rate=0.42 2115.6s out_tok=60047
+[445/600 774m eta 4.5h] ClassEval_16 typed_ref s3 failed ok=False done=False rate=0.00 2171.6s out_tok=61615
+[446/600 775m eta 4.5h] ClassEval_16 typed_nc s3 failed ok=False done=False rate=0.26 2222.9s out_tok=63091
+[447/600 775m eta 4.4h] ClassEval_24 critic s3 done ok=False done=False rate=0.00 738.6s out_tok=20831
+[448/600 775m eta 4.4h] ClassEval_28 critic s3 done ok=False done=True rate=0.00 28.1s out_tok=813
+[449/600 777m eta 4.4h] ClassEval_28 free s3 done ok=True done=True rate=1.00 62.6s out_tok=1356
+[450/600 777m eta 4.3h] ClassEval_28 schema s3 done ok=False done=True rate=0.86 67.0s out_tok=1193
+[451/600 778m eta 4.3h] ClassEval_28 single s3 done ok=False done=False rate=0.00 203.8s out_tok=5449
+[452/600 780m eta 4.3h] ClassEval_16 autom2m_base s3 failed ok=False done=False rate=0.00 2228.0s out_tok=62389
+[453/600 785m eta 4.2h] ClassEval_20 autom2m s3 failed ok=False done=False rate=0.00 2214.1s out_tok=62764
+[454/600 785m eta 4.2h] ClassEval_20 typed_nc s3 failed ok=False done=False rate=0.23 2243.4s out_tok=63324
+[455/600 788m eta 4.2h] ClassEval_32 free s3 done ok=False done=True rate=0.00 158.3s out_tok=4552
+[456/600 789m eta 4.2h] ClassEval_20 typed_ref s3 failed ok=False done=False rate=0.00 2236.3s out_tok=63853
+[457/600 790m eta 4.1h] ClassEval_32 single s3 done ok=False done=False rate=0.00 292.0s out_tok=8295
+[458/600 791m eta 4.1h] ClassEval_32 critic s3 done ok=False done=True rate=0.00 156.6s out_tok=4190
+[459/600 791m eta 4.0h] ClassEval_32 schema s3 done ok=False done=False rate=0.21 118.5s out_tok=2923
+[460/600 791m eta 4.0h] ClassEval_20 autom2m_base s3 failed ok=False done=False rate=0.00 2242.0s out_tok=63569
+[461/600 801m eta 4.0h] ClassEval_24 typed_nc s3 failed ok=False done=False rate=0.00 2169.2s out_tok=60990
+[462/600 808m eta 4.0h] ClassEval_36 single s3 done ok=False done=False rate=0.00 455.1s out_tok=12288
+[463/600 811m eta 4.0h] ClassEval_24 typed_ref s3 failed ok=False done=False rate=0.71 2257.5s out_tok=62856
+[464/600 811m eta 4.0h] ClassEval_24 autom2m s3 failed ok=False done=False rate=0.00 2288.2s out_tok=63594
+[465/600 811m eta 3.9h] ClassEval_24 autom2m_base s3 failed ok=False done=False rate=0.48 2271.4s out_tok=63187
+[466/600 812m eta 3.9h] ClassEval_36 critic s3 done ok=False done=True rate=0.00 50.8s out_tok=1222
+[467/600 812m eta 3.9h] ClassEval_28 typed_nc s3 failed ok=False done=False rate=0.00 2116.0s out_tok=59003
+[468/600 812m eta 3.8h] ClassEval_36 schema s3 done ok=False done=True rate=0.62 50.4s out_tok=1383
+[469/600 814m eta 3.8h] ClassEval_28 autom2m s3 failed ok=False done=False rate=0.00 2218.6s out_tok=61893
+[470/600 815m eta 3.8h] ClassEval_28 typed_ref s3 failed ok=False done=False rate=0.00 2205.3s out_tok=61516
+[471/600 816m eta 3.7h] ClassEval_28 autom2m_base s3 failed ok=False done=False rate=0.00 2173.7s out_tok=60678
+[472/600 817m eta 3.7h] ClassEval_40 critic s3 done ok=True done=True rate=1.00 35.4s out_tok=1090
+[473/600 818m eta 3.7h] ClassEval_40 schema s3 done ok=False done=True rate=0.75 56.4s out_tok=1799
+[474/600 821m eta 3.6h] ClassEval_40 single s3 done ok=False done=False rate=0.00 429.0s out_tok=12288
+[475/600 823m eta 3.6h] ClassEval_36 free s3 done ok=False done=False rate=0.38 880.1s out_tok=25232
+[476/600 826m eta 3.6h] ClassEval_32 typed_nc s3 failed ok=False done=False rate=0.00 2158.5s out_tok=60467
+[477/600 827m eta 3.6h] ClassEval_32 autom2m s3 failed ok=False done=False rate=0.05 2150.2s out_tok=60322
+[478/600 827m eta 3.5h] ClassEval_32 typed_ref s3 failed ok=False done=False rate=0.00 2189.8s out_tok=61349
+[479/600 827m eta 3.5h] ClassEval_40 free s3 done ok=True done=False rate=1.00 770.9s out_tok=22451
+[480/600 828m eta 3.5h] ClassEval_44 critic s3 done ok=False done=True rate=0.00 32.5s out_tok=912
+[481/600 828m eta 3.4h] ClassEval_44 schema s3 done ok=False done=True rate=0.00 10.1s out_tok=275
+[482/600 828m eta 3.4h] ClassEval_44 typed_nc s3 failed ok=False done=False rate=0.00 5.5s out_tok=120
+[483/600 829m eta 3.3h] ClassEval_32 autom2m_base s3 failed ok=False done=False rate=0.37 2278.9s out_tok=63991
+[484/600 832m eta 3.3h] ClassEval_44 single s3 done ok=False done=False rate=0.00 330.2s out_tok=9059
+[485/600 842m eta 3.3h] ClassEval_44 free s3 done ok=False done=False rate=0.00 803.6s out_tok=22438
+[486/600 842m eta 3.3h] ClassEval_40 typed_nc s3 failed ok=False done=False rate=0.31 1342.8s out_tok=37937
+[487/600 842m eta 3.3h] ClassEval_48 free s3 done ok=False done=True rate=0.00 7.2s out_tok=108
+[488/600 842m eta 3.2h] ClassEval_48 critic s3 done ok=False done=True rate=0.00 20.2s out_tok=595
+[489/600 845m eta 3.2h] ClassEval_48 schema s3 done ok=False done=True rate=0.00 177.1s out_tok=5080
+[490/600 845m eta 3.2h] ClassEval_48 typed_nc s3 failed ok=False done=False rate=0.00 5.5s out_tok=118
+[491/600 848m eta 3.1h] ClassEval_36 typed_nc s3 failed ok=False done=False rate=0.00 2196.0s out_tok=61577
+[492/600 848m eta 3.1h] ClassEval_36 autom2m_base s3 failed ok=False done=False rate=0.00 2182.7s out_tok=60936
+[493/600 849m eta 3.1h] ClassEval_36 autom2m s3 failed ok=False done=False rate=0.00 2211.2s out_tok=61655
+[494/600 850m eta 3.0h] ClassEval_48 single s3 done ok=False done=False rate=0.00 471.0s out_tok=12288
+[495/600 850m eta 3.0h] ClassEval_36 typed_ref s3 failed ok=False done=False rate=0.04 2283.8s out_tok=63539
+[496/600 851m eta 3.0h] ClassEval_52 critic s3 done ok=False done=True rate=0.00 48.2s out_tok=1421
+[497/600 852m eta 2.9h] ClassEval_52 schema s3 done ok=False done=True rate=0.00 49.8s out_tok=894
+[498/600 856m eta 2.9h] ClassEval_52 single s3 done ok=False done=False rate=0.00 475.9s out_tok=12288
+[499/600 860m eta 2.9h] ClassEval_40 autom2m s3 failed ok=False done=False rate=0.62 2367.8s out_tok=61607
+[500/600 860m eta 2.9h] ClassEval_40 typed_ref s3 failed ok=False done=False rate=0.31 2248.6s out_tok=60925
+[501/600 861m eta 2.8h] ClassEval_52 free s3 done ok=False done=False rate=0.00 652.8s out_tok=16693
+[502/600 864m eta 2.8h] ClassEval_40 autom2m_base s3 failed ok=False done=False rate=0.00 2292.2s out_tok=62387
+[503/600 864m eta 2.8h] ClassEval_56 free s3 done ok=False done=True rate=0.00 9.9s out_tok=270
+[504/600 866m eta 2.7h] ClassEval_44 typed_ref s3 failed ok=False done=False rate=0.00 2220.8s out_tok=60163
+[505/600 867m eta 2.7h] ClassEval_56 schema s3 done ok=False done=True rate=0.83 51.7s out_tok=1378
+[506/600 868m eta 2.7h] ClassEval_56 single s3 done ok=False done=False rate=0.00 422.3s out_tok=12288
+[507/600 868m eta 2.7h] ClassEval_44 autom2m s3 failed ok=False done=False rate=0.22 2396.9s out_tok=62315
+[508/600 870m eta 2.6h] ClassEval_44 autom2m_base s3 failed ok=False done=False rate=0.00 2254.2s out_tok=61611
+[509/600 878m eta 2.6h] ClassEval_56 critic s3 done ok=False done=False rate=0.00 805.5s out_tok=23099
+[510/600 884m eta 2.6h] ClassEval_48 autom2m s3 failed ok=False done=False rate=0.31 2284.7s out_tok=63071
+[511/600 884m eta 2.6h] ClassEval_60 free s3 done ok=False done=True rate=0.00 11.2s out_tok=295
+[512/600 884m eta 2.5h] ClassEval_48 autom2m_base s3 failed ok=False done=False rate=0.31 2151.6s out_tok=60068
+[513/600 885m eta 2.5h] ClassEval_60 critic s3 done ok=True done=True rate=1.00 51.1s out_tok=1454
+[514/600 885m eta 2.5h] ClassEval_60 typed_nc s3 failed ok=False done=False rate=0.00 7.7s out_tok=118
+[515/600 885m eta 2.4h] ClassEval_48 typed_ref s3 failed ok=False done=False rate=0.00 2213.4s out_tok=61593
+[516/600 885m eta 2.4h] ClassEval_60 single s3 done ok=False done=False rate=0.00 438.4s out_tok=12288
+[517/600 885m eta 2.4h] ClassEval_60 schema s3 done ok=True done=True rate=1.00 57.1s out_tok=1471
+[518/600 888m eta 2.3h] ClassEval_52 typed_nc s3 failed ok=False done=False rate=0.00 2163.5s out_tok=60844
+[519/600 888m eta 2.3h] ClassEval_64 free s3 done ok=False done=True rate=0.00 10.7s out_tok=295
+[520/600 888m eta 2.3h] ClassEval_64 critic s3 done ok=False done=True rate=0.00 26.3s out_tok=586
+[521/600 889m eta 2.2h] ClassEval_64 schema s3 done ok=False done=True rate=0.16 14.3s out_tok=395
+[522/600 889m eta 2.2h] ClassEval_64 typed_nc s3 failed ok=False done=False rate=0.00 4.3s out_tok=120
+[523/600 892m eta 2.2h] ClassEval_64 single s3 done ok=False done=False rate=0.00 423.8s out_tok=12288
+[524/600 893m eta 2.2h] ClassEval_52 autom2m s3 failed ok=False done=False rate=0.31 2203.0s out_tok=63231
+[525/600 898m eta 2.1h] ClassEval_52 autom2m_base s3 failed ok=False done=False rate=0.00 2243.1s out_tok=63709
+[526/600 901m eta 2.1h] ClassEval_52 typed_ref s3 failed ok=False done=False rate=0.31 2420.7s out_tok=63708
+[527/600 901m eta 2.1h] ClassEval_68 free s3 done ok=False done=True rate=0.00 36.7s out_tok=982
+[528/600 904m eta 2.1h] ClassEval_56 autom2m s3 failed ok=False done=False rate=0.00 2156.9s out_tok=61230
+[529/600 904m eta 2.0h] ClassEval_56 typed_ref s3 failed ok=False done=False rate=0.17 2154.5s out_tok=61135
+[530/600 905m eta 2.0h] ClassEval_56 typed_nc s3 failed ok=False done=False rate=0.00 2265.2s out_tok=64034
+[531/600 905m eta 2.0h] ClassEval_68 single s3 done ok=False done=False rate=0.00 453.2s out_tok=12288
+[532/600 907m eta 1.9h] ClassEval_56 autom2m_base s3 failed ok=False done=False rate=0.00 2222.2s out_tok=63027
+[533/600 911m eta 1.9h] ClassEval_68 critic s3 done ok=False done=False rate=0.94 565.3s out_tok=16498
+[534/600 916m eta 1.9h] ClassEval_68 schema s3 done ok=False done=False rate=0.94 757.1s out_tok=21512
+<unknown>:12: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:23: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:34: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:45: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:57: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:66: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:75: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:12: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:23: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:34: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:45: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:57: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:66: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:75: SyntaxWarning: invalid escape sequence '\s'
+[535/600 917m eta 1.9h] ClassEval_72 free s3 done ok=False done=True rate=0.00 58.2s out_tok=1546
+[536/600 918m eta 1.8h] ClassEval_72 single s3 done ok=False done=False rate=0.00 439.1s out_tok=12288
+[537/600 918m eta 1.8h] ClassEval_72 critic s3 done ok=False done=True rate=0.00 57.5s out_tok=1525
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:43: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:73: SyntaxWarning: invalid escape sequence '\s'
+[538/600 920m eta 1.8h] ClassEval_60 autom2m_base s3 failed ok=False done=False rate=0.00 2116.1s out_tok=60035
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:43: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:73: SyntaxWarning: invalid escape sequence '\s'
+[539/600 921m eta 1.7h] ClassEval_60 typed_ref s3 failed ok=False done=False rate=0.00 2164.4s out_tok=61434
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:43: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:73: SyntaxWarning: invalid escape sequence '\s'
+[540/600 922m eta 1.7h] ClassEval_60 autom2m s3 failed ok=False done=False rate=0.00 2236.3s out_tok=63270
+[541/600 926m eta 1.7h] ClassEval_64 autom2m s3 failed ok=False done=False rate=0.16 2241.4s out_tok=63629
+<unknown>:9: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:14: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:19: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:29: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:34: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:39: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:9: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:14: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:19: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:29: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:34: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:39: SyntaxWarning: invalid escape sequence '\s'
+[542/600 928m eta 1.7h] ClassEval_72 autom2m_base s3 not_admitted ok=False done=False rate=0.00 378.0s out_tok=10535
+[543/600 929m eta 1.6h] ClassEval_64 typed_ref s3 failed ok=False done=False rate=0.32 2223.7s out_tok=62251
+[544/600 930m eta 1.6h] ClassEval_76 critic s3 done ok=True done=True rate=1.00 53.9s out_tok=1478
+[545/600 930m eta 1.6h] ClassEval_76 schema s3 done ok=False done=True rate=0.00 11.7s out_tok=300
+[546/600 931m eta 1.5h] ClassEval_64 autom2m_base s3 failed ok=False done=False rate=0.00 2259.2s out_tok=63024
+[547/600 934m eta 1.5h] ClassEval_76 single s3 done ok=False done=False rate=0.00 476.9s out_tok=12288
+[548/600 935m eta 1.5h] ClassEval_68 typed_nc s3 failed ok=False done=False rate=0.00 1862.3s out_tok=51764
+<unknown>:39: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:44: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:93: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:97: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:39: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:44: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:93: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:97: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:39: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:44: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:93: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:97: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+[549/600 941m eta 1.5h] ClassEval_68 autom2m s3 failed ok=False done=False rate=0.31 2157.4s out_tok=60298
+[550/600 941m eta 1.4h] ClassEval_76 free s3 done ok=False done=False rate=0.00 766.9s out_tok=20785
+[551/600 941m eta 1.4h] ClassEval_68 typed_ref s3 failed ok=False done=False rate=0.00 2155.6s out_tok=60183
+[552/600 941m eta 1.4h] ClassEval_80 critic s3 done ok=False done=True rate=0.00 8.3s out_tok=226
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+[553/600 942m eta 1.3h] ClassEval_80 free s3 done ok=True done=True rate=1.00 48.4s out_tok=1408
+[554/600 942m eta 1.3h] ClassEval_80 schema s3 done ok=False done=True rate=0.96 33.8s out_tok=951
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:9: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:14: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:19: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:29: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:35: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:41: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:9: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:14: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:19: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:29: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:35: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:41: SyntaxWarning: invalid escape sequence '\s'
+[555/600 945m eta 1.3h] ClassEval_68 autom2m_base s3 failed ok=False done=False rate=0.00 2279.6s out_tok=63828
+[556/600 948m eta 1.2h] ClassEval_80 single s3 done ok=False done=False rate=0.00 416.6s out_tok=12288
+[557/600 953m eta 1.2h] ClassEval_72 schema s3 budget ok=False done=False rate=0.00 2124.9s out_tok=60144
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+[558/600 954m eta 1.2h] ClassEval_72 typed_nc s3 failed ok=False done=False rate=0.00 2152.8s out_tok=60914
+[559/600 954m eta 1.2h] ClassEval_84 free s3 done ok=False done=True rate=0.00 14.0s out_tok=298
+[560/600 954m eta 1.1h] ClassEval_84 critic s3 done ok=False done=True rate=0.00 7.8s out_tok=194
+<unknown>:61: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:65: SyntaxWarning: invalid escape sequence '\+'
+<unknown>:61: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:65: SyntaxWarning: invalid escape sequence '\+'
+<unknown>:61: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:65: SyntaxWarning: invalid escape sequence '\+'
+<unknown>:61: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:65: SyntaxWarning: invalid escape sequence '\+'
+<unknown>:61: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:65: SyntaxWarning: invalid escape sequence '\+'
+<unknown>:61: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:65: SyntaxWarning: invalid escape sequence '\+'
+<unknown>:61: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:65: SyntaxWarning: invalid escape sequence '\+'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:39: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:44: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:93: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:97: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:39: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:44: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:93: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:97: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:39: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:44: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:93: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:97: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+[561/600 958m eta 1.1h] ClassEval_72 autom2m s3 failed ok=False done=False rate=0.00 2274.6s out_tok=63997
+[562/600 958m eta 1.1h] ClassEval_72 typed_ref s3 failed ok=False done=False rate=0.00 2252.1s out_tok=63329
+[2026-11-27T07:47:58.065] error: *** JOB 10687171 ON ng31202 CANCELLED AT 2026-11-27T07:47:58 DUE TO TIME LIMIT ***

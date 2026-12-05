@@ -1,0 +1,2602 @@
+host=ng10801 job=10587872 model=granite-code:20b bench=classeval tag=full gpu=NVIDIA A100-SXM4-40GB, 40960 MiB
+{"version":"0.32.14"}
+residency size=13480136539 vram=13480136539 ratio=1.000 digest=59db7b531bb457b1
+600 runs to do (0 already done) -> /scratch/mbabaei/autom2m/results/full/raw/classeval__granite-code_20b__sh0of4.jsonl
+[1/600 1m eta 8.1h] ClassEval_4 single s1 done ok=False done=False rate=0.00 19.5s out_tok=63
+[2/600 1m eta 5.3h] ClassEval_0 typed_nc s1 failed ok=False done=False rate=0.00 35.0s out_tok=632
+[3/600 1m eta 3.6h] ClassEval_4 free s1 done ok=False done=False rate=0.00 35.3s out_tok=269
+[4/600 2m eta 4.1h] ClassEval_4 typed_nc s1 failed ok=False done=False rate=0.00 35.4s out_tok=895
+[5/600 2m eta 3.5h] ClassEval_4 critic s1 done ok=False done=False rate=0.00 55.8s out_tok=836
+[6/600 2m eta 3.1h] ClassEval_0 single s1 done ok=False done=False rate=0.58 81.6s out_tok=1819
+[7/600 3m eta 4.5h] ClassEval_0 autom2m_base s1 not_admitted ok=False done=False rate=0.00 162.5s out_tok=3770
+[8/600 4m eta 4.5h] ClassEval_0 autom2m s1 failed ok=False done=False rate=0.00 191.1s out_tok=3300
+[9/600 4m eta 4.4h] ClassEval_0 schema s1 done ok=False done=False rate=0.32 213.4s out_tok=4695
+[10/600 4m eta 4.2h] ClassEval_8 single s1 done ok=True done=False rate=1.00 62.7s out_tok=1520
+[11/600 4m eta 3.9h] ClassEval_0 free s1 done ok=False done=False rate=0.63 229.3s out_tok=5701
+[12/600 5m eta 3.7h] ClassEval_0 critic s1 done ok=False done=False rate=0.84 242.5s out_tok=6011
+[13/600 5m eta 3.6h] ClassEval_8 typed_nc s1 failed ok=False done=False rate=0.00 31.6s out_tok=809
+[14/600 5m eta 3.7h] ClassEval_4 autom2m_base s1 not_admitted ok=False done=False rate=0.00 204.8s out_tok=5147
+[15/600 6m eta 3.8h] ClassEval_8 schema s1 done ok=True done=True rate=1.00 99.1s out_tok=2375
+[16/600 6m eta 3.7h] ClassEval_8 free s1 done ok=False done=False rate=0.95 139.6s out_tok=3402
+[17/600 7m eta 3.9h] ClassEval_4 autom2m s1 failed ok=False done=False rate=0.00 305.5s out_tok=5797
+[18/600 7m eta 3.7h] ClassEval_0 typed_ref s1 failed ok=False done=False rate=0.53 379.6s out_tok=6119
+[19/600 8m eta 3.8h] ClassEval_12 schema s1 done ok=False done=True rate=0.00 42.4s out_tok=1020
+[20/600 8m eta 3.7h] ClassEval_8 critic s1 done ok=True done=False rate=1.00 213.9s out_tok=5458
+[21/600 8m eta 3.6h] ClassEval_12 typed_nc s1 failed ok=False done=False rate=0.00 12.1s out_tok=271
+[22/600 8m eta 3.5h] ClassEval_12 autom2m s1 not_admitted ok=False done=False rate=0.00 22.9s out_tok=543
+[23/600 8m eta 3.4h] ClassEval_12 single s1 done ok=False done=False rate=0.00 137.7s out_tok=3816
+[24/600 9m eta 3.4h] ClassEval_12 free s1 done ok=False done=False rate=0.00 154.2s out_tok=3733
+[25/600 10m eta 3.8h] ClassEval_16 single s1 done ok=False done=False rate=0.58 95.9s out_tok=2268
+[26/600 11m eta 4.1h] ClassEval_12 critic s1 done ok=False done=False rate=0.00 258.4s out_tok=6082
+[27/600 12m eta 4.1h] ClassEval_16 free s1 done ok=False done=False rate=0.05 183.7s out_tok=4299
+[28/600 12m eta 4.1h] ClassEval_4 schema s1 done ok=False done=False rate=0.00 652.7s out_tok=16633
+[29/600 13m eta 4.1h] ClassEval_12 autom2m_base s1 not_admitted ok=False done=False rate=0.00 269.4s out_tok=6800
+[30/600 13m eta 4.0h] ClassEval_4 typed_ref s1 failed ok=False done=False rate=0.81 660.5s out_tok=14016
+[31/600 13m eta 3.9h] ClassEval_8 autom2m s1 failed ok=False done=False rate=0.00 494.1s out_tok=9085
+[32/600 14m eta 4.1h] ClassEval_20 single s1 done ok=False done=False rate=0.86 55.2s out_tok=1572
+[33/600 14m eta 4.0h] ClassEval_8 typed_ref s1 failed ok=True done=False rate=1.00 549.4s out_tok=10051
+[34/600 14m eta 3.9h] ClassEval_16 schema s1 done ok=False done=True rate=0.00 179.4s out_tok=5069
+[35/600 14m eta 3.9h] ClassEval_12 typed_ref s1 failed ok=False done=False rate=0.33 400.3s out_tok=8654
+[36/600 15m eta 3.9h] ClassEval_20 critic s1 done ok=False done=True rate=0.73 44.0s out_tok=799
+[37/600 15m eta 3.8h] ClassEval_20 schema s1 done ok=False done=True rate=0.73 59.4s out_tok=1427
+[38/600 15m eta 3.7h] ClassEval_16 critic s1 done ok=False done=False rate=0.58 316.7s out_tok=8515
+[39/600 16m eta 3.8h] ClassEval_16 typed_nc s1 failed ok=False done=False rate=0.42 251.7s out_tok=6019
+[40/600 16m eta 3.8h] ClassEval_24 single s1 done ok=True done=True rate=1.00 19.8s out_tok=537
+[41/600 18m eta 4.0h] ClassEval_20 free s1 done ok=False done=False rate=0.73 239.4s out_tok=6079
+[42/600 18m eta 4.0h] ClassEval_20 typed_nc s1 failed ok=False done=False rate=0.73 214.4s out_tok=4352
+[43/600 18m eta 3.9h] ClassEval_24 free s1 done ok=True done=False rate=1.00 109.5s out_tok=2417
+[44/600 18m eta 3.9h] ClassEval_20 autom2m_base s1 not_admitted ok=False done=False rate=0.00 191.2s out_tok=4717
+[45/600 18m eta 3.8h] ClassEval_24 schema s1 done ok=False done=True rate=0.00 18.4s out_tok=377
+[46/600 20m eta 3.9h] ClassEval_16 typed_ref s1 failed ok=False done=False rate=0.53 421.5s out_tok=8379
+[47/600 20m eta 3.9h] ClassEval_20 autom2m s1 failed ok=False done=False rate=0.64 298.2s out_tok=5844
+[48/600 21m eta 4.0h] ClassEval_16 autom2m_base s1 not_admitted ok=False done=False rate=0.00 485.0s out_tok=12141
+[49/600 23m eta 4.2h] ClassEval_24 critic s1 done ok=True done=False rate=1.00 288.9s out_tok=5961
+[50/600 24m eta 4.4h] ClassEval_24 typed_nc s1 failed ok=False done=False rate=0.71 369.5s out_tok=5992
+[51/600 24m eta 4.3h] ClassEval_28 single s1 done ok=False done=False rate=0.24 213.4s out_tok=2463
+[52/600 25m eta 4.3h] ClassEval_8 autom2m_base s1 failed ok=True done=False rate=1.00 1158.7s out_tok=21708
+[53/600 27m eta 4.7h] ClassEval_28 free s1 done ok=False done=False rate=0.24 376.1s out_tok=6820
+[54/600 27m eta 4.6h] ClassEval_28 critic s1 done ok=False done=False rate=0.24 283.7s out_tok=5570
+[55/600 28m eta 4.6h] ClassEval_20 typed_ref s1 failed ok=False done=False rate=0.73 783.1s out_tok=13873
+[56/600 29m eta 4.6h] ClassEval_24 typed_ref s1 failed ok=True done=False rate=1.00 623.4s out_tok=10085
+[57/600 29m eta 4.6h] ClassEval_28 typed_nc s1 failed ok=False done=False rate=0.24 287.8s out_tok=5476
+[58/600 29m eta 4.5h] ClassEval_28 schema s1 done ok=False done=False rate=0.00 294.6s out_tok=6599
+[59/600 30m eta 4.5h] ClassEval_16 autom2m s1 failed ok=False done=False rate=0.58 1057.3s out_tok=23914
+[60/600 30m eta 4.5h] ClassEval_32 schema s1 done ok=False done=True rate=0.37 45.8s out_tok=1008
+[61/600 30m eta 4.4h] ClassEval_32 single s1 done ok=False done=False rate=0.58 106.2s out_tok=2201
+[62/600 31m eta 4.4h] ClassEval_24 autom2m_base s1 failed ok=True done=False rate=1.00 663.0s out_tok=10296
+[63/600 32m eta 4.5h] ClassEval_28 autom2m s1 failed ok=False done=False rate=0.00 418.7s out_tok=7807
+[64/600 33m eta 4.6h] ClassEval_32 free s1 done ok=False done=False rate=0.16 235.6s out_tok=4627
+[65/600 34m eta 4.6h] ClassEval_36 single s1 done ok=False done=False rate=0.73 117.0s out_tok=1866
+[66/600 34m eta 4.6h] ClassEval_32 critic s1 done ok=False done=False rate=0.26 294.2s out_tok=5786
+[67/600 34m eta 4.6h] ClassEval_36 schema s1 done ok=False done=True rate=0.65 29.4s out_tok=624
+[68/600 35m eta 4.5h] ClassEval_32 typed_nc s1 failed ok=False done=False rate=0.11 300.4s out_tok=5565
+[69/600 35m eta 4.5h] ClassEval_28 autom2m_base s1 not_admitted ok=False done=False rate=0.00 448.9s out_tok=10099
+[70/600 36m eta 4.5h] ClassEval_32 autom2m s1 failed ok=False done=False rate=0.37 362.0s out_tok=5867
+[71/600 37m eta 4.6h] ClassEval_36 critic s1 done ok=False done=False rate=0.42 201.8s out_tok=4298
+[72/600 37m eta 4.5h] ClassEval_36 free s1 done ok=False done=False rate=0.73 257.1s out_tok=5603
+[73/600 38m eta 4.5h] ClassEval_24 autom2m s1 failed ok=True done=False rate=1.00 1163.5s out_tok=20380
+[74/600 39m eta 4.6h] ClassEval_40 single s1 done ok=True done=False rate=1.00 109.7s out_tok=2778
+[75/600 39m eta 4.5h] ClassEval_36 typed_nc s1 failed ok=False done=False rate=0.12 270.8s out_tok=6128
+[76/600 39m eta 4.5h] ClassEval_36 autom2m_base s1 not_admitted ok=False done=False rate=0.00 201.1s out_tok=4471
+[77/600 40m eta 4.5h] ClassEval_40 schema s1 done ok=False done=True rate=0.81 50.0s out_tok=1093
+[78/600 41m eta 4.5h] ClassEval_40 typed_nc s1 failed ok=False done=False rate=0.00 109.0s out_tok=2332
+[79/600 41m eta 4.5h] ClassEval_36 autom2m s1 failed ok=False done=False rate=0.54 372.6s out_tok=6698
+[80/600 41m eta 4.5h] ClassEval_40 free s1 done ok=True done=False rate=1.00 265.9s out_tok=6254
+[81/600 42m eta 4.4h] ClassEval_32 typed_ref s1 failed ok=False done=False rate=0.11 705.1s out_tok=12984
+[82/600 43m eta 4.5h] ClassEval_40 critic s1 done ok=True done=False rate=1.00 288.2s out_tok=6605
+[83/600 43m eta 4.4h] ClassEval_44 critic s1 done ok=False done=True rate=0.00 58.0s out_tok=1354
+[84/600 43m eta 4.4h] ClassEval_28 typed_ref s1 failed ok=False done=False rate=0.86 934.7s out_tok=16955
+[85/600 43m eta 4.4h] ClassEval_32 autom2m_base s1 failed ok=False done=False rate=0.21 754.7s out_tok=14191
+[86/600 44m eta 4.3h] ClassEval_36 typed_ref s1 failed ok=False done=False rate=0.54 525.6s out_tok=8503
+[87/600 44m eta 4.3h] ClassEval_44 schema s1 done ok=False done=True rate=0.00 37.4s out_tok=1043
+[88/600 44m eta 4.3h] ClassEval_44 single s1 done ok=False done=False rate=0.00 153.8s out_tok=2550
+[89/600 45m eta 4.3h] ClassEval_48 free s1 done ok=False done=True rate=0.00 24.0s out_tok=676
+[90/600 46m eta 4.3h] ClassEval_48 single s1 done ok=False done=False rate=0.00 83.1s out_tok=2159
+[91/600 46m eta 4.3h] ClassEval_48 schema s1 done ok=False done=True rate=0.00 21.7s out_tok=528
+[92/600 46m eta 4.3h] ClassEval_48 typed_nc s1 failed ok=False done=False rate=0.00 19.4s out_tok=483
+[93/600 46m eta 4.2h] ClassEval_44 free s1 done ok=False done=False rate=0.00 301.0s out_tok=4981
+[94/600 46m eta 4.2h] ClassEval_40 typed_ref s1 failed ok=True done=False rate=1.00 403.3s out_tok=7962
+[95/600 47m eta 4.2h] ClassEval_44 autom2m_base s1 not_admitted ok=False done=False rate=0.00 234.6s out_tok=5884
+[96/600 48m eta 4.2h] ClassEval_48 critic s1 done ok=False done=False rate=0.00 169.4s out_tok=4124
+[97/600 48m eta 4.1h] ClassEval_44 typed_nc s1 failed ok=False done=False rate=0.17 299.4s out_tok=4598
+[98/600 48m eta 4.1h] ClassEval_52 free s1 done ok=False done=True rate=0.00 36.7s out_tok=1040
+[99/600 48m eta 4.1h] ClassEval_52 schema s1 done ok=False done=True rate=0.00 8.6s out_tok=193
+[100/600 48m eta 4.0h] ClassEval_40 autom2m s1 failed ok=False done=False rate=0.31 550.5s out_tok=11642
+[101/600 49m eta 4.0h] ClassEval_44 autom2m s1 failed ok=False done=False rate=0.17 348.5s out_tok=6080
+[102/600 49m eta 4.0h] ClassEval_52 typed_nc s1 failed ok=False done=False rate=0.00 12.8s out_tok=317
+[103/600 50m eta 4.1h] ClassEval_52 single s1 done ok=False done=False rate=0.00 120.5s out_tok=1938
+[104/600 51m eta 4.0h] ClassEval_48 autom2m s1 failed ok=False done=False rate=0.62 266.6s out_tok=5858
+[105/600 52m eta 4.1h] ClassEval_48 typed_ref s1 failed ok=False done=False rate=0.62 325.7s out_tok=6039
+[106/600 52m eta 4.0h] ClassEval_52 autom2m_base s1 not_admitted ok=False done=False rate=0.00 197.6s out_tok=4604
+[107/600 53m eta 4.0h] ClassEval_40 autom2m_base s1 failed ok=False done=False rate=0.31 715.4s out_tok=14823
+[108/600 53m eta 4.0h] ClassEval_56 schema s1 done ok=False done=True rate=0.20 49.4s out_tok=1250
+[109/600 53m eta 4.0h] ClassEval_56 single s1 done ok=False done=False rate=0.87 140.4s out_tok=3330
+[110/600 53m eta 3.9h] ClassEval_52 critic s1 done ok=False done=False rate=0.00 250.4s out_tok=5350
+[111/600 54m eta 4.0h] ClassEval_48 autom2m_base s1 failed ok=False done=False rate=0.62 460.4s out_tok=10788
+[112/600 55m eta 4.0h] ClassEval_56 typed_nc s1 failed ok=False done=False rate=0.50 118.8s out_tok=2818
+[113/600 55m eta 4.0h] ClassEval_56 critic s1 done ok=False done=False rate=0.20 197.5s out_tok=5157
+[114/600 55m eta 3.9h] ClassEval_60 single s1 done ok=True done=False rate=1.00 78.3s out_tok=1893
+[115/600 56m eta 3.9h] ClassEval_60 schema s1 done ok=False done=True rate=0.00 20.9s out_tok=420
+[116/600 56m eta 3.9h] ClassEval_56 free s1 done ok=False done=False rate=0.30 319.3s out_tok=8201
+[117/600 58m eta 4.0h] ClassEval_60 critic s1 done ok=True done=False rate=1.00 169.1s out_tok=4165
+[118/600 58m eta 4.0h] ClassEval_44 typed_ref s1 failed ok=False done=False rate=0.22 893.9s out_tok=19194
+[119/600 59m eta 3.9h] ClassEval_60 free s1 done ok=True done=False rate=1.00 231.9s out_tok=6247
+[120/600 59m eta 3.9h] ClassEval_56 autom2m_base s1 not_admitted ok=False done=False rate=0.00 363.3s out_tok=10193
+[121/600 59m eta 3.9h] ClassEval_64 single s1 done ok=True done=True rate=1.00 26.3s out_tok=721
+[122/600 59m eta 3.9h] ClassEval_64 free s1 done ok=False done=True rate=0.16 31.4s out_tok=592
+[123/600 60m eta 3.9h] ClassEval_60 typed_nc s1 failed ok=True done=False rate=1.00 266.6s out_tok=5833
+[124/600 61m eta 3.9h] ClassEval_64 schema s1 done ok=False done=True rate=0.16 74.5s out_tok=745
+[125/600 62m eta 3.9h] ClassEval_56 typed_ref s1 failed ok=False done=False rate=0.83 568.1s out_tok=10635
+[126/600 63m eta 4.0h] ClassEval_60 autom2m s1 failed ok=True done=False rate=1.00 432.1s out_tok=7457
+[127/600 63m eta 3.9h] ClassEval_56 autom2m s1 failed ok=False done=False rate=0.50 636.2s out_tok=12891
+[128/600 64m eta 3.9h] ClassEval_52 autom2m s1 failed ok=False done=False rate=0.00 877.9s out_tok=13080
+[129/600 65m eta 4.0h] ClassEval_68 single s1 done ok=False done=False rate=0.94 124.5s out_tok=2597
+[130/600 66m eta 3.9h] ClassEval_64 typed_nc s1 failed ok=False done=False rate=0.81 318.2s out_tok=4891
+[131/600 66m eta 4.0h] ClassEval_64 critic s1 done ok=True done=False rate=1.00 440.2s out_tok=7778
+[132/600 67m eta 3.9h] ClassEval_68 schema s1 done ok=False done=True rate=0.94 73.4s out_tok=1769
+[133/600 68m eta 4.0h] ClassEval_60 typed_ref s1 failed ok=True done=False rate=1.00 580.2s out_tok=8842
+[134/600 68m eta 4.0h] ClassEval_68 free s1 done ok=False done=False rate=0.94 260.9s out_tok=6754
+[135/600 69m eta 4.0h] ClassEval_64 typed_ref s1 failed ok=True done=False rate=1.00 394.1s out_tok=5763
+[136/600 69m eta 3.9h] ClassEval_68 typed_nc s1 failed ok=False done=False rate=0.88 150.7s out_tok=3322
+[137/600 69m eta 3.9h] ClassEval_68 critic s1 done ok=False done=False rate=0.88 240.9s out_tok=6321
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:22: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:34: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:46: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:59: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:69: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:79: SyntaxWarning: invalid escape sequence '\s'
+[138/600 70m eta 3.9h] ClassEval_72 single s1 done ok=False done=False rate=0.88 86.6s out_tok=2271
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:22: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:34: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:46: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:59: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:69: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:79: SyntaxWarning: invalid escape sequence '\s'
+[139/600 71m eta 3.9h] ClassEval_72 schema s1 done ok=False done=True rate=0.00 20.6s out_tok=444
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:22: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:34: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:46: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:59: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:69: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:79: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:43: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:73: SyntaxWarning: invalid escape sequence '\s'
+[140/600 71m eta 3.9h] ClassEval_72 typed_nc s1 failed ok=False done=False rate=0.00 17.3s out_tok=365
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:22: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:34: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:46: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:59: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:69: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:79: SyntaxWarning: invalid escape sequence '\s'
+[141/600 71m eta 3.9h] ClassEval_68 autom2m s1 failed ok=False done=False rate=0.31 281.2s out_tok=5866
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:43: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:73: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:22: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:34: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:46: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:59: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:69: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:79: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:43: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:73: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:22: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:34: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:46: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:59: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:69: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:79: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:22: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:34: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:46: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:59: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:69: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:79: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:22: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:34: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:46: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:59: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:69: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:79: SyntaxWarning: invalid escape sequence '\s'
+[142/600 73m eta 3.9h] ClassEval_68 typed_ref s1 failed ok=False done=False rate=0.94 346.5s out_tok=6983
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:22: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:34: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:46: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:59: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:69: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:79: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:22: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:34: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:46: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:59: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:69: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:79: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<value>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:22: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:34: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:46: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:59: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:69: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:79: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<value>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:22: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:34: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:46: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:59: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:69: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:79: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:22: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:34: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:46: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:22: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:34: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:46: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:59: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:69: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:79: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:20: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:44: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+[143/600 76m eta 4.1h] ClassEval_72 free s1 done ok=False done=False rate=0.00 442.7s out_tok=12168
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<value>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<value>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+[144/600 76m eta 4.0h] ClassEval_76 single s1 done ok=False done=False rate=0.00 5.2s out_tok=71
+[145/600 76m eta 4.0h] ClassEval_64 autom2m s1 failed ok=False done=False rate=0.81 940.9s out_tok=17401
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+[146/600 77m eta 4.0h] ClassEval_76 free s1 done ok=False done=False rate=0.00 25.2s out_tok=231
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:22: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:34: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:46: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:59: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:69: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:79: SyntaxWarning: invalid escape sequence '\s'
+[147/600 77m eta 3.9h] ClassEval_72 critic s1 done ok=True done=False rate=1.00 439.5s out_tok=11975
+[148/600 77m eta 3.9h] ClassEval_76 typed_nc s1 failed ok=False done=False rate=0.00 11.3s out_tok=158
+[149/600 77m eta 3.9h] ClassEval_76 critic s1 done ok=False done=False rate=0.00 41.3s out_tok=646
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:43: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:73: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+[150/600 79m eta 4.0h] ClassEval_68 autom2m_base s1 failed ok=False done=False rate=0.56 640.8s out_tok=14134
+[151/600 79m eta 3.9h] ClassEval_60 autom2m_base s1 failed ok=False done=False rate=0.00 1276.9s out_tok=28109
+<unknown>:7: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+[152/600 80m eta 3.9h] ClassEval_76 schema s1 done ok=False done=True rate=0.00 207.5s out_tok=5503
+[153/600 81m eta 3.9h] ClassEval_76 autom2m s1 failed ok=False done=False rate=0.27 209.4s out_tok=4358
+[154/600 81m eta 3.9h] ClassEval_80 single s1 done ok=True done=True rate=1.00 113.3s out_tok=3193
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+[155/600 82m eta 3.9h] ClassEval_80 schema s1 done ok=False done=True rate=0.92 46.4s out_tok=1131
+<value>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+[156/600 83m eta 3.9h] ClassEval_72 autom2m s1 failed ok=False done=False rate=0.59 707.7s out_tok=16740
+[157/600 83m eta 3.9h] ClassEval_72 autom2m_base s1 not_admitted ok=False done=False rate=0.00 559.4s out_tok=13348
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<value>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+[158/600 84m eta 3.9h] ClassEval_80 free s1 done ok=True done=False rate=1.00 233.3s out_tok=5908
+<unknown>:17: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:20: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:23: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:17: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:20: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:23: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:17: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:20: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:23: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+[159/600 85m eta 3.9h] ClassEval_52 typed_ref s1 failed ok=False done=False rate=0.31 2165.0s out_tok=22187
+<unknown>:20: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:23: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:26: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:20: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:23: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:26: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:20: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:23: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:26: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+[160/600 86m eta 3.9h] ClassEval_80 critic s1 done ok=True done=False rate=1.00 301.0s out_tok=7301
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+[161/600 86m eta 3.9h] ClassEval_80 typed_nc s1 failed ok=False done=False rate=0.36 231.7s out_tok=4837
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+[162/600 86m eta 3.9h] ClassEval_76 autom2m_base s1 not_admitted ok=False done=False rate=0.00 422.0s out_tok=11229
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+[163/600 86m eta 3.9h] ClassEval_84 single s1 done ok=False done=False rate=0.76 90.5s out_tok=2318
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<value>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+[164/600 86m eta 3.8h] ClassEval_72 typed_ref s1 failed ok=False done=False rate=0.78 896.3s out_tok=18600
+[165/600 87m eta 3.8h] ClassEval_84 schema s1 done ok=False done=True rate=0.71 46.0s out_tok=916
+[166/600 87m eta 3.8h] ClassEval_76 typed_ref s1 failed ok=True done=False rate=1.00 601.1s out_tok=11690
+[167/600 88m eta 3.8h] ClassEval_80 autom2m s1 failed ok=False done=False rate=0.16 313.3s out_tok=6385
+[168/600 88m eta 3.8h] ClassEval_64 autom2m_base s1 failed ok=True done=False rate=1.00 1491.1s out_tok=30060
+[169/600 88m eta 3.8h] ClassEval_84 critic s1 done ok=False done=True rate=0.71 152.3s out_tok=3936
+[170/600 89m eta 3.8h] ClassEval_88 single s1 done ok=False done=False rate=0.31 86.0s out_tok=2303
+[171/600 90m eta 3.8h] ClassEval_84 typed_nc s1 failed ok=False done=False rate=0.00 208.9s out_tok=4007
+[172/600 90m eta 3.7h] ClassEval_84 free s1 done ok=False done=False rate=0.71 254.6s out_tok=6379
+[173/600 90m eta 3.7h] ClassEval_88 schema s1 done ok=False done=True rate=0.00 39.5s out_tok=855
+[174/600 90m eta 3.7h] ClassEval_88 typed_nc s1 failed ok=False done=False rate=0.00 38.5s out_tok=1015
+[175/600 90m eta 3.7h] ClassEval_88 critic s1 done ok=False done=False rate=0.31 118.6s out_tok=2653
+[176/600 91m eta 3.6h] ClassEval_88 free s1 done ok=False done=False rate=0.23 167.2s out_tok=4117
+[177/600 92m eta 3.6h] ClassEval_92 single s1 done ok=False done=False rate=0.24 69.8s out_tok=1781
+[178/600 93m eta 3.7h] ClassEval_92 free s1 done ok=False done=False rate=0.00 111.9s out_tok=2759
+[179/600 93m eta 3.7h] ClassEval_80 typed_ref s1 failed ok=False done=False rate=0.68 640.5s out_tok=12356
+[180/600 93m eta 3.6h] ClassEval_92 schema s1 done ok=False done=True rate=0.00 45.9s out_tok=1179
+[181/600 94m eta 3.6h] ClassEval_88 autom2m_base s1 not_admitted ok=False done=False rate=0.00 228.5s out_tok=5901
+[182/600 94m eta 3.6h] ClassEval_84 autom2m s1 failed ok=False done=False rate=0.48 481.0s out_tok=10559
+[183/600 95m eta 3.6h] ClassEval_92 critic s1 done ok=False done=False rate=0.00 209.3s out_tok=5717
+[184/600 95m eta 3.6h] ClassEval_96 single s1 done ok=False done=False rate=0.00 11.9s out_tok=63
+[185/600 96m eta 3.6h] ClassEval_96 free s1 done ok=False done=False rate=0.00 35.5s out_tok=330
+[186/600 96m eta 3.6h] ClassEval_92 autom2m s1 not_admitted ok=False done=False rate=0.00 165.4s out_tok=4430
+[187/600 96m eta 3.5h] ClassEval_96 critic s1 done ok=False done=False rate=0.00 30.8s out_tok=367
+[188/600 97m eta 3.5h] ClassEval_96 typed_nc s1 failed ok=False done=False rate=0.00 11.4s out_tok=308
+[189/600 97m eta 3.5h] ClassEval_96 autom2m s1 not_admitted ok=False done=False rate=0.00 29.0s out_tok=745
+[190/600 98m eta 3.5h] ClassEval_92 autom2m_base s1 not_admitted ok=False done=False rate=0.00 192.9s out_tok=5111
+[191/600 98m eta 3.5h] ClassEval_92 typed_nc s1 failed ok=False done=False rate=0.24 252.9s out_tok=6169
+[192/600 98m eta 3.5h] ClassEval_84 typed_ref s1 failed ok=False done=False rate=0.71 654.7s out_tok=14043
+[193/600 98m eta 3.4h] ClassEval_88 autom2m s1 failed ok=False done=False rate=0.00 424.9s out_tok=9117
+[194/600 98m eta 3.4h] ClassEval_96 schema s1 done ok=False done=True rate=0.00 110.6s out_tok=2888
+[195/600 98m eta 3.4h] ClassEval_0 schema s2 done ok=False done=True rate=0.00 16.4s out_tok=301
+[196/600 98m eta 3.4h] ClassEval_96 typed_ref s1 done ok=False done=True rate=0.77 81.2s out_tok=1743
+[197/600 99m eta 3.4h] ClassEval_0 single s2 done ok=False done=False rate=0.58 69.5s out_tok=1886
+[198/600 100m eta 3.4h] ClassEval_0 typed_nc s2 failed ok=False done=False rate=0.00 78.0s out_tok=1660
+[199/600 101m eta 3.4h] ClassEval_0 critic s2 done ok=False done=False rate=0.63 210.5s out_tok=5058
+[200/600 102m eta 3.4h] ClassEval_4 single s2 done ok=False done=False rate=0.00 9.3s out_tok=63
+[201/600 102m eta 3.4h] ClassEval_0 free s2 done ok=False done=False rate=0.84 244.7s out_tok=6238
+[202/600 102m eta 3.3h] ClassEval_4 free s2 done ok=False done=False rate=0.00 25.0s out_tok=337
+[203/600 103m eta 3.3h] ClassEval_88 typed_ref s1 failed ok=False done=False rate=0.27 753.8s out_tok=16943
+[204/600 103m eta 3.3h] ClassEval_4 critic s2 done ok=False done=False rate=0.00 53.9s out_tok=812
+[205/600 103m eta 3.3h] ClassEval_0 autom2m_base s2 not_admitted ok=False done=False rate=0.00 194.0s out_tok=4687
+[206/600 104m eta 3.3h] ClassEval_96 autom2m_base s1 not_admitted ok=False done=False rate=0.00 381.6s out_tok=10115
+[207/600 104m eta 3.3h] ClassEval_4 typed_nc s2 failed ok=False done=False rate=0.19 84.2s out_tok=1654
+[208/600 105m eta 3.3h] ClassEval_80 autom2m_base s1 failed ok=False done=False rate=0.92 1249.6s out_tok=29830
+[209/600 105m eta 3.3h] ClassEval_8 single s2 done ok=True done=False rate=1.00 56.6s out_tok=1461
+[210/600 105m eta 3.3h] ClassEval_92 typed_ref s1 failed ok=False done=False rate=0.24 664.1s out_tok=15267
+[211/600 106m eta 3.3h] ClassEval_8 schema s2 done ok=False done=True rate=0.95 36.0s out_tok=905
+[212/600 107m eta 3.3h] ClassEval_0 typed_ref s2 failed ok=False done=False rate=0.53 503.0s out_tok=8904
+[213/600 108m eta 3.3h] ClassEval_8 free s2 done ok=True done=False rate=1.00 163.2s out_tok=4077
+[214/600 108m eta 3.2h] ClassEval_8 critic s2 done ok=False done=False rate=0.95 166.0s out_tok=3755
+[215/600 108m eta 3.2h] ClassEval_84 autom2m_base s1 failed ok=False done=False rate=0.48 1242.7s out_tok=28206
+[216/600 108m eta 3.2h] ClassEval_4 autom2m_base s2 not_admitted ok=False done=False rate=0.00 238.1s out_tok=5840
+[217/600 108m eta 3.2h] ClassEval_0 autom2m s2 failed ok=False done=False rate=0.00 580.9s out_tok=10696
+[218/600 109m eta 3.2h] ClassEval_8 typed_nc s2 failed ok=True done=False rate=1.00 170.3s out_tok=3708
+[219/600 110m eta 3.2h] ClassEval_12 single s2 done ok=False done=False rate=0.00 132.1s out_tok=3789
+[220/600 111m eta 3.2h] ClassEval_12 schema s2 done ok=False done=True rate=0.28 114.3s out_tok=3036
+[221/600 112m eta 3.2h] ClassEval_12 critic s2 done ok=False done=False rate=0.22 214.3s out_tok=5360
+[222/600 112m eta 3.2h] ClassEval_12 typed_nc s2 failed ok=False done=False rate=0.00 104.0s out_tok=2330
+[223/600 112m eta 3.2h] ClassEval_4 autom2m s2 failed ok=False done=False rate=0.42 556.6s out_tok=13267
+[224/600 112m eta 3.1h] ClassEval_4 schema s2 done ok=False done=False rate=0.00 631.6s out_tok=16503
+[225/600 113m eta 3.1h] ClassEval_12 autom2m s2 failed ok=False done=False rate=0.00 125.8s out_tok=2380
+[226/600 114m eta 3.1h] ClassEval_16 single s2 done ok=False done=False rate=0.58 92.9s out_tok=2226
+[227/600 114m eta 3.1h] ClassEval_12 free s2 done ok=False done=False rate=0.00 349.0s out_tok=9306
+[228/600 114m eta 3.1h] ClassEval_16 critic s2 done ok=False done=True rate=0.58 70.7s out_tok=1748
+[229/600 114m eta 3.1h] ClassEval_16 schema s2 done ok=False done=True rate=0.53 36.6s out_tok=961
+[230/600 115m eta 3.1h] ClassEval_4 typed_ref s2 failed ok=False done=False rate=0.74 709.3s out_tok=14762
+[231/600 115m eta 3.1h] ClassEval_12 autom2m_base s2 not_admitted ok=False done=False rate=0.00 219.7s out_tok=5268
+[232/600 115m eta 3.1h] ClassEval_16 free s2 done ok=False done=False rate=0.58 178.0s out_tok=4104
+[233/600 116m eta 3.0h] ClassEval_8 typed_ref s2 failed ok=True done=False rate=1.00 504.3s out_tok=9474
+[234/600 117m eta 3.0h] ClassEval_16 typed_nc s2 failed ok=False done=False rate=0.26 172.7s out_tok=4228
+[235/600 117m eta 3.0h] ClassEval_20 single s2 done ok=False done=False rate=0.86 87.1s out_tok=2387
+[236/600 117m eta 3.0h] ClassEval_20 typed_nc s2 failed ok=False done=False rate=0.00 11.0s out_tok=280
+[237/600 117m eta 3.0h] ClassEval_20 schema s2 done ok=False done=True rate=0.86 32.1s out_tok=890
+[238/600 117m eta 3.0h] ClassEval_20 free s2 done ok=False done=True rate=0.73 115.3s out_tok=2881
+[239/600 118m eta 3.0h] ClassEval_8 autom2m_base s2 failed ok=True done=False rate=1.00 591.7s out_tok=12289
+[240/600 118m eta 2.9h] ClassEval_24 single s2 done ok=True done=True rate=1.00 22.5s out_tok=647
+[241/600 119m eta 3.0h] ClassEval_8 autom2m s2 failed ok=True done=False rate=1.00 709.1s out_tok=13838
+[242/600 120m eta 3.0h] ClassEval_20 critic s2 done ok=False done=False rate=0.73 232.4s out_tok=6171
+[243/600 120m eta 2.9h] ClassEval_12 typed_ref s2 failed ok=False done=False rate=0.17 512.5s out_tok=11742
+[244/600 121m eta 2.9h] ClassEval_24 schema s2 done ok=True done=True rate=1.00 38.6s out_tok=826
+[245/600 121m eta 2.9h] ClassEval_24 free s2 done ok=True done=False rate=1.00 165.0s out_tok=4131
+[246/600 121m eta 2.9h] ClassEval_20 autom2m_base s2 not_admitted ok=False done=False rate=0.00 202.9s out_tok=5052
+[247/600 122m eta 2.9h] ClassEval_24 autom2m s2 done ok=True done=True rate=1.00 94.4s out_tok=1965
+[248/600 123m eta 2.9h] ClassEval_16 typed_ref s2 failed ok=False done=False rate=0.58 512.1s out_tok=10726
+[249/600 123m eta 2.9h] ClassEval_24 critic s2 done ok=True done=False rate=1.00 256.9s out_tok=6626
+[250/600 123m eta 2.9h] ClassEval_20 autom2m s2 failed ok=False done=False rate=0.68 376.5s out_tok=6987
+[251/600 124m eta 2.9h] ClassEval_28 critic s2 done ok=False done=True rate=0.00 66.0s out_tok=1451
+[252/600 125m eta 2.9h] ClassEval_28 single s2 done ok=False done=False rate=0.24 142.5s out_tok=2541
+[253/600 125m eta 2.9h] ClassEval_28 schema s2 done ok=False done=True rate=0.00 94.6s out_tok=1804
+[254/600 125m eta 2.8h] ClassEval_28 typed_nc s2 failed ok=False done=False rate=0.00 32.2s out_tok=786
+[255/600 125m eta 2.8h] ClassEval_16 autom2m_base s2 failed ok=False done=False rate=0.47 637.3s out_tok=15142
+[256/600 126m eta 2.8h] ClassEval_16 autom2m s2 failed ok=False done=False rate=0.58 711.0s out_tok=16996
+[257/600 126m eta 2.8h] ClassEval_20 typed_ref s2 failed ok=False done=False rate=0.77 524.6s out_tok=10618
+[258/600 127m eta 2.8h] ClassEval_32 single s2 done ok=False done=False rate=0.68 91.7s out_tok=2333
+[259/600 127m eta 2.8h] ClassEval_28 free s2 done ok=False done=False rate=0.48 258.7s out_tok=6346
+[260/600 128m eta 2.8h] ClassEval_24 typed_nc s2 failed ok=False done=False rate=0.00 437.9s out_tok=9282
+[261/600 128m eta 2.8h] ClassEval_32 schema s2 done ok=False done=True rate=0.68 46.1s out_tok=1131
+[262/600 130m eta 2.8h] ClassEval_24 typed_ref s2 done ok=True done=True rate=1.00 532.9s out_tok=10034
+[263/600 130m eta 2.8h] ClassEval_32 free s2 done ok=False done=False rate=0.16 260.2s out_tok=6726
+[264/600 130m eta 2.8h] ClassEval_32 typed_nc s2 failed ok=False done=False rate=0.42 187.6s out_tok=4059
+[265/600 131m eta 2.8h] ClassEval_32 critic s2 done ok=False done=False rate=0.32 276.2s out_tok=6837
+[266/600 131m eta 2.8h] ClassEval_36 single s2 done ok=False done=False rate=0.65 81.5s out_tok=2006
+[267/600 132m eta 2.7h] ClassEval_36 free s2 done ok=False done=False rate=0.38 113.0s out_tok=2561
+[268/600 132m eta 2.7h] ClassEval_36 typed_nc s2 failed ok=False done=False rate=0.00 10.8s out_tok=233
+[269/600 132m eta 2.7h] ClassEval_36 schema s2 done ok=False done=True rate=0.65 59.2s out_tok=1370
+[270/600 133m eta 2.7h] ClassEval_24 autom2m_base s2 failed ok=True done=False rate=1.00 749.9s out_tok=16514
+[271/600 133m eta 2.7h] ClassEval_28 autom2m s2 failed ok=False done=False rate=0.00 522.4s out_tok=10470
+[272/600 133m eta 2.7h] ClassEval_32 autom2m_base s2 not_admitted ok=False done=False rate=0.00 225.8s out_tok=5564
+[273/600 134m eta 2.7h] ClassEval_36 critic s2 done ok=False done=False rate=0.38 191.7s out_tok=4566
+[274/600 135m eta 2.7h] ClassEval_40 single s2 done ok=True done=False rate=1.00 102.9s out_tok=2778
+[275/600 135m eta 2.7h] ClassEval_32 typed_ref s2 failed ok=False done=False rate=0.32 445.2s out_tok=8828
+[276/600 135m eta 2.6h] ClassEval_40 typed_nc s2 failed ok=False done=False rate=0.00 13.0s out_tok=385
+[277/600 136m eta 2.6h] ClassEval_36 autom2m s2 failed ok=False done=False rate=0.54 198.2s out_tok=3687
+[278/600 136m eta 2.6h] ClassEval_40 schema s2 done ok=False done=True rate=0.56 38.1s out_tok=1111
+[279/600 137m eta 2.6h] ClassEval_28 typed_ref s2 failed ok=False done=False rate=0.00 737.7s out_tok=15334
+[280/600 137m eta 2.6h] ClassEval_40 free s2 done ok=True done=False rate=1.00 239.7s out_tok=6379
+[281/600 138m eta 2.6h] ClassEval_40 critic s2 done ok=True done=False rate=1.00 243.6s out_tok=6237
+[282/600 138m eta 2.6h] ClassEval_36 autom2m_base s2 not_admitted ok=False done=False rate=0.00 302.2s out_tok=7658
+[283/600 139m eta 2.6h] ClassEval_44 single s2 done ok=False done=True rate=0.22 93.4s out_tok=2096
+[284/600 139m eta 2.6h] ClassEval_44 schema s2 done ok=False done=True rate=0.00 38.6s out_tok=718
+[285/600 140m eta 2.6h] ClassEval_44 typed_nc s2 failed ok=False done=False rate=0.00 52.5s out_tok=1187
+[286/600 140m eta 2.6h] ClassEval_44 free s2 done ok=False done=False rate=0.00 155.7s out_tok=3245
+[287/600 142m eta 2.6h] ClassEval_44 critic s2 done ok=False done=False rate=0.00 239.5s out_tok=5737
+[288/600 143m eta 2.6h] ClassEval_40 typed_ref s2 failed ok=False done=False rate=0.31 424.1s out_tok=7988
+[289/600 143m eta 2.6h] ClassEval_48 single s2 done ok=False done=False rate=0.00 67.5s out_tok=1790
+[290/600 143m eta 2.6h] ClassEval_40 autom2m_base s2 not_admitted ok=False done=False rate=0.00 455.3s out_tok=11972
+[291/600 144m eta 2.6h] ClassEval_48 schema s2 done ok=False done=True rate=0.00 54.5s out_tok=1473
+[292/600 144m eta 2.5h] ClassEval_36 typed_ref s2 failed ok=False done=False rate=0.62 709.8s out_tok=10367
+[293/600 145m eta 2.5h] ClassEval_44 autom2m_base s2 not_admitted ok=False done=False rate=0.00 299.7s out_tok=7598
+[294/600 146m eta 2.5h] ClassEval_48 free s2 done ok=False done=False rate=0.00 172.6s out_tok=4530
+[295/600 146m eta 2.5h] ClassEval_28 autom2m_base s2 failed ok=False done=False rate=0.71 1259.6s out_tok=28930
+[296/600 146m eta 2.5h] ClassEval_48 critic s2 done ok=False done=False rate=0.00 199.2s out_tok=4939
+[297/600 147m eta 2.5h] ClassEval_48 typed_nc s2 failed ok=False done=False rate=0.62 155.5s out_tok=3358
+[298/600 148m eta 2.5h] ClassEval_44 autom2m s2 failed ok=False done=False rate=0.00 517.3s out_tok=12610
+[299/600 148m eta 2.5h] ClassEval_52 critic s2 done ok=False done=True rate=0.00 57.7s out_tok=1519
+[300/600 148m eta 2.5h] ClassEval_52 schema s2 done ok=False done=True rate=0.31 42.1s out_tok=862
+[301/600 149m eta 2.5h] ClassEval_52 single s2 done ok=False done=False rate=0.00 120.3s out_tok=1938
+[302/600 149m eta 2.5h] ClassEval_48 autom2m_base s2 not_admitted ok=False done=False rate=0.00 219.7s out_tok=5867
+[303/600 150m eta 2.4h] ClassEval_52 typed_nc s2 failed ok=False done=False rate=0.31 100.6s out_tok=1902
+[304/600 150m eta 2.4h] ClassEval_48 typed_ref s2 failed ok=False done=False rate=0.62 285.8s out_tok=5426
+[305/600 150m eta 2.4h] ClassEval_40 autom2m s2 failed ok=False done=False rate=0.31 868.1s out_tok=19432
+[306/600 150m eta 2.4h] ClassEval_52 free s2 done ok=False done=True rate=0.00 159.3s out_tok=3483
+[307/600 150m eta 2.4h] ClassEval_56 schema s2 done ok=False done=True rate=0.00 16.1s out_tok=428
+[308/600 151m eta 2.4h] ClassEval_52 autom2m s2 failed ok=False done=False rate=0.62 164.7s out_tok=3585
+[309/600 151m eta 2.4h] ClassEval_56 single s2 done ok=False done=False rate=0.27 114.4s out_tok=3320
+[310/600 152m eta 2.4h] ClassEval_52 autom2m_base s2 not_admitted ok=False done=False rate=0.00 183.7s out_tok=4631
+[311/600 153m eta 2.4h] ClassEval_44 typed_ref s2 failed ok=False done=False rate=0.35 777.2s out_tok=15426
+[312/600 154m eta 2.4h] ClassEval_56 free s2 done ok=False done=False rate=0.30 225.4s out_tok=6291
+[313/600 154m eta 2.4h] ClassEval_60 single s2 done ok=True done=False rate=1.00 77.7s out_tok=1857
+[314/600 154m eta 2.3h] ClassEval_56 critic s2 done ok=False done=False rate=0.20 266.2s out_tok=7198
+[315/600 155m eta 2.3h] ClassEval_48 autom2m s2 failed ok=False done=False rate=0.62 628.0s out_tok=14184
+[316/600 155m eta 2.3h] ClassEval_60 schema s2 done ok=True done=True rate=1.00 47.3s out_tok=1045
+[317/600 156m eta 2.3h] ClassEval_56 typed_nc s2 failed ok=False done=False rate=0.83 317.9s out_tok=6984
+[318/600 156m eta 2.3h] ClassEval_60 free s2 done ok=True done=False rate=1.00 125.7s out_tok=2975
+[319/600 157m eta 2.3h] ClassEval_32 autom2m s2 failed ok=False done=False rate=0.37 1739.6s out_tok=47232
+[320/600 157m eta 2.3h] ClassEval_64 single s2 done ok=True done=True rate=1.00 26.3s out_tok=801
+[321/600 158m eta 2.3h] ClassEval_60 typed_nc s2 failed ok=True done=False rate=1.00 173.5s out_tok=3639
+[322/600 159m eta 2.3h] ClassEval_56 autom2m_base s2 not_admitted ok=False done=False rate=0.00 399.4s out_tok=11018
+[323/600 160m eta 2.3h] ClassEval_56 autom2m s2 failed ok=False done=False rate=0.83 503.0s out_tok=12138
+[324/600 160m eta 2.3h] ClassEval_56 typed_ref s2 failed ok=False done=False rate=0.83 504.9s out_tok=10789
+[325/600 160m eta 2.3h] ClassEval_64 schema s2 done ok=False done=True rate=0.65 72.2s out_tok=1896
+[326/600 161m eta 2.3h] ClassEval_60 critic s2 done ok=True done=False rate=1.00 404.0s out_tok=10717
+[327/600 161m eta 2.2h] ClassEval_64 free s2 done ok=True done=False rate=1.00 227.4s out_tok=5742
+[328/600 162m eta 2.2h] ClassEval_64 critic s2 done ok=True done=False rate=1.00 236.3s out_tok=6133
+[329/600 162m eta 2.2h] ClassEval_60 typed_ref s2 failed ok=False done=False rate=0.00 397.2s out_tok=8903
+[330/600 162m eta 2.2h] ClassEval_68 single s2 done ok=False done=False rate=0.94 89.2s out_tok=2566
+[331/600 163m eta 2.2h] ClassEval_68 schema s2 done ok=False done=True rate=0.00 17.3s out_tok=417
+[332/600 163m eta 2.2h] ClassEval_64 typed_ref s2 done ok=True done=True rate=1.00 182.7s out_tok=3037
+[333/600 164m eta 2.2h] ClassEval_68 typed_nc s2 failed ok=False done=False rate=0.31 79.3s out_tok=1687
+[334/600 164m eta 2.2h] ClassEval_64 typed_nc s2 failed ok=False done=False rate=0.65 293.9s out_tok=6001
+[335/600 166m eta 2.2h] ClassEval_64 autom2m s2 failed ok=False done=False rate=0.65 340.0s out_tok=7082
+[336/600 166m eta 2.2h] ClassEval_68 free s2 done ok=False done=False rate=0.94 254.4s out_tok=6765
+[337/600 166m eta 2.2h] ClassEval_60 autom2m_base s2 failed ok=True done=False rate=1.00 621.9s out_tok=15078
+[338/600 167m eta 2.2h] ClassEval_68 critic s2 done ok=False done=False rate=0.94 282.8s out_tok=7351
+[339/600 167m eta 2.1h] ClassEval_72 single s2 done ok=False done=False rate=0.88 91.1s out_tok=2271
+[340/600 167m eta 2.1h] ClassEval_72 schema s2 done ok=False done=True rate=0.00 20.5s out_tok=434
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:43: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:73: SyntaxWarning: invalid escape sequence '\s'
+[341/600 168m eta 2.1h] ClassEval_68 autom2m s2 failed ok=False done=False rate=0.94 254.4s out_tok=5574
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:43: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:73: SyntaxWarning: invalid escape sequence '\s'
+[342/600 168m eta 2.1h] ClassEval_72 free s2 done ok=True done=False rate=1.00 101.8s out_tok=2389
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:43: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:73: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:43: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:73: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:34: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:34: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:34: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+[343/600 169m eta 2.1h] ClassEval_72 critic s2 done ok=True done=False rate=1.00 205.2s out_tok=5301
+[344/600 170m eta 2.1h] ClassEval_76 single s2 done ok=False done=False rate=0.00 5.4s out_tok=68
+[345/600 170m eta 2.1h] ClassEval_68 typed_ref s2 failed ok=False done=False rate=0.94 350.0s out_tok=7154
+[346/600 170m eta 2.1h] ClassEval_76 free s2 done ok=False done=False rate=0.00 21.7s out_tok=342
+[347/600 170m eta 2.1h] ClassEval_76 critic s2 done ok=False done=False rate=0.00 18.9s out_tok=353
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<value>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<value>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:34: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<value>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:34: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<value>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:34: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+[348/600 173m eta 2.1h] ClassEval_60 autom2m s2 failed ok=False done=False rate=0.62 1093.7s out_tok=25840
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+[349/600 174m eta 2.1h] ClassEval_76 typed_nc s2 failed ok=False done=False rate=0.96 207.6s out_tok=4659
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:34: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:34: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:34: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<value>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<value>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<value>:4: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<value>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:43: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:73: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+[350/600 176m eta 2.1h] ClassEval_72 autom2m s2 failed ok=False done=False rate=0.82 505.7s out_tok=12097
+[351/600 176m eta 2.1h] ClassEval_64 autom2m_base s2 failed ok=False done=False rate=0.81 908.1s out_tok=19429
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+[352/600 176m eta 2.1h] ClassEval_76 schema s2 done ok=False done=False rate=0.00 381.0s out_tok=10511
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+[353/600 177m eta 2.1h] ClassEval_80 single s2 done ok=False done=False rate=0.80 57.0s out_tok=1544
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<value>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+[354/600 178m eta 2.1h] ClassEval_76 autom2m s2 failed ok=False done=False rate=0.96 280.1s out_tok=6581
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<value>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+[355/600 179m eta 2.1h] ClassEval_80 schema s2 done ok=True done=True rate=1.00 54.2s out_tok=1536
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+[356/600 179m eta 2.0h] ClassEval_80 typed_nc s2 failed ok=False done=False rate=0.00 17.0s out_tok=386
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<value>:4: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<value>:4: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:43: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:73: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<value>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+[357/600 180m eta 2.0h] ClassEval_72 typed_ref s2 failed ok=False done=False rate=0.76 750.6s out_tok=16357
+[358/600 181m eta 2.0h] ClassEval_80 critic s2 done ok=True done=False rate=1.00 220.4s out_tok=5830
+[359/600 181m eta 2.0h] ClassEval_80 free s2 done ok=True done=False rate=1.00 256.8s out_tok=6859
+[360/600 181m eta 2.0h] ClassEval_76 typed_ref s2 failed ok=False done=False rate=0.92 436.0s out_tok=9587
+[361/600 181m eta 2.0h] ClassEval_68 autom2m_base s2 failed ok=False done=False rate=0.50 1012.9s out_tok=26005
+[362/600 182m eta 2.0h] ClassEval_76 autom2m_base s2 not_admitted ok=False done=False rate=0.00 367.1s out_tok=9686
+[363/600 182m eta 2.0h] ClassEval_84 critic s2 done ok=False done=True rate=0.71 32.4s out_tok=791
+[364/600 182m eta 2.0h] ClassEval_84 single s2 done ok=False done=False rate=0.71 90.6s out_tok=2430
+[365/600 182m eta 2.0h] ClassEval_84 schema s2 done ok=False done=True rate=0.71 40.9s out_tok=944
+[366/600 184m eta 2.0h] ClassEval_84 typed_nc s2 failed ok=False done=False rate=0.71 125.5s out_tok=2885
+<unknown>:7: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+[367/600 184m eta 2.0h] ClassEval_84 free s2 done ok=False done=False rate=0.71 209.9s out_tok=5619
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+[368/600 185m eta 1.9h] ClassEval_80 autom2m s2 failed ok=False done=False rate=0.72 347.6s out_tok=7781
+[369/600 185m eta 1.9h] ClassEval_80 typed_ref s2 failed ok=False done=False rate=0.96 305.8s out_tok=5840
+[370/600 185m eta 1.9h] ClassEval_88 single s2 done ok=False done=False rate=0.58 47.9s out_tok=1202
+[371/600 186m eta 1.9h] ClassEval_88 schema s2 done ok=False done=True rate=0.00 40.6s out_tok=1007
+[372/600 187m eta 1.9h] ClassEval_88 free s2 done ok=False done=False rate=0.38 150.4s out_tok=3740
+[373/600 188m eta 1.9h] ClassEval_88 critic s2 done ok=False done=False rate=0.19 158.5s out_tok=3986
+[374/600 188m eta 1.9h] ClassEval_84 autom2m_base s2 not_admitted ok=False done=False rate=0.00 242.3s out_tok=6235
+[375/600 189m eta 1.9h] ClassEval_84 autom2m s2 failed ok=True done=False rate=1.00 386.9s out_tok=9143
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+[376/600 190m eta 1.9h] ClassEval_92 single s2 done ok=False done=False rate=0.24 61.7s out_tok=1742
+[377/600 190m eta 1.9h] ClassEval_88 typed_nc s2 failed ok=False done=False rate=0.19 236.5s out_tok=5825
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+[378/600 190m eta 1.9h] ClassEval_92 free s2 done ok=False done=True rate=0.00 54.5s out_tok=1431
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+[379/600 191m eta 1.9h] ClassEval_92 schema s2 done ok=False done=True rate=0.00 23.8s out_tok=573
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+[380/600 191m eta 1.8h] ClassEval_52 typed_ref s2 failed ok=False done=False rate=0.31 2545.2s out_tok=23515
+<unknown>:7: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+[381/600 192m eta 1.8h] ClassEval_72 typed_nc s2 failed ok=False done=False rate=0.69 1468.4s out_tok=40343
+[382/600 193m eta 1.8h] ClassEval_92 critic s2 done ok=False done=False rate=0.00 167.3s out_tok=4243
+[383/600 194m eta 1.8h] ClassEval_84 typed_ref s2 failed ok=False done=False rate=0.71 670.4s out_tok=15301
+[384/600 194m eta 1.8h] ClassEval_96 single s2 done ok=False done=False rate=0.00 8.7s out_tok=63
+[385/600 194m eta 1.8h] ClassEval_92 typed_nc s2 failed ok=False done=False rate=0.00 177.2s out_tok=4462
+[386/600 194m eta 1.8h] ClassEval_96 free s2 done ok=False done=False rate=0.00 22.8s out_tok=334
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+[387/600 195m eta 1.8h] ClassEval_96 critic s2 done ok=False done=False rate=0.00 59.8s out_tok=1164
+[388/600 195m eta 1.8h] ClassEval_96 typed_nc s2 failed ok=False done=False rate=0.00 15.8s out_tok=380
+[389/600 195m eta 1.8h] ClassEval_92 autom2m_base s2 not_admitted ok=False done=False rate=0.00 162.8s out_tok=4198
+[390/600 195m eta 1.8h] ClassEval_96 schema s2 done ok=False done=True rate=0.00 69.8s out_tok=1759
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+[391/600 197m eta 1.8h] ClassEval_92 autom2m s2 failed ok=False done=False rate=0.33 327.7s out_tok=4750
+[392/600 198m eta 1.7h] ClassEval_96 autom2m s2 not_admitted ok=False done=False rate=0.00 162.4s out_tok=4578
+[393/600 198m eta 1.7h] ClassEval_0 single s3 done ok=False done=False rate=0.58 66.0s out_tok=1825
+[394/600 199m eta 1.7h] ClassEval_96 autom2m_base s2 not_admitted ok=False done=False rate=0.00 244.8s out_tok=6645
+[395/600 200m eta 1.7h] ClassEval_96 typed_ref s2 failed ok=False done=False rate=0.68 270.9s out_tok=3952
+[396/600 200m eta 1.7h] ClassEval_0 schema s3 done ok=False done=True rate=0.00 31.6s out_tok=775
+[397/600 200m eta 1.7h] ClassEval_80 autom2m_base s2 failed ok=False done=False rate=0.68 1173.8s out_tok=27641
+[398/600 200m eta 1.7h] ClassEval_0 typed_nc s3 failed ok=False done=False rate=0.00 22.6s out_tok=561
+[399/600 201m eta 1.7h] ClassEval_88 autom2m s2 failed ok=False done=False rate=0.19 786.4s out_tok=19392
+[400/600 201m eta 1.7h] ClassEval_4 single s3 done ok=False done=False rate=0.00 9.1s out_tok=63
+[401/600 201m eta 1.7h] ClassEval_4 free s3 done ok=False done=False rate=0.00 32.7s out_tok=269
+[402/600 202m eta 1.7h] ClassEval_92 typed_ref s2 failed ok=False done=False rate=0.19 594.8s out_tok=13999
+[403/600 202m eta 1.6h] ClassEval_4 critic s3 done ok=False done=False rate=0.00 42.3s out_tok=576
+[404/600 202m eta 1.6h] ClassEval_0 critic s3 done ok=False done=False rate=0.63 235.5s out_tok=6001
+[405/600 202m eta 1.6h] ClassEval_4 typed_nc s3 failed ok=False done=False rate=0.00 13.1s out_tok=389
+[406/600 202m eta 1.6h] ClassEval_4 schema s3 done ok=False done=True rate=0.00 50.7s out_tok=1248
+[407/600 203m eta 1.6h] ClassEval_88 typed_ref s2 failed ok=False done=False rate=0.27 893.2s out_tok=19993
+[408/600 203m eta 1.6h] ClassEval_0 free s3 done ok=False done=False rate=0.79 313.4s out_tok=8176
+[409/600 203m eta 1.6h] ClassEval_0 autom2m_base s3 not_admitted ok=False done=False rate=0.00 173.1s out_tok=4237
+[410/600 203m eta 1.6h] ClassEval_88 autom2m_base s2 failed ok=False done=False rate=0.00 907.9s out_tok=19334
+[411/600 204m eta 1.6h] ClassEval_8 single s3 done ok=True done=False rate=1.00 56.1s out_tok=1520
+[412/600 206m eta 1.6h] ClassEval_8 schema s3 done ok=True done=True rate=1.00 152.6s out_tok=3749
+[413/600 206m eta 1.6h] ClassEval_8 free s3 done ok=True done=False rate=1.00 170.1s out_tok=4077
+[414/600 206m eta 1.5h] ClassEval_0 typed_ref s3 failed ok=False done=False rate=0.53 360.4s out_tok=6112
+[415/600 206m eta 1.5h] ClassEval_4 autom2m_base s3 not_admitted ok=False done=False rate=0.00 228.0s out_tok=5852
+[416/600 206m eta 1.5h] ClassEval_8 typed_nc s3 failed ok=True done=False rate=1.00 172.1s out_tok=3432
+[417/600 208m eta 1.5h] ClassEval_0 autom2m s3 failed ok=False done=False rate=0.84 463.3s out_tok=9749
+[418/600 208m eta 1.5h] ClassEval_8 critic s3 done ok=True done=False rate=1.00 292.5s out_tok=7430
+[419/600 208m eta 1.5h] ClassEval_4 autom2m s3 failed ok=False done=False rate=0.65 375.8s out_tok=7840
+[420/600 208m eta 1.5h] ClassEval_12 typed_nc s3 failed ok=False done=False rate=0.00 7.4s out_tok=168
+[421/600 208m eta 1.5h] ClassEval_12 single s3 done ok=False done=False rate=0.00 136.6s out_tok=3750
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+[422/600 208m eta 1.5h] ClassEval_72 autom2m_base s2 failed ok=False done=False rate=0.53 2456.6s out_tok=62349
+[423/600 209m eta 1.5h] ClassEval_12 free s3 done ok=False done=False rate=0.22 124.0s out_tok=2823
+[424/600 209m eta 1.4h] ClassEval_12 critic s3 done ok=False done=True rate=0.00 61.8s out_tok=1481
+[425/600 210m eta 1.4h] ClassEval_16 single s3 done ok=False done=False rate=0.58 85.6s out_tok=2344
+[426/600 210m eta 1.4h] ClassEval_8 autom2m s3 failed ok=True done=False rate=1.00 284.8s out_tok=6046
+[427/600 211m eta 1.4h] ClassEval_12 autom2m s3 failed ok=False done=False rate=0.00 174.6s out_tok=3589
+[428/600 212m eta 1.4h] ClassEval_8 typed_ref s3 failed ok=True done=False rate=1.00 384.0s out_tok=7449
+[429/600 213m eta 1.4h] ClassEval_16 free s3 done ok=False done=False rate=0.58 233.8s out_tok=6255
+[430/600 213m eta 1.4h] ClassEval_12 autom2m_base s3 not_admitted ok=False done=False rate=0.00 284.6s out_tok=7534
+[431/600 214m eta 1.4h] ClassEval_16 critic s3 done ok=False done=False rate=0.58 210.6s out_tok=5241
+[432/600 214m eta 1.4h] ClassEval_12 schema s3 done ok=False done=True rate=0.00 376.1s out_tok=10636
+[433/600 214m eta 1.4h] ClassEval_20 single s3 done ok=False done=False rate=0.86 58.0s out_tok=1470
+[434/600 215m eta 1.4h] ClassEval_4 typed_ref s3 failed ok=False done=False rate=0.87 740.9s out_tok=15241
+[435/600 215m eta 1.4h] ClassEval_16 typed_nc s3 failed ok=False done=False rate=0.00 207.9s out_tok=4135
+[436/600 215m eta 1.3h] ClassEval_20 schema s3 done ok=False done=True rate=0.86 45.7s out_tok=1042
+[437/600 216m eta 1.3h] ClassEval_8 autom2m_base s3 failed ok=True done=False rate=1.00 566.8s out_tok=11090
+[438/600 216m eta 1.3h] ClassEval_12 typed_ref s3 failed ok=False done=False rate=0.22 457.4s out_tok=10208
+[439/600 216m eta 1.3h] ClassEval_16 schema s3 done ok=False done=False rate=0.16 352.2s out_tok=8008
+[440/600 217m eta 1.3h] ClassEval_16 autom2m_base s3 not_admitted ok=False done=False rate=0.00 198.1s out_tok=4999
+[441/600 217m eta 1.3h] ClassEval_24 single s3 done ok=True done=True rate=1.00 20.0s out_tok=537
+[442/600 217m eta 1.3h] ClassEval_20 free s3 done ok=False done=False rate=0.32 175.8s out_tok=4062
+[443/600 218m eta 1.3h] ClassEval_20 critic s3 done ok=False done=False rate=0.73 188.5s out_tok=4363
+[444/600 218m eta 1.3h] ClassEval_24 schema s3 done ok=True done=True rate=1.00 33.2s out_tok=802
+[445/600 218m eta 1.3h] ClassEval_20 typed_nc s3 failed ok=False done=False rate=0.68 203.8s out_tok=3874
+[446/600 219m eta 1.3h] ClassEval_20 autom2m_base s3 not_admitted ok=False done=False rate=0.00 195.8s out_tok=4555
+[447/600 220m eta 1.3h] ClassEval_24 critic s3 done ok=True done=False rate=1.00 219.7s out_tok=5121
+[448/600 220m eta 1.2h] ClassEval_24 free s3 done ok=True done=False rate=1.00 230.3s out_tok=5488
+[449/600 222m eta 1.2h] ClassEval_24 typed_nc s3 failed ok=True done=False rate=1.00 249.9s out_tok=5972
+[450/600 222m eta 1.2h] ClassEval_16 typed_ref s3 failed ok=False done=False rate=0.58 561.1s out_tok=11165
+[451/600 222m eta 1.2h] ClassEval_28 single s3 done ok=False done=False rate=0.24 119.4s out_tok=2523
+[452/600 222m eta 1.2h] ClassEval_28 schema s3 done ok=False done=True rate=0.00 29.9s out_tok=708
+[453/600 223m eta 1.2h] ClassEval_28 typed_nc s3 failed ok=False done=False rate=0.00 24.9s out_tok=548
+[454/600 224m eta 1.2h] ClassEval_24 typed_ref s3 failed ok=True done=False rate=1.00 348.1s out_tok=6675
+[455/600 225m eta 1.2h] ClassEval_28 free s3 done ok=False done=False rate=0.24 286.5s out_tok=6786
+[456/600 226m eta 1.2h] ClassEval_28 critic s3 done ok=False done=False rate=0.24 223.1s out_tok=5425
+[457/600 226m eta 1.2h] ClassEval_20 typed_ref s3 failed ok=False done=False rate=0.77 649.1s out_tok=13063
+[458/600 227m eta 1.2h] ClassEval_32 single s3 done ok=False done=False rate=0.58 94.6s out_tok=2466
+[459/600 227m eta 1.2h] ClassEval_32 critic s3 done ok=False done=True rate=0.26 51.2s out_tok=1274
+[460/600 227m eta 1.2h] ClassEval_16 autom2m s3 failed ok=False done=False rate=0.32 900.1s out_tok=21079
+[461/600 228m eta 1.1h] ClassEval_32 schema s3 done ok=False done=True rate=0.00 63.9s out_tok=1026
+[462/600 228m eta 1.1h] ClassEval_28 autom2m_base s3 not_admitted ok=False done=False rate=0.00 238.0s out_tok=6307
+[463/600 228m eta 1.1h] ClassEval_20 autom2m s3 failed ok=False done=False rate=0.59 776.8s out_tok=15674
+[464/600 229m eta 1.1h] ClassEval_32 free s3 done ok=False done=False rate=0.32 189.4s out_tok=4989
+[465/600 229m eta 1.1h] ClassEval_36 single s3 done ok=False done=False rate=0.69 71.5s out_tok=1878
+[466/600 230m eta 1.1h] ClassEval_32 typed_nc s3 failed ok=False done=False rate=0.11 182.5s out_tok=3977
+[467/600 231m eta 1.1h] ClassEval_36 schema s3 done ok=False done=True rate=0.38 24.0s out_tok=656
+[468/600 232m eta 1.1h] ClassEval_36 free s3 done ok=False done=False rate=0.31 213.3s out_tok=5590
+[469/600 233m eta 1.1h] ClassEval_28 typed_ref s3 failed ok=True done=False rate=1.00 624.7s out_tok=13786
+[470/600 233m eta 1.1h] ClassEval_24 autom2m s3 failed ok=True done=False rate=1.00 935.3s out_tok=22382
+[471/600 234m eta 1.1h] ClassEval_36 typed_nc s3 failed ok=False done=False rate=0.27 169.7s out_tok=4097
+[472/600 234m eta 1.1h] ClassEval_36 critic s3 done ok=False done=False rate=0.27 266.2s out_tok=7295
+[473/600 235m eta 1.1h] ClassEval_32 autom2m s3 failed ok=False done=False rate=0.42 463.0s out_tok=11267
+[474/600 235m eta 1.0h] ClassEval_40 single s3 done ok=True done=False rate=1.00 101.8s out_tok=2829
+[475/600 236m eta 1.0h] ClassEval_28 autom2m s3 failed ok=False done=False rate=0.24 800.3s out_tok=17658
+[476/600 236m eta 1.0h] ClassEval_24 autom2m_base s3 failed ok=True done=False rate=1.00 1013.8s out_tok=21917
+[477/600 236m eta 1.0h] ClassEval_36 autom2m_base s3 not_admitted ok=False done=False rate=0.00 182.8s out_tok=4653
+[478/600 236m eta 1.0h] ClassEval_40 schema s3 done ok=False done=True rate=0.81 71.8s out_tok=1968
+[479/600 237m eta 1.0h] ClassEval_32 typed_ref s3 failed ok=False done=False rate=0.16 567.5s out_tok=11100
+[480/600 238m eta 1.0h] ClassEval_40 free s3 done ok=True done=False rate=1.00 232.2s out_tok=6241
+[481/600 238m eta 1.0h] ClassEval_44 single s3 done ok=False done=True rate=0.22 42.5s out_tok=800
+[482/600 239m eta 1.0h] ClassEval_44 critic s3 done ok=False done=True rate=0.00 60.7s out_tok=1540
+[483/600 239m eta 1.0h] ClassEval_36 autom2m s3 failed ok=False done=False rate=0.00 412.5s out_tok=9377
+[484/600 239m eta 1.0h] ClassEval_40 critic s3 done ok=True done=False rate=1.00 256.0s out_tok=6699
+[485/600 239m eta 0.9h] ClassEval_44 typed_nc s3 failed ok=False done=False rate=0.00 11.0s out_tok=237
+[486/600 239m eta 0.9h] ClassEval_44 autom2m s3 not_admitted ok=False done=False rate=0.00 9.3s out_tok=238
+[487/600 239m eta 0.9h] ClassEval_40 typed_nc s3 failed ok=False done=False rate=0.31 215.5s out_tok=4810
+[488/600 240m eta 0.9h] ClassEval_44 schema s3 done ok=False done=True rate=0.00 43.0s out_tok=1113
+[489/600 241m eta 0.9h] ClassEval_48 single s3 done ok=False done=False rate=0.00 64.3s out_tok=1756
+[490/600 241m eta 0.9h] ClassEval_48 critic s3 done ok=False done=True rate=0.00 21.2s out_tok=368
+[491/600 241m eta 0.9h] ClassEval_40 autom2m s3 failed ok=False done=False rate=0.31 290.1s out_tok=6241
+[492/600 241m eta 0.9h] ClassEval_44 free s3 done ok=False done=False rate=0.00 198.5s out_tok=4982
+[493/600 242m eta 0.9h] ClassEval_48 schema s3 done ok=False done=True rate=0.00 54.7s out_tok=1201
+[494/600 242m eta 0.9h] ClassEval_40 autom2m_base s3 failed ok=False done=False rate=0.31 344.2s out_tok=6653
+[495/600 242m eta 0.9h] ClassEval_36 typed_ref s3 failed ok=False done=False rate=0.58 552.8s out_tok=10737
+[496/600 243m eta 0.8h] ClassEval_44 autom2m_base s3 not_admitted ok=False done=False rate=0.00 186.0s out_tok=4750
+[497/600 243m eta 0.8h] ClassEval_48 free s3 done ok=False done=False rate=0.00 171.1s out_tok=4445
+[498/600 243m eta 0.8h] ClassEval_48 autom2m s3 failed ok=False done=False rate=0.94 129.5s out_tok=2800
+[499/600 244m eta 0.8h] ClassEval_52 schema s3 done ok=False done=True rate=0.00 29.9s out_tok=843
+[500/600 244m eta 0.8h] ClassEval_52 typed_nc s3 failed ok=False done=False rate=0.00 5.7s out_tok=166
+[501/600 244m eta 0.8h] ClassEval_48 typed_nc s3 failed ok=False done=False rate=0.56 176.1s out_tok=4121
+[502/600 245m eta 0.8h] ClassEval_48 typed_ref s3 failed ok=False done=False rate=0.94 181.3s out_tok=3266
+[503/600 245m eta 0.8h] ClassEval_52 autom2m s3 not_admitted ok=False done=False rate=0.00 61.5s out_tok=1568
+[504/600 245m eta 0.8h] ClassEval_52 single s3 done ok=False done=False rate=0.00 116.1s out_tok=1920
+[505/600 246m eta 0.8h] ClassEval_56 single s3 done ok=False done=False rate=0.43 80.4s out_tok=2157
+[506/600 247m eta 0.8h] ClassEval_52 autom2m_base s3 not_admitted ok=False done=False rate=0.00 152.5s out_tok=3724
+[507/600 248m eta 0.8h] ClassEval_56 schema s3 done ok=False done=True rate=0.20 45.7s out_tok=1259
+[508/600 248m eta 0.7h] ClassEval_52 critic s3 done ok=False done=False rate=0.00 286.1s out_tok=5642
+[509/600 250m eta 0.7h] ClassEval_56 critic s3 done ok=False done=False rate=0.87 206.8s out_tok=5409
+[510/600 250m eta 0.7h] ClassEval_52 free s3 done ok=False done=False rate=0.00 378.2s out_tok=7741
+[511/600 250m eta 0.7h] ClassEval_56 free s3 done ok=False done=False rate=0.30 288.9s out_tok=7773
+[512/600 251m eta 0.7h] ClassEval_44 typed_ref s3 failed ok=False done=False rate=0.17 671.3s out_tok=14874
+[513/600 251m eta 0.7h] ClassEval_40 typed_ref s3 failed ok=False done=False rate=0.31 879.8s out_tok=20945
+[514/600 251m eta 0.7h] ClassEval_60 single s3 done ok=True done=False rate=1.00 73.9s out_tok=1890
+[515/600 252m eta 0.7h] ClassEval_60 schema s3 done ok=False done=True rate=0.00 37.5s out_tok=1020
+[516/600 253m eta 0.7h] ClassEval_56 typed_nc s3 failed ok=False done=False rate=0.67 265.3s out_tok=6216
+[517/600 253m eta 0.7h] ClassEval_60 free s3 done ok=True done=False rate=1.00 120.5s out_tok=2736
+[518/600 253m eta 0.7h] ClassEval_60 critic s3 done ok=True done=False rate=1.00 130.0s out_tok=3195
+[519/600 255m eta 0.7h] ClassEval_48 autom2m_base s3 failed ok=False done=False rate=0.62 746.3s out_tok=17785
+[520/600 255m eta 0.7h] ClassEval_64 single s3 done ok=True done=True rate=1.00 28.0s out_tok=777
+[521/600 255m eta 0.6h] ClassEval_60 typed_nc s3 failed ok=False done=False rate=0.62 185.4s out_tok=4679
+[522/600 256m eta 0.6h] ClassEval_64 free s3 done ok=True done=True rate=1.00 31.9s out_tok=884
+[523/600 256m eta 0.6h] ClassEval_64 critic s3 done ok=False done=True rate=0.00 54.1s out_tok=1584
+[524/600 257m eta 0.6h] ClassEval_56 autom2m s3 failed ok=False done=False rate=0.83 544.8s out_tok=14497
+[525/600 258m eta 0.6h] ClassEval_60 autom2m s3 failed ok=False done=False rate=0.62 336.5s out_tok=8914
+[526/600 258m eta 0.6h] ClassEval_64 schema s3 done ok=False done=False rate=0.00 165.0s out_tok=4190
+[527/600 260m eta 0.6h] ClassEval_56 typed_ref s3 failed ok=False done=False rate=0.83 621.0s out_tok=15318
+[528/600 260m eta 0.6h] ClassEval_64 typed_nc s3 failed ok=False done=False rate=0.81 246.0s out_tok=5614
+[529/600 260m eta 0.6h] ClassEval_60 typed_ref s3 failed ok=True done=False rate=1.00 461.6s out_tok=11287
+[530/600 261m eta 0.6h] ClassEval_68 single s3 done ok=False done=False rate=0.94 84.7s out_tok=2474
+[531/600 262m eta 0.6h] ClassEval_68 schema s3 done ok=False done=True rate=0.94 39.1s out_tok=1144
+[532/600 263m eta 0.6h] ClassEval_32 autom2m_base s3 failed ok=False done=False rate=0.05 2074.7s out_tok=58213
+[533/600 263m eta 0.6h] ClassEval_68 critic s3 done ok=False done=True rate=0.94 141.4s out_tok=3998
+[534/600 263m eta 0.5h] ClassEval_64 typed_ref s3 failed ok=True done=False rate=1.00 300.5s out_tok=5067
+[535/600 264m eta 0.5h] ClassEval_68 free s3 done ok=False done=False rate=0.88 224.8s out_tok=6324
+<unknown>:9: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:33: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:45: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:68: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:78: SyntaxWarning: invalid escape sequence '\s'
+[536/600 265m eta 0.5h] ClassEval_68 typed_nc s3 failed ok=False done=False rate=0.88 171.5s out_tok=4408
+<unknown>:9: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:33: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:45: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:68: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:78: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:9: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:33: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:45: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:68: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:78: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:9: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:33: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:45: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:68: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:78: SyntaxWarning: invalid escape sequence '\s'
+[537/600 266m eta 0.5h] ClassEval_72 single s3 done ok=True done=False rate=1.00 146.8s out_tok=4464
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:19: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:31: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:43: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:56: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:66: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:76: SyntaxWarning: invalid escape sequence '\s'
+[538/600 267m eta 0.5h] ClassEval_68 autom2m s3 failed ok=False done=False rate=0.88 277.3s out_tok=6720
+<unknown>:9: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:33: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:45: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:68: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:78: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:20: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:44: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:57: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:67: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:77: SyntaxWarning: invalid escape sequence '\s'
+[539/600 268m eta 0.5h] ClassEval_72 schema s3 done ok=False done=True rate=0.88 55.1s out_tok=1574
+<unknown>:9: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:33: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:45: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:68: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:78: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:9: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:33: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:45: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:68: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:78: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:43: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:73: SyntaxWarning: invalid escape sequence '\s'
+[540/600 268m eta 0.5h] ClassEval_72 typed_nc s3 failed ok=False done=False rate=0.00 19.0s out_tok=507
+<unknown>:8: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:20: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:44: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:57: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:67: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:77: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:9: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:33: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:45: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:68: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:78: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:43: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:73: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:20: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:44: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:57: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:67: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:77: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:9: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:33: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:45: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:68: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:78: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:9: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:33: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:45: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:68: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:78: SyntaxWarning: invalid escape sequence '\s'
+[541/600 270m eta 0.5h] ClassEval_68 typed_ref s3 failed ok=False done=False rate=0.94 440.6s out_tok=9003
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:43: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:73: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:20: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:44: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:57: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:67: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:77: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:9: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:33: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:45: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:68: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:78: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:20: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:44: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:57: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:67: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:77: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:9: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:33: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:45: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:68: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:78: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:9: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:33: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:45: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:68: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:78: SyntaxWarning: invalid escape sequence '\s'
+[542/600 271m eta 0.5h] ClassEval_72 free s3 done ok=True done=False rate=1.00 375.4s out_tok=10672
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:43: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:73: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:20: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:44: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:57: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:67: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:77: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:20: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:44: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:57: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:67: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:77: SyntaxWarning: invalid escape sequence '\s'
+[543/600 273m eta 0.5h] ClassEval_68 autom2m_base s3 failed ok=False done=False rate=0.56 577.0s out_tok=13552
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+[544/600 273m eta 0.5h] ClassEval_76 single s3 done ok=False done=False rate=0.00 8.5s out_tok=67
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<value>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+[545/600 273m eta 0.5h] ClassEval_76 free s3 done ok=False done=False rate=0.00 21.6s out_tok=345
+<unknown>:8: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:20: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:44: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:57: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:67: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:77: SyntaxWarning: invalid escape sequence '\s'
+[546/600 274m eta 0.5h] ClassEval_72 critic s3 done ok=False done=False rate=0.00 437.1s out_tok=12501
+[547/600 274m eta 0.4h] ClassEval_76 critic s3 done ok=False done=False rate=0.00 31.1s out_tok=350
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+[548/600 275m eta 0.4h] ClassEval_52 typed_ref s3 failed ok=False done=False rate=0.31 1828.4s out_tok=15554
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<value>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<value>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<value>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:27: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:27: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:27: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<value>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:27: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:27: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<value>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:27: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:10: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:43: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:64: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:73: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:59: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:63: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:59: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:63: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:59: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:63: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+[549/600 278m eta 0.4h] ClassEval_76 typed_nc s3 failed ok=False done=False rate=0.96 225.6s out_tok=4548
+<unknown>:50: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:53: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:56: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:50: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:53: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:56: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:50: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:53: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:56: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:12: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:12: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:12: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:12: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:12: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:5: SyntaxWarning: invalid escape sequence '\s'
+[550/600 281m eta 0.4h] ClassEval_76 schema s3 done ok=False done=False rate=0.00 419.4s out_tok=11385
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:22: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:26: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:30: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:22: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:26: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:30: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:22: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:26: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:30: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+[551/600 282m eta 0.4h] ClassEval_56 autom2m_base s3 failed ok=False done=False rate=0.83 1913.6s out_tok=51243
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:54: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:62: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:54: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:62: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:54: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:62: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:50: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:53: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:56: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:50: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:53: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:56: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:50: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:53: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:56: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<value>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+[552/600 283m eta 0.4h] ClassEval_76 autom2m s3 failed ok=True done=False rate=1.00 503.3s out_tok=12508
+<unknown>:23: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:27: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:31: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:23: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:27: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:31: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:23: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:27: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:31: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+[553/600 283m eta 0.4h] ClassEval_60 autom2m_base s3 failed ok=True done=False rate=1.00 1797.4s out_tok=47972
+[554/600 283m eta 0.4h] ClassEval_80 single s3 done ok=False done=False rate=0.76 103.5s out_tok=2924
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:50: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:53: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:56: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:50: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:53: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:56: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:50: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:53: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:56: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+[555/600 284m eta 0.4h] ClassEval_80 schema s3 done ok=False done=True rate=0.00 36.0s out_tok=757
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:54: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:62: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:54: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:62: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:54: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:62: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:54: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:62: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:54: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:62: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:54: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:62: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:23: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:27: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:31: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:23: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:27: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:31: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+[556/600 286m eta 0.4h] ClassEval_80 free s3 done ok=True done=False rate=1.00 190.3s out_tok=4852
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<value>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:50: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:53: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:56: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:50: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:53: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:56: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:50: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:53: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:56: SyntaxWarning: invalid escape sequence '\s'
+[557/600 287m eta 0.4h] ClassEval_64 autom2m_base s3 failed ok=False done=False rate=0.48 1689.5s out_tok=43625
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+[558/600 287m eta 0.4h] ClassEval_76 typed_ref s3 failed ok=True done=False rate=1.00 568.3s out_tok=12261
+<value>:4: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<value>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:49: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:52: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:49: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:52: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:49: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:52: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\s'
+[559/600 287m eta 0.4h] ClassEval_64 autom2m s3 failed ok=True done=False rate=1.00 1786.1s out_tok=43933
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<value>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<value>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<value>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:6: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+[560/600 287m eta 0.3h] ClassEval_72 typed_ref s3 failed ok=False done=False rate=0.78 1048.6s out_tok=23559
+[561/600 288m eta 0.3h] ClassEval_84 free s3 done ok=False done=True rate=0.71 27.5s out_tok=677
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:50: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:53: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:56: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:50: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:53: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:56: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:50: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:53: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:56: SyntaxWarning: invalid escape sequence '\s'
+[562/600 288m eta 0.3h] ClassEval_80 critic s3 done ok=True done=False rate=1.00 289.0s out_tok=7601
+<value>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+[563/600 288m eta 0.3h] ClassEval_80 typed_nc s3 failed ok=False done=False rate=0.72 265.0s out_tok=5857
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<value>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<value>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+[564/600 289m eta 0.3h] ClassEval_84 single s3 done ok=False done=False rate=0.76 87.4s out_tok=2395
+[565/600 289m eta 0.3h] ClassEval_84 schema s3 done ok=False done=True rate=0.71 49.9s out_tok=1211
+[566/600 289m eta 0.3h] ClassEval_84 critic s3 done ok=False done=True rate=0.76 53.1s out_tok=1397
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:54: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:62: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:54: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:62: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:54: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:62: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:50: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:53: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:56: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:50: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:53: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:56: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:50: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:53: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:56: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:23: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:27: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:31: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:23: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:27: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:31: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:23: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:27: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:31: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:50: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:53: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:56: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:50: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:53: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:56: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:50: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:53: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:56: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:54: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:62: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:54: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:62: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:54: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:62: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:54: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:62: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:54: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:62: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:54: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:62: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:23: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:27: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:31: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:23: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:27: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:31: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:50: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:53: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:56: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:50: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:53: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:56: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:50: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:53: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:56: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:49: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:52: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:49: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:52: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:49: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:52: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:50: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:53: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:56: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:50: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:53: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:56: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:24: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:50: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:53: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:56: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:8: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\.'
+[567/600 290m eta 0.3h] ClassEval_72 autom2m s3 failed ok=False done=False rate=0.78 1288.9s out_tok=32320
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:1: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\s'
+[568/600 290m eta 0.3h] ClassEval_72 autom2m_base s3 failed ok=False done=False rate=0.73 1118.9s out_tok=25292
+[569/600 291m eta 0.3h] ClassEval_88 single s3 done ok=False done=False rate=0.31 57.2s out_tok=1622
+[570/600 291m eta 0.3h] ClassEval_88 free s3 done ok=False done=True rate=0.19 75.7s out_tok=2137
+[571/600 292m eta 0.2h] ClassEval_88 schema s3 done ok=False done=True rate=0.38 40.8s out_tok=1017
+[572/600 292m eta 0.2h] ClassEval_80 typed_ref s3 failed ok=True done=False rate=1.00 327.9s out_tok=6682
+[573/600 293m eta 0.2h] ClassEval_84 autom2m s3 failed ok=True done=False rate=1.00 259.4s out_tok=5710
+[574/600 293m eta 0.2h] ClassEval_80 autom2m s3 failed ok=False done=False rate=0.72 438.7s out_tok=10232
+[575/600 294m eta 0.2h] ClassEval_88 critic s3 done ok=False done=False rate=0.27 191.0s out_tok=4831
+[576/600 295m eta 0.2h] ClassEval_92 single s3 done ok=False done=False rate=0.24 58.0s out_tok=1670
+[577/600 295m eta 0.2h] ClassEval_84 typed_nc s3 failed ok=False done=False rate=0.76 404.5s out_tok=10525
+[578/600 296m eta 0.2h] ClassEval_88 typed_nc s3 failed ok=False done=False rate=0.19 243.3s out_tok=5042
+[579/600 296m eta 0.2h] ClassEval_84 typed_ref s3 failed ok=False done=False rate=0.24 435.3s out_tok=9554
+[580/600 296m eta 0.2h] ClassEval_92 typed_nc s3 failed ok=False done=False rate=0.00 16.4s out_tok=285
+[581/600 297m eta 0.2h] ClassEval_92 schema s3 done ok=False done=True rate=0.00 57.7s out_tok=1398
+[582/600 298m eta 0.2h] ClassEval_88 autom2m s3 failed ok=False done=False rate=0.19 331.2s out_tok=6897
+[583/600 298m eta 0.1h] ClassEval_88 autom2m_base s3 not_admitted ok=False done=False rate=0.00 273.4s out_tok=6981
+[584/600 298m eta 0.1h] ClassEval_96 single s3 done ok=False done=False rate=0.00 10.7s out_tok=63
+[585/600 299m eta 0.1h] ClassEval_80 autom2m_base s3 failed ok=False done=False rate=0.96 696.9s out_tok=16391
+[586/600 299m eta 0.1h] ClassEval_92 free s3 done ok=False done=False rate=0.00 223.7s out_tok=5534
+[587/600 299m eta 0.1h] ClassEval_96 free s3 done ok=False done=False rate=0.00 37.7s out_tok=337
+[588/600 299m eta 0.1h] ClassEval_96 critic s3 done ok=False done=False rate=0.00 39.2s out_tok=712
+[589/600 299m eta 0.1h] ClassEval_76 autom2m_base s3 failed ok=False done=False rate=0.35 1126.8s out_tok=22590
+[590/600 300m eta 0.1h] ClassEval_92 critic s3 done ok=False done=False rate=0.00 273.2s out_tok=6933
+[591/600 300m eta 0.1h] ClassEval_96 schema s3 done ok=False done=True rate=0.00 77.7s out_tok=1974
+[592/600 300m eta 0.1h] ClassEval_92 autom2m_base s3 not_admitted ok=False done=False rate=0.00 166.8s out_tok=4125
+[593/600 302m eta 0.1h] ClassEval_96 typed_nc s3 failed ok=False done=False rate=0.77 176.5s out_tok=4478
+[594/600 303m eta 0.1h] ClassEval_92 autom2m s3 failed ok=False done=False rate=0.24 374.6s out_tok=8829
+[595/600 303m eta 0.0h] ClassEval_96 typed_ref s3 failed ok=False done=False rate=0.68 208.2s out_tok=4685
+[596/600 304m eta 0.0h] ClassEval_96 autom2m_base s3 not_admitted ok=False done=False rate=0.00 279.7s out_tok=6635
+[597/600 305m eta 0.0h] ClassEval_88 typed_ref s3 failed ok=False done=False rate=0.27 720.1s out_tok=15011
+[598/600 305m eta 0.0h] ClassEval_92 typed_ref s3 failed ok=False done=False rate=0.24 504.5s out_tok=11307
+[599/600 309m eta 0.0h] ClassEval_84 autom2m_base s3 failed ok=False done=False rate=0.71 1207.3s out_tok=29496
+[600/600 309m eta 0.0h] ClassEval_96 autom2m s3 failed ok=False done=False rate=0.00 585.8s out_tok=15477
+NVIDIA A100-SXM4-40GB, 78 %, 13409 MiB
+done 2026-11-26T03:34:00Z

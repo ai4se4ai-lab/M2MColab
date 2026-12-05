@@ -1,0 +1,102 @@
+host=ng10606 job=10685376 model=granite-code:20b bench=classeval tag=full gpu=NVIDIA A100-SXM4-40GB, 40960 MiB
+{"version":"0.32.14"}
+residency size=13480136539 vram=13480136539 ratio=1.000 digest=59db7b531bb457b1
+75 runs to do (600 already done) -> /scratch/mbabaei/autom2m/results/full/raw/classeval__granite-code_20b__sh0of4.jsonl [single_gate budget 7668 tokens]
+[1/75 1m eta 0.8h] ClassEval_24 single_gate s1 done ok=True done=True rate=1.00 19.4s out_tok=541
+[2/75 4m eta 2.6h] ClassEval_12 single_gate s1 done ok=False done=False rate=0.00 237.6s out_tok=7797
+[3/75 5m eta 2.0h] ClassEval_36 single_gate s1 done ok=False done=False rate=0.65 278.9s out_tok=8302
+[4/75 5m eta 1.5h] ClassEval_8 single_gate s1 done ok=True done=False rate=1.00 279.9s out_tok=7944
+[5/75 5m eta 1.2h] ClassEval_40 single_gate s1 done ok=True done=False rate=1.00 265.3s out_tok=8433
+[6/75 5m eta 1.0h] ClassEval_16 single_gate s1 done ok=False done=False rate=0.58 293.7s out_tok=8840
+[7/75 5m eta 0.9h] ClassEval_32 single_gate s1 done ok=False done=False rate=0.58 294.1s out_tok=8942
+[8/75 5m eta 0.7h] ClassEval_0 single_gate s1 done ok=False done=False rate=0.58 295.7s out_tok=8654
+[9/75 6m eta 0.7h] ClassEval_20 single_gate s1 done ok=False done=False rate=0.86 316.3s out_tok=9141
+[10/75 6m eta 0.6h] ClassEval_64 single_gate s1 done ok=True done=True rate=1.00 22.9s out_tok=721
+[11/75 7m eta 0.7h] ClassEval_28 single_gate s1 done ok=False done=False rate=0.24 411.0s out_tok=9898
+[12/75 8m eta 0.7h] ClassEval_80 single_gate s1 done ok=True done=True rate=1.00 31.1s out_tok=914
+[13/75 9m eta 0.7h] ClassEval_44 single_gate s1 done ok=False done=True rate=0.22 250.8s out_tok=4764
+[14/75 10m eta 0.7h] ClassEval_56 single_gate s1 done ok=False done=False rate=0.27 266.1s out_tok=7994
+[15/75 10m eta 0.7h] ClassEval_60 single_gate s1 done ok=True done=False rate=1.00 289.0s out_tok=8674
+[16/75 10m eta 0.6h] ClassEval_48 single_gate s1 done ok=False done=False rate=0.00 317.0s out_tok=9290
+[17/75 11m eta 0.6h] ClassEval_68 single_gate s1 done ok=False done=False rate=0.94 328.5s out_tok=9872
+[18/75 11m eta 0.6h] ClassEval_72 single_gate s1 done ok=True done=False rate=1.00 314.6s out_tok=9257
+[19/75 11m eta 0.5h] ClassEval_4 single_gate s1 done ok=False done=False rate=0.00 639.1s out_tok=7726
+[20/75 13m eta 0.6h] ClassEval_84 single_gate s1 done ok=False done=False rate=0.76 315.7s out_tok=9280
+[21/75 14m eta 0.6h] ClassEval_76 single_gate s1 done ok=False done=False rate=0.00 474.6s out_tok=7708
+[22/75 14m eta 0.6h] ClassEval_88 single_gate s1 done ok=False done=False rate=0.58 315.7s out_tok=8988
+[23/75 14m eta 0.5h] ClassEval_24 single_gate s2 done ok=True done=True rate=1.00 27.1s out_tok=785
+[24/75 14m eta 0.5h] ClassEval_52 single_gate s1 done ok=False done=False rate=0.00 495.7s out_tok=7779
+[25/75 15m eta 0.5h] ClassEval_92 single_gate s1 done ok=False done=False rate=0.24 326.9s out_tok=9403
+[26/75 15m eta 0.5h] ClassEval_12 single_gate s2 done ok=False done=False rate=0.00 256.9s out_tok=7722
+[27/75 16m eta 0.5h] ClassEval_0 single_gate s2 done ok=False done=False rate=0.79 311.2s out_tok=8963
+[28/75 16m eta 0.4h] ClassEval_44 single_gate s2 done ok=False done=True rate=0.22 32.0s out_tok=847
+[29/75 16m eta 0.4h] ClassEval_8 single_gate s2 done ok=True done=False rate=1.00 315.0s out_tok=8943
+[30/75 18m eta 0.4h] ClassEval_16 single_gate s2 done ok=False done=False rate=0.58 284.5s out_tok=8348
+[31/75 18m eta 0.4h] ClassEval_20 single_gate s2 done ok=False done=False rate=0.86 284.1s out_tok=8204
+[32/75 19m eta 0.4h] ClassEval_32 single_gate s2 done ok=False done=False rate=0.58 275.7s out_tok=8172
+[33/75 19m eta 0.4h] ClassEval_96 single_gate s1 done ok=False done=False rate=0.00 529.7s out_tok=7676
+[34/75 19m eta 0.4h] ClassEval_64 single_gate s2 done ok=True done=True rate=1.00 25.0s out_tok=794
+[35/75 19m eta 0.4h] ClassEval_28 single_gate s2 done ok=False done=False rate=0.24 302.0s out_tok=8582
+[36/75 19m eta 0.4h] ClassEval_36 single_gate s2 done ok=False done=False rate=0.65 267.1s out_tok=7844
+[37/75 20m eta 0.3h] ClassEval_40 single_gate s2 done ok=True done=False rate=1.00 275.3s out_tok=8292
+[38/75 20m eta 0.3h] ClassEval_4 single_gate s2 done ok=False done=False rate=0.00 579.6s out_tok=7701
+[39/75 21m eta 0.3h] ClassEval_48 single_gate s2 done ok=False done=False rate=0.00 293.8s out_tok=8356
+[40/75 22m eta 0.3h] ClassEval_56 single_gate s2 done ok=False done=False rate=0.87 259.3s out_tok=7759
+[41/75 23m eta 0.3h] ClassEval_60 single_gate s2 done ok=True done=False rate=1.00 253.6s out_tok=7703
+[42/75 24m eta 0.3h] ClassEval_68 single_gate s2 done ok=False done=False rate=0.94 312.0s out_tok=9667
+[43/75 24m eta 0.3h] ClassEval_80 single_gate s2 done ok=True done=True rate=1.00 280.8s out_tok=8380
+[44/75 24m eta 0.3h] ClassEval_72 single_gate s2 done ok=True done=False rate=1.00 304.1s out_tok=9255
+[45/75 25m eta 0.3h] ClassEval_88 single_gate s2 done ok=False done=False rate=0.58 266.4s out_tok=7740
+[46/75 25m eta 0.3h] ClassEval_84 single_gate s2 done ok=False done=False rate=0.71 330.2s out_tok=9739
+[47/75 26m eta 0.3h] ClassEval_52 single_gate s2 done ok=False done=False rate=0.00 539.2s out_tok=9235
+[48/75 26m eta 0.2h] ClassEval_92 single_gate s2 done ok=False done=False rate=0.24 315.4s out_tok=8816
+[49/75 26m eta 0.2h] ClassEval_24 single_gate s3 done ok=True done=True rate=1.00 20.2s out_tok=537
+[50/75 28m eta 0.2h] ClassEval_0 single_gate s3 done ok=False done=False rate=0.58 321.7s out_tok=9202
+[51/75 29m eta 0.2h] ClassEval_76 single_gate s2 done ok=False done=False rate=0.00 572.4s out_tok=7675
+[52/75 29m eta 0.2h] ClassEval_8 single_gate s3 done ok=True done=False rate=1.00 283.6s out_tok=8013
+[53/75 29m eta 0.2h] ClassEval_44 single_gate s3 done ok=False done=True rate=0.22 32.3s out_tok=888
+[54/75 30m eta 0.2h] ClassEval_16 single_gate s3 done ok=False done=False rate=0.58 322.5s out_tok=9480
+[55/75 30m eta 0.2h] ClassEval_20 single_gate s3 done ok=False done=False rate=0.86 296.6s out_tok=8565
+[56/75 31m eta 0.2h] ClassEval_28 single_gate s3 done ok=False done=False rate=0.24 268.2s out_tok=7694
+[57/75 31m eta 0.2h] ClassEval_12 single_gate s3 done ok=False done=False rate=0.00 381.2s out_tok=11429
+[58/75 31m eta 0.2h] ClassEval_64 single_gate s3 done ok=True done=True rate=1.00 24.6s out_tok=793
+[59/75 31m eta 0.1h] ClassEval_96 single_gate s2 done ok=False done=False rate=0.00 555.5s out_tok=7679
+[60/75 32m eta 0.1h] ClassEval_32 single_gate s3 done ok=False done=False rate=0.58 302.8s out_tok=9124
+<unknown>:9: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:33: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:45: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:68: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:78: SyntaxWarning: invalid escape sequence '\s'
+[61/75 33m eta 0.1h] ClassEval_36 single_gate s3 done ok=False done=False rate=0.65 295.2s out_tok=8836
+<unknown>:9: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:33: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:45: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:68: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:78: SyntaxWarning: invalid escape sequence '\s'
+[62/75 33m eta 0.1h] ClassEval_40 single_gate s3 done ok=True done=False rate=1.00 267.1s out_tok=8295
+<unknown>:9: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:21: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:33: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:45: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:58: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:68: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:78: SyntaxWarning: invalid escape sequence '\s'
+[63/75 34m eta 0.1h] ClassEval_4 single_gate s3 done ok=False done=False rate=0.00 607.7s out_tok=7708
+[64/75 34m eta 0.1h] ClassEval_48 single_gate s3 done ok=False done=False rate=0.00 292.3s out_tok=8534
+[65/75 35m eta 0.1h] ClassEval_56 single_gate s3 done ok=False done=False rate=0.87 283.5s out_tok=8700
+[66/75 36m eta 0.1h] ClassEval_60 single_gate s3 done ok=True done=False rate=1.00 309.9s out_tok=9452
+[67/75 36m eta 0.1h] ClassEval_80 single_gate s3 done ok=True done=True rate=1.00 195.7s out_tok=5697
+[68/75 36m eta 0.1h] ClassEval_72 single_gate s3 done ok=True done=False rate=1.00 303.0s out_tok=9207
+[69/75 37m eta 0.1h] ClassEval_68 single_gate s3 done ok=False done=False rate=0.94 329.8s out_tok=9968
+[70/75 39m eta 0.0h] ClassEval_88 single_gate s3 done ok=False done=False rate=0.38 280.4s out_tok=7721
+[71/75 39m eta 0.0h] ClassEval_84 single_gate s3 done ok=False done=False rate=0.76 355.4s out_tok=9879
+[72/75 39m eta 0.0h] ClassEval_76 single_gate s3 done ok=False done=False rate=0.00 474.3s out_tok=7672
+[73/75 40m eta 0.0h] ClassEval_92 single_gate s3 done ok=False done=False rate=0.24 335.0s out_tok=9188
+[74/75 40m eta 0.0h] ClassEval_52 single_gate s3 done ok=False done=False rate=0.00 525.9s out_tok=8466
+[75/75 41m eta 0.0h] ClassEval_96 single_gate s3 done ok=False done=False rate=0.00 329.5s out_tok=7731
+NVIDIA A100-SXM4-40GB, 63 %, 13387 MiB
+done 2026-11-26T16:05:22Z

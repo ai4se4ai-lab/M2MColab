@@ -1,0 +1,53 @@
+host=ng10303 job=10691771 model=codellama:13b bench=humanevalplus tag=full gpu=NVIDIA A100-SXM4-40GB, 40960 MiB
+{"version":"0.32.14"}
+residency size=27655720140 vram=27655720140 ratio=1.000 digest=9f438cb9cd581fc0
+979 runs to do (5 already done) -> /scratch/mbabaei/autom2m/results/full/raw/humanevalplus__codellama_13b__sh1of4.jsonl
+[1/979 15m eta 244.8h] HumanEval/1 free s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[2/979 15m eta 122.3h] HumanEval/1 critic s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[3/979 15m eta 81.4h] HumanEval/1 schema s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[4/979 30m eta 121.9h] HumanEval/5 free s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[5/979 30m eta 97.5h] HumanEval/5 critic s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[6/979 45m eta 121.7h] HumanEval/5 schema s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[7/979 90m eta 208.3h] HumanEval/5 autom2m s1 not_admitted ok=False done=False rate=0.00 2700.3s out_tok=3
+[8/979 90m eta 182.1h] HumanEval/5 typed_nc s1 compile_error ok=False done=False rate=0.00 3600.4s out_tok=4
+[9/979 135m eta 242.6h] HumanEval/5 autom2m_base s1 not_admitted ok=False done=False rate=0.00 2700.3s out_tok=3
+[10/979 150m eta 242.3h] HumanEval/9 single s1 budget ok=False done=False rate=0.00 900.1s out_tok=1
+[11/979 151m eta 220.8h] HumanEval/9 free s1 error ok=False done=None rate=0.00 0s out_tok=None
+[12/979 151m eta 202.2h] HumanEval/9 critic s1 error ok=False done=None rate=0.00 0s out_tok=None
+[13/979 163m eta 202.4h] HumanEval/1 typed_ref s1 failed ok=False done=False rate=0.00 8905.9s out_tok=803
+[14/979 165m eta 189.8h] HumanEval/9 schema s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[15/979 210m eta 225.2h] HumanEval/9 autom2m s1 not_admitted ok=False done=False rate=0.00 2700.3s out_tok=3
+[16/979 223m eta 224.2h] HumanEval/9 typed_nc s1 compile_error ok=False done=False rate=0.00 3600.4s out_tok=4
+[17/979 255m eta 240.2h] HumanEval/9 typed_ref s1 done ok=True done=True rate=1.00 2631.7s out_tok=338
+[18/979 265m eta 236.2h] HumanEval/13 single s1 done ok=True done=True rate=1.00 647.9s out_tok=131
+[19/979 268m eta 226.1h] HumanEval/9 autom2m_base s1 not_admitted ok=False done=False rate=0.00 2700.3s out_tok=3
+[20/979 280m eta 224.2h] HumanEval/13 free s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[21/979 283m eta 215.5h] HumanEval/13 critic s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[22/979 296m eta 214.2h] HumanEval/13 schema s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[23/979 348m eta 240.9h] HumanEval/13 typed_nc s1 compile_error ok=False done=False rate=0.00 3856.1s out_tok=4
+[24/979 348m eta 230.6h] HumanEval/13 autom2m s1 not_admitted ok=False done=False rate=0.00 3133.8s out_tok=3
+[25/979 384m eta 244.0h] HumanEval/13 typed_ref s1 done ok=True done=True rate=1.00 2126.9s out_tok=236
+[26/979 393m eta 239.9h] HumanEval/13 autom2m_base s1 not_admitted ok=False done=False rate=0.00 2700.3s out_tok=3
+[27/979 399m eta 234.3h] HumanEval/17 single s1 budget ok=False done=False rate=0.00 900.1s out_tok=1
+[28/979 408m eta 230.8h] HumanEval/5 typed_ref s1 failed ok=False done=False rate=0.00 19062.7s out_tok=693
+[29/979 408m eta 222.6h] HumanEval/17 free s1 error ok=False done=False rate=0.00 900.3s out_tok=1
+[30/979 414m eta 218.1h] HumanEval/17 critic s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[31/979 423m eta 215.5h] HumanEval/17 schema s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[32/979 459m eta 226.2h] HumanEval/17 autom2m s1 not_admitted ok=False done=False rate=0.00 2700.3s out_tok=3
+[33/979 468m eta 223.5h] HumanEval/17 typed_nc s1 compile_error ok=False done=False rate=0.00 3600.4s out_tok=4
+[34/979 483m eta 223.6h] HumanEval/21 single s1 budget ok=False done=False rate=0.00 900.1s out_tok=1
+[35/979 498m eta 223.8h] HumanEval/21 free s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[36/979 504m eta 219.9h] HumanEval/17 autom2m_base s1 not_admitted ok=False done=False rate=0.00 2700.3s out_tok=3
+[37/979 513m eta 217.6h] HumanEval/21 critic s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[38/979 519m eta 214.1h] HumanEval/21 schema s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[39/979 564m eta 226.4h] HumanEval/21 autom2m s1 not_admitted ok=False done=False rate=0.00 2700.3s out_tok=3
+[40/979 573m eta 224.1h] HumanEval/21 typed_nc s1 compile_error ok=False done=False rate=0.00 3600.4s out_tok=4
+[41/979 593m eta 226.1h] HumanEval/17 typed_ref s1 failed ok=False done=False rate=0.00 10210.3s out_tok=420
+[42/979 608m eta 226.0h] HumanEval/25 single s1 budget ok=False done=False rate=0.00 900.1s out_tok=1
+[43/979 618m eta 224.1h] HumanEval/21 autom2m_base s1 not_admitted ok=False done=False rate=0.00 2700.3s out_tok=3
+[44/979 623m eta 220.6h] HumanEval/25 free s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[45/979 633m eta 218.9h] HumanEval/25 critic s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[46/979 638m eta 215.6h] HumanEval/25 schema s1 error ok=False done=False rate=0.00 900.1s out_tok=1
+[47/979 683m eta 225.7h] HumanEval/25 autom2m s1 not_admitted ok=False done=False rate=0.00 2700.3s out_tok=3
+[48/979 693m eta 223.9h] HumanEval/25 typed_nc s1 compile_error ok=False done=False rate=0.00 3600.4s out_tok=4
+[2026-11-27T03:45:06.817] error: *** JOB 10691771 ON ng10303 CANCELLED AT 2026-11-27T03:45:06 DUE to SIGNAL Terminated ***

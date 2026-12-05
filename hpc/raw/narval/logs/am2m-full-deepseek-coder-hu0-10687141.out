@@ -1,0 +1,9 @@
+host=ng30707 job=10687141 model=deepseek-coder-v2:16b bench=humanevalplus tag=full gpu=NVIDIA A100-SXM4-40GB, 40960 MiB
+{"version":"0.32.14"}
+residency size=22692652645 vram=22692652645 ratio=1.000 digest=63fb193b3a9b4322
+984 runs to do (0 already done) -> /scratch/mbabaei/autom2m/results/full/raw/humanevalplus__deepseek-coder-v2_16b__sh0of4.jsonl
+[1/984 14m eta 230.4h] HumanEval/0 single s1 done ok=False done=True rate=0.00 828.7s out_tok=185
+[2/984 15m eta 123.7h] HumanEval/0 schema s1 error ok=False done=False rate=0.00 900.3s out_tok=1
+[3/984 15m eta 82.4h] HumanEval/0 free s1 error ok=False done=False rate=0.00 900.3s out_tok=1
+[4/984 15m eta 61.7h] HumanEval/0 critic s1 error ok=False done=False rate=0.00 900.3s out_tok=1
+[2026-11-26T15:55:08.104] error: *** JOB 10687141 ON ng30707 CANCELLED AT 2026-11-26T15:55:08 DUE to SIGNAL Terminated ***

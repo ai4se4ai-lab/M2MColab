@@ -1,0 +1,9 @@
+host=ng20102 job=10685348 model=codellama:13b bench=humanevalplus tag=full gpu=NVIDIA A100-SXM4-40GB, 40960 MiB
+{"version":"0.32.14"}
+residency size=27655720140 vram=27655720140 ratio=1.000 digest=9f438cb9cd581fc0
+984 runs to do (0 already done) -> /scratch/mbabaei/autom2m/results/full/raw/humanevalplus__codellama_13b__sh0of4.jsonl
+[1/984 15m eta 248.5h] HumanEval/0 single s1 budget ok=False done=False rate=0.00 900.1s out_tok=1
+[2/984 15m eta 124.2h] HumanEval/0 critic s1 error ok=False done=False rate=0.00 900.7s out_tok=1
+[3/984 28m eta 153.0h] HumanEval/0 schema s1 budget ok=False done=False rate=0.00 1674.0s out_tok=187
+[2026-11-26T15:55:08.089] error: *** JOB 10685348 ON ng20102 CANCELLED AT 2026-11-26T15:55:08 DUE to SIGNAL Terminated ***
+[4/984 30m eta 123.2h] HumanEval/0 free s1 budget ok=False done=False rate=0.00 1799.8s out_tok=360

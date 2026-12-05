@@ -1,0 +1,33 @@
+6108714 fir devstral classeval sh0 - Ollama saw no GPU on fc10512; resubmitted as 6172983 with --exclude fc10512
+10587882 narval codellama - OOM while loading (12x16k KV cache); resubmitted with 3x8k
+10587883 narval codellama - OOM while loading (12x16k KV cache); resubmitted with 3x8k
+10587885 narval codellama - OOM while loading (12x16k KV cache); resubmitted with 3x8k
+10587887 narval codellama - OOM while loading (12x16k KV cache); resubmitted with 3x8k
+10587889 narval codellama - OOM while loading (12x16k KV cache); resubmitted with 3x8k
+10587891 narval codellama - OOM while loading (12x16k KV cache); resubmitted with 3x8k
+10587894 narval codellama - OOM while loading (12x16k KV cache); resubmitted with 3x8k
+10587896 narval codellama - OOM while loading (12x16k KV cache); resubmitted with 3x8k
+10691735
+10691761
+10691787
+10691798
+10691750
+10691771
+10691794
+10691799
+10691801
+10691804
+10691813
+10691818
+10691803
+10691806
+10691817
+10691821
+10687171
+10687177
+10687182
+10687183
+10687190
+10687192
+10687197
+10687200
