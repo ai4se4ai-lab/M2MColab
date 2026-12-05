@@ -143,6 +143,13 @@ class Checker:
     def w1(self) -> None:
         t = self.t
         stoch = self.stochastic_features()
+        # fix 30: a feature named __x__ collides with Python object attributes (__init__, __eq__, ...)
+        # of the compiled metamodel classes, so the team cannot run; reject the declaration itself
+        for c in t.classes.values():
+            for f in list(c.attrs) + list(c.refs):
+                if len(f) > 4 and f.startswith("__") and f.endswith("__"):
+                    self.err("W1", f"{c.qname}.{f}", f"{c.qname}: feature name '{f}' is reserved (double underscores on both sides)",
+                             f"rename it, e.g. '{f.strip('_')}'")
         for h in t.handoffs:
             if h.target not in t.views:
                 self.err("W1", h.name, f"hand-off {h.name}: target view {h.target!r} is not declared")

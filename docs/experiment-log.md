@@ -290,3 +290,21 @@ double-counted. The 13 sub-shards run in parallel on narval `a100_4g.20gb` slice
 - Qwen3-Coder phase-1 shards on nibi reach the 6 h limit about half done for ClassEval. Each unfinished shard i/8 is resubmitted as two halves `j/8h<i>` (task files `<bench>_<j>of8h<i>.txt`, odd and even lines of the parent list), with raw files seeded from the parent shard's raw file. The 5 h jobs resume where the parent stopped.
 - Correction: the automatic resubmission of the Qwen3-Coder halves failed (nibi submits need `--ollama-bin /scratch/mbabaei/autom2m/ollama/bin/ollama --models-dir /scratch/mbabaei/autom2m/models`), which cost about 2 h. Resubmitted by hand at 03:45 UTC: ClassEval as 16 halves (5 h each), and HumanEval+ shards 0-4, 6 and 7 whole (3 h, 1-120 runs left each). HumanEval+ shard 5 was complete.
 - StarCoder2 ClassEval_98 finished (job 11250338), so StarCoder2 phase 1 is complete (2400/2400 ClassEval, 3936/3936 HumanEval+). ClassEval Single-Gate submitted as 16 shards with budget 61803 (median over all 300 AutoM2M runs).
+
+### Fix 28 (2026-12-02): Devstral moved to narval
+
+- Nibi ran none of our jobs for about 20 h: fair-share 0.166 and 181 higher-priority jobs waiting for 3g.40gb slices. Rorqual (596 waiting) and fir (728 waiting) were no better.
+- Devstral (no runs yet anywhere) fits a narval A100 4g.20gb slice: same blob b3a2c9a8fef9, fully GPU resident with 2 slots (19.56 GB) or 1 slot (16.88 GB) at num_ctx 16384 (probe jobs 11344174/11344175, tags probe-p2/probe-p1). It now runs on narval as 16 shards per benchmark (`<bench>_<i>of16.txt`), 2 slots, 6 h. Its 16 nibi jobs were cancelled before they ran, so all Devstral runs use the same hardware (A100).
+- Nibi keeps Qwen3-Coder (phase 1 remainder) and Qwen2.5-Coder 32B Single-Gate, which need 40 GB slices. A MI300A probe (job 29297059, Ollama ROCm build in `ollama-rocm/`) is still waiting in the queue; the job script now tolerates nodes without nvidia-smi.
+
+### Fix 29 (2026-12-04): Qwen3-Coder stays on nibi, HumanEval+ Single-Gate
+
+- Qwen3-Coder does not fit a narval A100 4g.20gb slice: with 1 slot it needs 20.45 GB (ratio 0.957), with 2 slots 22.07 GB (ratio 0.877). Both probes (11379003, 11379004) stopped at the residency check, so no partly-CPU runs were produced. Qwen3-Coder stays on nibi 3g.40gb slices.
+- Nibi ran Qwen3-Coder's HumanEval+ remainder: 3936/3936. Single-Gate submitted as 8 shards of 2 h, budget 4148 (median AutoM2M out_tokens over 492 runs). ClassEval stands at 1242/2400; its 16 half-shards (`j/8h<i>`) still wait on nibi.
+- Devstral on narval: HumanEval+ 3901/3936, ClassEval 1897/2400. The narval resubmit watcher died on an unhandled ssh timeout while the session was expired; three orphaned shards (3, 4, 6 of 16, 1-8 runs left) were resubmitted with 2 h and the watcher restarted with timeouts handled.
+
+### Fix 30 (2026-12-04): checker rejects feature names of the form `__x__`
+
+- One Llama 3.1 8B run (ClassEval_44, autom2m, seed 3) ended with status error. The admitted team declared a feature named `__init__`; the compiled pyecore class then breaks (`TypeError: 'NoneType' object is not callable`). Reproduced in isolation: `__init__`, `__eq__`, `__hash__`, `__repr__` and `__class__` fail as feature names, `eClass`, `_init`, `init__` and Python keywords work.
+- W1 now rejects any attribute or reference whose name starts and ends with `__`, with the hint to rename it (`src/autom2m/checker.py`, test `test_dunder_feature_names_rejected`). Only teams that would crash at run time are affected, so completed runs stay valid. Deployed to narval and nibi; all later jobs use it.
+- The Llama run was rerun alone on narval (job 11516775, task file `classeval_0of1c44.txt`, raw file `classeval__llama3.1_8b__sh0of1c44.jsonl`); `fleet.py merge` keeps the completed record over the errored one.

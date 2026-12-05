@@ -56,6 +56,15 @@ def test_admitted_teams(name, w4):
     assert check(normalize(team) if team["goal_view"] == "Goal" else team, w4=w4).admitted
 
 
+@pytest.mark.parametrize("feature", ["__init__", "__eq__", "__x__"])
+def test_dunder_feature_names_rejected(feature):
+    # fix 30: such names collide with Python object attributes of the compiled classes (run crashed)
+    team = copy.deepcopy(json.loads((TEAMS / "devteam_admitted.json").read_text()))
+    team["views"]["Design"]["classes"]["MethodDesign"]["attributes"][feature] = "string"
+    res = check(normalize(team))
+    assert any(d.cond == "W1" and f"'{feature}' is reserved" in d.message for d in res.diagnostics)
+
+
 def test_every_operator_hits_its_condition_on_devteam_g2():
     for op, _site, m in mutants(_team("devteam_admitted_g2")):
         res = check(m)

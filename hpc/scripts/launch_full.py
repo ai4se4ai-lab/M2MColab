@@ -28,7 +28,7 @@ PHASE1 = "single,free,critic,schema,typed_nc,autom2m,typed_ref,autom2m_base"
 PLAN = {
     "qwen2.5-coder:7b": ("rorqual", "6:00:00", 4),
     "qwen2.5-coder:32b": ("nibi", "6:00:00", 4),  # fix 26: Single-Gate on nibi 3g.40gb slices, 3 slots
-    "devstral:24b": ("nibi", "6:00:00", 8),  # fix 26: nibi 3g.40gb slices, 6 slots
+    "devstral:24b": ("narval", "6:00:00", 16),  # fix 28: narval A100 4g.20gb slices, 2 slots
     "granite-code:20b": ("narval", "16:00:00", 4),
     "starcoder2:15b": ("narval", "6:00:00", 4),  # fix 25: narval A100 4g.20gb slices, 4 slots
     "llama3.1:8b": ("narval", "6:00:00", 8),  # fix 25: narval A100 4g.20gb slices, 4 slots
